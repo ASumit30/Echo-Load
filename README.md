@@ -1,5 +1,37 @@
-# Echo-Load v0.1.0
-Acoustic fingerprinting for non-invasive monitoring of electrical machines. A working web research prototype by A Sumit Ranjan.
+# Echo-Load
+
+**Acoustic fingerprinting for non-invasive condition monitoring of electrical machines.**
+
+An engineering research project by A Sumit Ranjan, combining digital signal processing, physics-informed acoustic analysis and optional AI-assisted interpretation.
+
+> Current release: v0.1.0 working web prototype. ELAAF v2.1 is an experimental research architecture, not a deployed or industrially validated engine.
+
+## Unified development direction
+
+Echo-Load retains its existing lightweight, offline-capable DSP engine while investigating advanced acoustic fingerprints for fans, motors and pumps.
+
+| Diagnostic mode | Approach | Status |
+|---|---|---|
+| Classic | FFT, RMS, spectral features and healthy-reference comparison | Existing prototype |
+| Advanced | RPM/order analysis, harmonic residuals, envelope/transient specialists and calibrated anomaly fusion | Research candidate |
+| Hybrid AI | DSP and validated ELAAF evidence with optional GPT interpretation | Proposed unified mode; optional GPT interpretation already exists in prototype |
+
+### Research architecture
+
+Audio acquisition → signal quality → original DSP + ELAAF → calibrated diagnostic assessment → optional GPT interpretation → dashboard/report.
+
+Candidate modules: ECHO-RPM, ECHO-RESIDUAL, ECHO-SPECTRA, ECHO-TREND (CUSUM), and ECHO-FUSION. Integration depends on independent real-world validation.
+
+## Research Lab
+
+Research is maintained separately on the [research/phase-vii branch](https://github.com/ASumit30/Echo-Load/tree/research/phase-vii/research).
+
+- [Research overview](https://github.com/ASumit30/Echo-Load/blob/research/phase-vii/research/README.md)
+- [Experimental history](https://github.com/ASumit30/Echo-Load/blob/research/phase-vii/research/EXPERIMENTS.md)
+- [Datasets and benchmark protocol](https://github.com/ASumit30/Echo-Load/blob/research/phase-vii/research/DATASETS.md)
+- [Unified architecture and integration roadmap](https://github.com/ASumit30/Echo-Load/blob/research/phase-vii/research/UNIFIED_ARCHITECTURE.md)
+
+Nine synthetic experiments have been reported; original scripts and results still require reproducibility review. Acquisition of six MIMII fan/pump archives (~55.22 GB) is in progress. Real industrial benchmarking is pending. No industrial accuracy or scientific novelty is claimed. Electrical load and RPM accuracy require synchronized ground truth.
 
 ## Try the prototype
 Open public/index.html in a modern browser to upload and analyze real audio or click **Try a simulated fault**. The sample is generated mathematically and explicitly labelled synthetic. No account, API key, or internet connection is required for local analysis. Microphone recording depends on browser permission and a secure context (HTTPS or localhost).
