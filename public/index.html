@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11191a"><title>Echo-Load · Acoustic diagnostic lab</title>
+<style>
+:root{color-scheme:dark;--bg:#101718;--panel:#182223;--panel2:#131d1e;--border:#2a393a;--text:#edf4ee;--muted:#a1b3af;--green:#c1f56e;--teal:#55d9b2;--warn:#ffc080;--sans:Inter,Geist,"Segoe UI",system-ui,sans-serif;--mono:"IBM Plex Mono",Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.5}button,input,select,textarea{font:inherit}button,select,input[type=file]{cursor:pointer}button{color:var(--text);background:#233133;border:1px solid var(--border);border-radius:10px;padding:10px 14px;font-weight:600;transition:.15s}button:hover:not(:disabled){background:#304243;border-color:#719489}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--green);outline-offset:3px}button:disabled{opacity:.42;cursor:not-allowed}.primary{background:var(--green);border-color:var(--green);color:#172509}.primary:hover:not(:disabled){background:#d9ff9e}.outline{background:transparent}.danger{color:#ffaaa4}.small{font-size:12px}.muted{color:var(--muted)}.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}.topbar{border-bottom:1px solid var(--border)}.topinner{max-width:1320px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:18px 28px}.brand{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;letter-spacing:-.8px}.mark{display:flex;gap:3px;align-items:center;justify-content:center;background:var(--green);height:34px;width:34px;border-radius:10px}.mark i{display:block;background:#172509;width:3px;border-radius:3px}.mark i:nth-child(1),.mark i:nth-child(5){height:10px}.mark i:nth-child(2),.mark i:nth-child(4){height:20px}.mark i:nth-child(3){height:28px}.tag{display:inline-flex;align-items:center;gap:6px;color:var(--teal);font:11px var(--mono);border:1px solid #37514c;background:#162b28;padding:7px 10px;border-radius:6px;white-space:nowrap}.dot{width:7px;height:7px;background:currentColor;border-radius:50%;display:inline-block}.wrap{max-width:1320px;margin:auto;padding:30px 28px 50px}.intro{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:27px}.kicker{font:11px var(--mono);letter-spacing:1.5px;color:var(--teal);text-transform:uppercase;margin-bottom:7px}h1{font-weight:720;letter-spacing:-1.9px;font-size:clamp(28px,4.1vw,48px);line-height:1.1;margin:0 0 10px}h2{font-size:18px;letter-spacing:-.35px;margin:0}h3{font-size:15px;margin:0}.intro p{color:var(--muted);margin:0;max-width:680px;font-size:14px}.layout{display:grid;grid-template-columns:minmax(315px,340px) minmax(0,1fr);gap:18px;align-items:start}.stack{display:grid;gap:16px}.card{padding:20px;background:var(--panel);border:1px solid var(--border);border-radius:15px;min-width:0}.cardhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}.step{font:11px var(--mono);color:var(--muted);margin-bottom:4px}.label{display:block;color:#d6e3dd;font-size:12px;font-weight:600;margin:13px 0 6px}input:not([type=file]),select,textarea{width:100%;background:#121b1c;border:1px solid #354646;border-radius:8px;padding:10px;color:var(--text);min-width:0}textarea{resize:vertical;min-height:64px}.devicegrid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.device{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:12px;border-color:#344444;background:#202c2d;gap:5px;font-size:13px}.device .glyph{font:18px var(--mono);color:#a8c0b8;line-height:1}.device[aria-pressed=true]{border-color:var(--green);background:#273828;color:var(--green)}.device[aria-pressed=true] .glyph{color:var(--green)}.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.drop{display:grid;cursor:pointer;text-align:center;place-items:center;gap:4px;border:1px dashed #506763;background:#131e1e;border-radius:11px;padding:19px 10px;margin:12px 0 10px}.drop:hover,.drop.drag{background:#233a31;border-color:var(--green)}.uploadicon{font-size:26px;line-height:1;color:var(--teal)}.drop input{position:absolute;width:1px;height:1px;opacity:0}.drop:focus-within{outline:2px solid var(--green)}.actions{display:flex;gap:9px;flex-wrap:wrap}.actions>*{flex:1}.wide{width:100%}.status{font-size:12px;color:var(--muted);overflow-wrap:anywhere;margin:10px 0;min-height:19px}.status.error{color:#ffc080}.status.good{color:var(--teal)}audio{width:100%;height:34px;display:block;margin:10px 0}.divider{border:0;border-top:1px solid var(--border);margin:17px 0}.reference{padding:12px;background:#131d1e;border:1px solid var(--border);border-radius:9px;font-size:12px;color:var(--muted);margin-bottom:9px;overflow-wrap:anywhere}.reference strong{color:var(--text)}.note{font-size:11px;color:var(--muted);margin:10px 0 0}.resulthead{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.resulttitle{font-size:25px;letter-spacing:-.7px;margin:4px 0 2px;line-height:1.2}.resultdesc{font-size:13px;margin:8px 0 0;color:var(--muted)}.pill{border:1px solid #465653;background:#273534;color:#d4e1dc;padding:5px 9px;white-space:nowrap;border-radius:6px;font:11px var(--mono)}.pill.active{color:var(--teal);border-color:#407868}.pill.warn{color:var(--warn);border-color:#886445}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:18px}.metric{border:1px solid var(--border);border-radius:10px;background:#131d1e;padding:12px;min-width:0}.metric span{display:block;color:var(--muted);font-size:11px}.metric b{display:block;letter-spacing:-.6px;font-size:clamp(17px,2.4vw,24px);font-variant-numeric:tabular-nums;font-family:var(--mono);font-weight:600;white-space:nowrap;margin:5px 0}.metric em{font:11px var(--mono);color:var(--muted);font-style:normal}.chartcard{padding-bottom:14px}.plotheader{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:9px}.plotheader select{width:auto;font-size:11px;padding:5px 9px}.plot{width:100%;height:168px;display:block}.wave{height:104px}.plotframe{background:#111a1b;border:1px solid #283737;border-radius:9px;padding:5px 7px 3px}.legend{font-size:11px;display:flex;gap:16px;color:var(--muted);margin:8px 0}.legend i{display:inline-block;background:var(--teal);width:10px;height:3px;vertical-align:middle;margin-right:5px}.legend .refline{background:#e6af75}.secondrow{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}.band{display:grid;grid-template-columns:74px 1fr 52px;align-items:center;gap:9px;font-size:12px;margin:11px 0}.track{height:7px;border-radius:9px;background:#334142;overflow:hidden}.fill{height:100%;width:0%;background:var(--teal);border-radius:9px}.band output{font:12px var(--mono);text-align:right;color:#d9e5e0}.peaklist{margin:0;padding:0;list-style:none}.peaklist li{display:flex;justify-content:space-between;border-bottom:1px solid var(--border);padding:8px 0;font:12px var(--mono);color:var(--muted)}.peaklist li:last-child{border-bottom:0}.peaklist strong{color:var(--text)}.hypotheses{display:grid;gap:8px}.hyp{border-radius:9px;background:#131d1e;border:1px solid var(--border);padding:12px}.hyp strong{font-size:14px}.hyp p{font-size:12px;color:var(--muted);margin:5px 0 0}.hyp .evidence{color:var(--teal);font:11px var(--mono);margin:6px 0}.ai{background:#192724;border-color:#365248}.ai p{color:var(--muted);font-size:13px;margin:8px 0}.ai details{font-size:12px;margin-top:10px}.ai summary{cursor:pointer;color:var(--teal)}.aiout{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;background:#101a19;border:1px solid #365248;padding:14px;border-radius:9px;margin-top:12px}.foot{font-size:11px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;margin:25px 0 0}.foot a{color:var(--teal)}[hidden]{display:none!important}
+@media(max-width:930px){.layout{grid-template-columns:285px minmax(0,1fr)}.metrics{grid-template-columns:repeat(2,1fr)}.secondrow{grid-template-columns:1fr}.wrap,.topinner{padding-left:18px;padding-right:18px}}
+@media(max-width:650px){.layout{grid-template-columns:1fr}.intro{align-items:flex-start;flex-direction:column}.wrap{padding:23px 14px 36px}.topinner{padding:13px 14px}.card{padding:16px}.brand{font-size:19px}.metrics{grid-template-columns:repeat(2,1fr)}.devicegrid{grid-template-columns:repeat(2,1fr)}.foot{flex-direction:column}.tag{font-size:10px}.resulttitle{font-size:21px}.intro h1{font-size:34px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topinner"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span> Echo-Load</div><span class="tag"><span class="dot"></span> LOCAL ANALYSIS</span></div></header>
+<main class="wrap">
+<div class="intro"><div><div class="kicker">Acoustic condition monitoring / v0.1</div><h1>Listen to your machines.</h1><p>Capture a device's sound, inspect its acoustic signature and investigate changes in its operating condition.</p></div><button class="outline" id="demo">Try a simulated fault</button></div>
+<div class="layout">
+<aside class="stack">
+<section class="card"><div class="cardhead"><div><div class="step">01 / DEVICE</div><h2>What are we listening to?</h2></div></div>
+<div class="devicegrid" id="devices">
+<button class="device" data-device="fan" aria-pressed="true"><span class="glyph" aria-hidden="true">✳</span>Fan / blower</button>
+<button class="device" data-device="motor" aria-pressed="false"><span class="glyph" aria-hidden="true">≋</span>Electric motor</button>
+<button class="device" data-device="pump" aria-pressed="false"><span class="glyph" aria-hidden="true">◉</span>Water pump</button>
+<button class="device" data-device="transformer" aria-pressed="false"><span class="glyph" aria-hidden="true">∿</span>Transformer</button>
+</div>
+<label class="label" for="model">Device name / model (optional)</label><input id="model" maxlength="100" placeholder="e.g. Room fan A">
+<label class="label" for="mode">Operating state</label><select id="mode"><option value="steady">Steady running</option><option value="startup">Startup</option><option value="load">Changing load / speed</option><option value="off">Powered off</option><option value="unknown">Unknown</option></select>
+<div class="fields"><div><label class="label" for="rpm">Speed (RPM)</label><input id="rpm" type="number" min="1" max="120000" placeholder="Optional"></div><div><label class="label" for="mains">Mains frequency</label><select id="mains"><option value="50">50 Hz</option><option value="60">60 Hz</option><option value="unknown">Unknown / DC</option></select></div></div>
+<label class="label" for="symptom">What sounds unusual?</label><select id="symptom"><option value="unknown">Not sure / no observation</option><option value="rattle">Rattling / clicking</option><option value="hum">Louder hum</option><option value="grind">Grinding / rough sound</option><option value="whine">Whining / squealing</option><option value="surge">Surging / intermittent sound</option></select>
+</section>
+<section class="card"><div class="cardhead"><div><div class="step">02 / RECORDING</div><h2>Add a sound</h2></div></div>
+<div class="actions"><button id="record" class="primary">● Record audio</button><button id="stop" disabled>■ Stop</button></div>
+<label class="drop" id="drop"><span class="uploadicon" aria-hidden="true">⇧</span><strong>Upload a recording</strong><span class="small muted">WAV, MP3, M4A, OGG or WebM</span><span class="small muted">3–30 seconds recommended · ≤ 25 MB</span><input id="file" type="file" accept="audio/*,.wav,.mp3,.m4a,.ogg,.webm"></label>
+<audio id="player" controls hidden></audio><div id="status" role="status" aria-live="polite" class="status">Ready for a recording.</div>
+<p class="note">Record from a safe position at a fixed distance. Keep covers and guards in place. Microphone access requires a secure browser context.</p>
+<hr class="divider"><h3>Known-good reference</h3><p class="note">Use the same machine, speed, load, microphone and position.</p><div class="reference" id="baselineLabel">No reference yet. Upload or save a verified healthy recording.</div><input id="baselineFile" type="file" accept="audio/*,.wav,.mp3,.m4a,.ogg,.webm" hidden>
+<div class="actions"><button id="uploadBase" class="small">Upload healthy</button><button id="saveBase" class="small" disabled>Save current as healthy</button></div><button id="clearBase" class="wide small outline" style="margin-top:8px" disabled>Clear reference</button>
+</section>
+</aside>
+<div class="stack">
+<section class="card"><div class="resulthead"><div><div class="kicker">Acoustic assessment</div><div class="resulttitle" id="assessment">Awaiting a recording</div><p class="resultdesc" id="assessmentDetail">Select a device and add a sound to begin frequency analysis.</p></div><span id="resultBadge" class="pill">STANDBY</span></div>
+<div class="metrics"><div class="metric"><span>Dominant tone</span><b id="dominant">—</b><em>Hz</em></div><div class="metric"><span>Signal level</span><b id="rms">—</b><em>dBFS</em></div><div class="metric"><span>Peak / RMS</span><b id="crest">—</b><em>crest factor</em></div><div class="metric"><span>Spectral change</span><b id="distance">—</b><em>vs. healthy reference</em></div></div>
+</section>
+<section class="card chartcard"><div class="plotheader"><h2>Frequency spectrum</h2><select id="range" aria-label="Frequency range"><option value="2000">0–2,000 Hz</option><option value="500">0–500 Hz</option><option value="8000">0–8,000 Hz</option></select></div><div class="plotframe"><canvas class="plot" id="spectrum" role="img" aria-label="Averaged relative frequency spectrum"></canvas></div><div class="legend"><span><i></i>Current recording</span><span id="refLegend" hidden><i class="refline"></i>Healthy reference</span><span>FFT · 8,192 points</span></div>
+<hr class="divider"><div class="plotheader"><h3>Time waveform</h3><span class="small muted" id="duration">No sound loaded</span></div><div class="plotframe"><canvas id="waveform" class="plot wave" role="img" aria-label="Audio amplitude over time"></canvas></div>
+</section>
+<div class="secondrow"><section class="card"><h2>Frequency distribution</h2><p class="note">Relative energy across 20–8,000 Hz</p><div id="bands"></div></section><section class="card"><h2>Prominent peaks</h2><p class="note">Relative to the strongest spectral bin</p><ul class="peaklist" id="peakList"><li>Add a recording to see peaks.</li></ul></section></div>
+<section class="card"><div class="cardhead"><div><h2>Possible explanations</h2><p class="note">Experimental interpretation of measured sound and your observations.</p></div><button id="export" class="small outline" disabled>Export report</button></div><div class="hypotheses" id="hypotheses"><div class="hyp"><p>Acoustic observations and candidate inspection areas will appear here after analysis.</p></div></div><p class="note">Sound alone cannot establish the root cause or certify a machine as safe. Seek qualified inspection if the machine has a persistent new noise, smoke, overheating or other concerning symptoms.</p></section>
+<section class="card ai"><div class="cardhead"><div><div class="kicker">Optional / server-assisted</div><h2>GPT audio interpretation</h2></div><span class="pill" id="aiBadge">OPTIONAL</span></div><p>Send the recording and measured features to an audio-capable GPT model for a second opinion. Local analysis works independently.</p><label class="label" for="access">Private server access code</label><input id="access" type="password" autocomplete="off" placeholder="Set by your server administrator"><p class="note">Only clicking the button sends audio and device details to a configured server and OpenAI. Remove any private conversations first.</p><button id="aiRun" class="wide" disabled style="margin-top:10px">Send audio for GPT analysis</button><div id="aiOut" class="aiout" role="status" hidden></div></section>
+</div>
+</div>
+<footer class="foot"><span>Echo-Load · A Sumit Ranjan · Experimental acoustic monitoring</span><span>Signal processing in your browser · No account required</span></footer>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const RATE=16000, FFT_SIZE=8192, MAX_SECONDS=30;
+const names={fan:"Fan / blower",motor:"Electric motor",pump:"Water pump",transformer:"Transformer"};
+const BAND_EDGES=[20,100,300,1000,3000,8000];
+const BAND_NAMES=["20–100","100–300","300–1k","1k–3k","3k–8k"];
+let device="fan", current=null, baseline=null, report=null, playingURL=null;
+let busy=false, recorder=null, stream=null, timer=null, recordStart=0, aiRevision=0;
+function status(message,type=""){ $("status").textContent=message; $("status").className="status "+type; }
+function context(){
+ return {device,model:$("model").value.trim(),state:$("mode").value,rpm:$("rpm").value,mains:$("mains").value};
+}
+function contextKey(){return JSON.stringify(context());}
+function matchedBaseline(){return baseline && current && baseline.key===contextKey() && baseline.synthetic===current.synthetic;}
+function lock(value){
+ busy=value;
+ for(const id of ["record","demo","file","uploadBase","saveBase","clearBase"]) $(id).disabled=value;
+ for(const el of document.querySelectorAll(".device,#model,#mode,#rpm,#mains,#symptom")) el.disabled=value;
+ $("stop").disabled=true;
+ if(!value) syncControls();
+}
+function syncControls(){
+ $("saveBase").disabled=busy||!current||!current.features.usable||current.synthetic||$("mode").value!=="steady";
+ $("clearBase").disabled=busy||!baseline;
+ $("export").disabled=!report;
+ $("aiRun").disabled=busy||!current||!current.features.usable||current.synthetic||!["http:","https:"].includes(location.protocol);
+ $("baselineLabel").textContent=baseline ? baseline.name+(baseline.key!==contextKey()?" · Different device settings":current&&baseline.synthetic!==current.synthetic?" · Demo/real mismatch":" · Ready for comparison"):"No reference yet. Upload or save a verified healthy recording.";
+ $("uploadBase").disabled=busy||$("mode").value!=="steady";
+}
+function db(power){return 10*Math.log10(Math.max(power,1e-16));}
+function fftPower(input){
+ const n=input.length,re=new Float64Array(input),im=new Float64Array(n);
+ for(let i=1,j=0;i<n;i++){
+  let bit=n>>1;for(;j&bit;bit>>=1)j^=bit;j^=bit;
+  if(i<j){const tmp=re[i];re[i]=re[j];re[j]=tmp;}
+ }
+ for(let len=2;len<=n;len*=2){
+  const angle=-2*Math.PI/len;
+  for(let start=0;start<n;start+=len){
+   let wr=1,wi=0;const cr=Math.cos(angle),ci=Math.sin(angle);
+   for(let k=0;k<len/2;k++){
+    const a=start+k,b=a+len/2;
+    const tr=wr*re[b]-wi*im[b],ti=wr*im[b]+wi*re[b];
+    re[b]=re[a]-tr;im[b]=im[a]-ti;re[a]+=tr;im[a]+=ti;
+    const next=wr*cr-wi*ci;wi=wr*ci+wi*cr;wr=next;
+   }
+  }
+ }
+ const power=new Float64Array(n/2+1);
+ for(let i=0;i<power.length;i++) power[i]=re[i]*re[i]+im[i]*im[i];
+ return power;
+}
+function features(samples){
+ let mean=0,peak=0,clip=0;
+ for(const v of samples){mean+=v;peak=Math.max(peak,Math.abs(v));if(Math.abs(v)>=.99)clip++;}
+ mean/=samples.length;
+ let sum=0,acPeak=0;const envelopes=[];
+ for(let off=0;off<samples.length;off+=1600){
+  let e=0;const len=Math.min(1600,samples.length-off);
+  for(let j=0;j<len;j++){const v=samples[off+j]-mean;e+=v*v;acPeak=Math.max(acPeak,Math.abs(v));}
+  sum+=e;envelopes.push(Math.sqrt(e/len));
+ }
+ const rms=Math.sqrt(sum/samples.length),level=20*Math.log10(Math.max(rms,1e-8));
+ const envMean=envelopes.reduce((a,b)=>a+b,0)/envelopes.length;
+ const variation=Math.sqrt(envelopes.reduce((a,b)=>a+(b-envMean)**2,0)/envelopes.length)/Math.max(envMean,1e-8);
+ const crest=acPeak/Math.max(rms,1e-8);
+ const spectrum=new Float64Array(FFT_SIZE/2+1),window=new Float64Array(FFT_SIZE);
+ let frames=0;
+ for(let i=0;i<FFT_SIZE;i++)window[i]=.5-.5*Math.cos(2*Math.PI*i/(FFT_SIZE-1));
+ for(let off=0;off+FFT_SIZE<=samples.length;off+=FFT_SIZE/2){
+  const frame=new Float64Array(FFT_SIZE);let center=0;
+  for(let i=0;i<FFT_SIZE;i++)center+=samples[off+i];
+  center/=FFT_SIZE;
+  for(let i=0;i<FFT_SIZE;i++)frame[i]=(samples[off+i]-center)*window[i];
+  const p=fftPower(frame);
+  for(let i=0;i<spectrum.length;i++)spectrum[i]+=p[i];
+  frames++;
+ }
+ for(let i=0;i<spectrum.length;i++)spectrum[i]/=Math.max(1,frames);
+ const resolution=RATE/FFT_SIZE,first=Math.ceil(20/resolution);
+ let max=0,strongest=first,total=0;
+ const bands=Array(5).fill(0),profile=Array(48).fill(0);
+ for(let k=first;k<spectrum.length;k++){
+  const f=k*resolution,p=spectrum[k];total+=p;
+  if(p>max){max=p;strongest=k;}
+  const band=BAND_EDGES.findIndex((edge,i)=>i>0 && (f<edge || i===BAND_EDGES.length-1))-1;
+  bands[band]+=p;
+  const logIndex=Math.min(47,Math.floor(Math.log(f/20)/Math.log(8000/20)*48));
+  profile[Math.max(0,logIndex)]+=p;
+ }
+ const peaks=[];
+ for(let k=first;k<spectrum.length-1;k++){
+  if(spectrum[k]>spectrum[k-1] && spectrum[k]>=spectrum[k+1] && spectrum[k]>=max*0.0001 && max>0){
+   peaks.push({hz:k*resolution,relative:db(spectrum[k]/max)});
+  }
+ }
+ peaks.sort((a,b)=>b.relative-a.relative);
+ return {spectrum,max,dominant:max>0?strongest*resolution:0,peaks:peaks.slice(0,6),rms:level,crest,variation,clipping:clip/samples.length,bands:bands.map(x=>x/Math.max(total,1e-20)),profile:profile.map(x=>x/Math.max(total,1e-20)),usable:level>-55&&clip/samples.length<.01,duration:samples.length/RATE,frames};
+}
+async function decode(blob){
+ if(blob.size>25*1024*1024)throw Error("File exceeds the 25 MB limit.");
+ const AudioCtx=window.AudioContext||window.webkitAudioContext;
+ if(!AudioCtx)throw Error("This browser has no Web Audio support.");
+ const ctx=new AudioCtx();let decoded;
+ try{decoded=await ctx.decodeAudioData(await blob.arrayBuffer());}finally{await ctx.close();}
+ if(decoded.duration<3)throw Error("Use a recording of at least 3 seconds.");
+ const duration=Math.min(MAX_SECONDS,decoded.duration);
+ const offline=new OfflineAudioContext(1,Math.floor(RATE*duration),RATE);
+ const source=offline.createBufferSource();source.buffer=decoded;source.connect(offline.destination);source.start();
+ const buffer=await offline.startRendering();
+ return new Float32Array(buffer.getChannelData(0));
+}
+function wav(samples){
+ const bytes=new ArrayBuffer(44+samples.length*2),v=new DataView(bytes);
+ function str(off,t){for(let i=0;i<t.length;i++)v.setUint8(off+i,t.charCodeAt(i));}
+ str(0,"RIFF");v.setUint32(4,bytes.byteLength-8,true);str(8,"WAVE");str(12,"fmt ");v.setUint32(16,16,true);
+ v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,RATE,true);v.setUint32(28,RATE*2,true);
+ v.setUint16(32,2,true);v.setUint16(34,16,true);str(36,"data");v.setUint32(40,samples.length*2,true);
+ for(let i=0;i<samples.length;i++)v.setInt16(44+2*i,Math.round(Math.max(-1,Math.min(1,samples[i]))*32767),true);
+ return new Blob([bytes],{type:"audio/wav"});
+}
+function clearAI(){aiRevision++;$("aiOut").hidden=true;$("aiOut").textContent="";$("aiBadge").textContent="OPTIONAL";}
+function setCurrent(samples,name,synthetic=false){
+ if(baseline && baseline.synthetic!==synthetic) baseline=null;
+ current={samples,name,synthetic,features:features(samples)};
+ if(playingURL)URL.revokeObjectURL(playingURL);
+ playingURL=URL.createObjectURL(wav(samples));$("player").src=playingURL;$("player").hidden=false;
+ clearAI();render();status((synthetic?"Synthetic demo: ":"Loaded: ")+name+" · "+current.features.duration.toFixed(1)+" s","good");
+}
+async function load(blob,isBaseline=false){
+ if(!blob||busy)return;
+ lock(true);status(isBaseline?"Analyzing the healthy reference…":"Decoding and analyzing…");
+ try{
+  const samples=await decode(blob);
+  if(isBaseline){
+   const f=features(samples);
+   if(!f.usable)throw Error("Reference too quiet or clipped. Please record again.");
+   baseline={features:f,name:blob.name||"Healthy recording",synthetic:false,key:contextKey()};
+   clearAI();render();status("Healthy reference loaded.","good");
+  }else setCurrent(samples,blob.name||"Microphone recording");
+ }catch(e){status(e.message||"Unable to decode this file. Try WAV or MP3.","error");}
+ finally{lock(false);}
+}
+function synth(noisy){
+ const s=new Float32Array(RATE*8),base=device==="transformer"?Number($("mains").value||50)*2:device==="pump"?47:device==="motor"?25:38;
+ const f=Number.isFinite(base)?base:100;
+ let seed=42;
+ for(let i=0;i<s.length;i++){
+  const t=i/RATE;seed=(Math.imul(seed,1664525)+1013904223)>>>0;
+  const noise=(seed/4294967296-.5)*2;
+  let v=.12*Math.sin(2*Math.PI*f*t)+.043*Math.sin(2*Math.PI*2*f*t)+.012*Math.sin(2*Math.PI*3*f*t)+.006*noise;
+  if(noisy){
+   const phase=t%(device==="transformer"?.19:.12);
+   const impact=Math.exp(-phase*80);
+   v+=.12*impact*noise+.28*impact*Math.sin(2*Math.PI*1240*t)+.07*Math.sin(2*Math.PI*4*f*t);
+   if(device==="pump")v+=.075*noise;
+  }
+  s[i]=v;
+ }
+ return s;
+}
+function spectralDistance(a,b){return a.profile.reduce((n,x,i)=>n+Math.abs(x-b.profile[i]),0)/2;}
+function candidateData(f){
+ const findings=[],sym=$("symptom").value,high=f.bands[3]+f.bands[4];
+ const transients=f.crest>5||f.variation>.35;
+ const rough=high>.12||transients||sym==="rattle"||sym==="grind";
+ const tone=f.peaks.length>0&&f.peaks[0].relative===0;
+ const rpm=Number($("rpm").value),rotation=rpm/60;
+ if(rpm>0&&tone&&Math.abs(f.dominant-rotation)<=Math.max(3,rotation*.08))
+  findings.push({title:"Rotation-related tone",evidence:"Dominant peak near supplied shaft speed",detail:"A speed-related source is plausible. A technician can distinguish normal rotation, imbalance, looseness and other sources using vibration and inspection."});
+ if(device==="transformer" && $("mains").value!=="unknown" && tone){
+  const twice=2*Number($("mains").value);
+  if(Math.abs(f.dominant-twice)<5) findings.push({title:"Mains-related hum",evidence:"Dominant tone near "+twice+" Hz",detail:"Core magnetostriction can produce hum at twice mains frequency. Compare with its normal sound under the same load. Changes need qualified electrical inspection."});
+ }
+ if(rough&&device!=="transformer"){
+  const evidence=transients?"Transient or varying amplitude detected":high>.12?"Elevated upper-band energy in this recording":"User-reported rough or rattling sound";
+  if(device==="pump")findings.push({title:"Flow noise / possible cavitation",evidence,detail:"Rattling can accompany cavitation, air entrainment or mechanical contact. Ask a technician to check the pump's operating point and suction conditions."});
+  findings.push({title:device==="fan"?"Blade, mounting or bearing noise":"Mechanical rubbing, mounting or bearing noise",evidence,detail:"These are candidate inspection areas when rough or impulsive noise is present. A technician should inspect the stationary, isolated machine and compare vibration data."});
+ }
+ if(sym==="hum"&&device!=="transformer")findings.push({title:"Tonal or structural resonance",evidence:"User-reported louder hum",detail:"A new hum may reflect a changed operating state or mechanical/electromagnetic resonance. Compare identical speed and load and consult a technician."});
+ if(sym==="whine")findings.push({title:"High-pitched sound source",evidence:"User-reported whining / squealing",detail:"Potential sources include normal drive tones, friction or airflow. Frequency alone cannot distinguish them."});
+ if(sym==="surge"||f.variation>.35)findings.push({title:"Changing sound level",evidence:"Observed or reported amplitude variation",detail:"Startup, load changes, microphone movement or cycling can change the sound. Repeat the recording under steady, matched conditions."});
+ if(!findings.length)findings.push({title:"No specific explanation supported",evidence:"Available sound features are insufficient",detail:"Collect a verified healthy recording under matching conditions and describe when the unusual sound occurs. A steady tone or absence of a detected pattern cannot establish machine health."});
+ return findings;
+}
+function render(){
+ const f=current?.features;const match=matchedBaseline();const dist=match&&f.usable?spectralDistance(f,baseline.features):null;
+ $("refLegend").hidden=!match;
+ $("resultBadge").textContent=!f?"STANDBY":current.synthetic?"SIMULATED":!f.usable?"LOW QUALITY":match?"COMPARED":"UNBASELINED";
+ $("resultBadge").className="pill "+(!f?"":current.synthetic||!f.usable?"warn":"active");
+ let summary="Awaiting a recording",detail="Select a device and add a sound to begin frequency analysis.";
+ let findings=[];
+ if(f){
+  if(!f.usable){summary="Recording quality is insufficient";detail="Signal is very quiet or heavily clipped after resampling. Record again for interpretation.";}
+  else if(current.synthetic){summary="Simulated acoustic change";detail="Generated test audio with extra tones and impacts. This is illustrative, not measured machine data.";}
+  else if(match){summary=dist>=.25?"Spectral change observed":"Reference comparison complete";detail="Shape difference is "+(dist*100).toFixed(1)+"% (0–100% distance). The experimental 25% flag is uncalibrated and may reflect noise, speed or recording differences.";}
+  else {summary="Acoustic signature extracted";detail="No matching healthy reference. Measured features support cautious inspection hypotheses only.";}
+  if(f.usable)findings=candidateData(f);
+  else findings=[{title:"Repeat the recording",evidence:"Signal quality check",detail:"Use a suitable recording distance and a 3–30 second clip. Avoid clipping and unrelated noise."}];
+ }
+ $("assessment").textContent=summary;$("assessmentDetail").textContent=detail;
+ $("dominant").textContent=f?.usable?f.dominant.toFixed(1):"—";
+ $("rms").textContent=f?f.rms.toFixed(1):"—";$("crest").textContent=f?.usable?f.crest.toFixed(2):"—";
+ $("distance").textContent=dist!==null?(dist*100).toFixed(1)+"%":"—";
+ $("duration").textContent=f?f.duration.toFixed(1)+" s · 16 kHz mono":"No sound loaded";
+ $("bands").replaceChildren(...BAND_NAMES.map((name,i)=>{
+  const row=document.createElement("div");row.className="band";const value=f?.usable?f.bands[i]*100:0;
+  const label=document.createElement("span");label.textContent=name;
+  const track=document.createElement("div");track.className="track";const fill=document.createElement("div");fill.className="fill";fill.style.width=value+"%";track.append(fill);
+  const out=document.createElement("output");out.textContent=f?.usable?value.toFixed(1)+"%":"—";row.append(label,track,out);return row;
+ }));
+ $("peakList").replaceChildren(...(f?.usable&&f.peaks.length?f.peaks.map(p=>{
+  const li=document.createElement("li"),hz=document.createElement("strong"),rel=document.createElement("span");
+  hz.textContent=p.hz.toFixed(1)+" Hz";rel.textContent=p.relative.toFixed(1)+" dB";li.append(hz,rel);return li;
+ }):[Object.assign(document.createElement("li"),{textContent:"No usable peaks yet."})]));
+ $("hypotheses").replaceChildren(...(findings.length?findings:[{title:"Waiting for acoustic data",detail:"Add a recording to see observations and possible inspection areas."}]).map(item=>{
+  const el=document.createElement("div");el.className="hyp";const t=document.createElement("strong");t.textContent=item.title;el.append(t);
+  if(item.evidence){const e=document.createElement("p");e.className="evidence";e.textContent=item.evidence;el.append(e);}
+  const p=document.createElement("p");p.textContent=item.detail;el.append(p);return el;
+ }));
+ report=f?{version:"0.1.0",source:current.name,synthetic:current.synthetic,context:context(),symptom:$("symptom").value,durationSeconds:f.duration,dominantHz:f.usable?f.dominant:null,rmsDbFS:f.rms,crestFactor:f.usable?f.crest:null,rmsVariation:f.variation,clippedFraction:f.clipping,quality:f.usable?"usable for exploration":"insufficient",peaks:f.usable?f.peaks:[],bandEnergy:f.usable?f.bands:[],bandEdgesHz:BAND_EDGES,reference:match?baseline.name:null,spectralDistance:dist,summary,findings,limitations:"Unvalidated experimental measurements. No fault probability or safety certification."}:null;
+ draw();syncControls();
+}
+function canvasSetup(id){
+ const canvas=$(id),w=canvas.clientWidth,h=canvas.clientHeight,dpr=Math.min(window.devicePixelRatio||1,2);
+ canvas.width=Math.max(1,Math.round(w*dpr));canvas.height=Math.max(1,Math.round(h*dpr));
+ const ctx=canvas.getContext("2d");ctx.scale(dpr,dpr);ctx.font="10px monospace";ctx.lineWidth=1;
+ return {ctx,w,h};
+}
+function draw(){
+ const {ctx,w,h}=canvasSetup("spectrum"),left=43,right=10,top=11,bottom=25,gw=Math.max(1,w-left-right),gh=Math.max(1,h-top-bottom),maxHz=Number($("range").value);
+ ctx.strokeStyle="#2b3c3c";ctx.fillStyle="#8fa7a2";
+ for(let i=0;i<=4;i++){const y=top+gh*i/4;ctx.beginPath();ctx.moveTo(left,y);ctx.lineTo(w-right,y);ctx.stroke();ctx.textAlign="right";ctx.fillText(-20*i+" dB",left-5,y+3);}
+ for(let i=0;i<=4;i++){const x=left+gw*i/4;ctx.beginPath();ctx.moveTo(x,top);ctx.lineTo(x,top+gh);ctx.stroke();ctx.textAlign=i===0?"left":i===4?"right":"center";ctx.fillText(Math.round(maxHz*i/4)+" Hz",x,h-7);}
+ function line(f,color){
+  if(!f?.usable||!f.max)return;
+  const resolution=RATE/FFT_SIZE;ctx.strokeStyle=color;ctx.lineWidth=1.3;ctx.beginPath();let started=false;
+  for(let k=Math.ceil(20/resolution);k<f.spectrum.length&&k*resolution<=maxHz;k++){
+   const x=left+k*resolution/maxHz*gw,y=top+gh*Math.max(0,Math.min(80,-db(f.spectrum[k]/f.max)))/80;
+   if(!started){ctx.moveTo(x,y);started=true;}else ctx.lineTo(x,y);
+  }
+  ctx.stroke();
+ }
+ if(matchedBaseline())line(baseline.features,"#e6af75");line(current?.features,"#55d9b2");
+ const wave=canvasSetup("waveform"),wc=wave.ctx,ww=wave.w,wh=wave.h,l=6,r=6,mid=wh/2;
+ wc.strokeStyle="#2b3c3c";for(let i=0;i<=4;i++){let x=l+(ww-l-r)*i/4;wc.beginPath();wc.moveTo(x,0);wc.lineTo(x,wh);wc.stroke();}
+ wc.beginPath();wc.moveTo(l,mid);wc.lineTo(ww-r,mid);wc.stroke();
+ if(current){
+  const s=current.samples,width=Math.max(1,Math.floor(ww-l-r));
+  wc.strokeStyle="#55d9b2";wc.beginPath();
+  for(let x=0;x<width;x++){
+   const start=Math.floor(x*s.length/width),end=Math.floor((x+1)*s.length/width);let low=1,high=-1;
+   for(let j=start;j<end;j++){low=Math.min(low,s[j]);high=Math.max(high,s[j]);}
+   wc.moveTo(l+x,mid-high*mid*.9);wc.lineTo(l+x,mid-low*mid*.9);
+  }wc.stroke();
+ }
+}
+function download(){
+ if(!report)return;const blob=new Blob([JSON.stringify(report,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob);
+ const link=document.createElement("a");link.href=url;link.download="echo-load-analysis.json";link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+document.querySelectorAll(".device").forEach(btn=>btn.addEventListener("click",()=>{
+ if(btn.dataset.device===device)return;device=btn.dataset.device;
+ document.querySelectorAll(".device").forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));
+ if(current?.synthetic){current=null;baseline=null;$("player").hidden=true;$("player").removeAttribute("src");status("Device changed. Add a recording or try the demo.");}
+ clearAI();render();
+}));
+for(const id of ["model","mode","rpm","mains","symptom"])$(id).addEventListener("change",()=>{clearAI();render();});
+$("file").addEventListener("change",e=>{load(e.target.files[0]);e.target.value="";});
+$("baselineFile").addEventListener("change",e=>{load(e.target.files[0],true);e.target.value="";});
+$("drop").addEventListener("dragover",e=>{e.preventDefault();$("drop").classList.add("drag");});
+$("drop").addEventListener("dragleave",()=> $("drop").classList.remove("drag"));
+$("drop").addEventListener("drop",e=>{e.preventDefault();$("drop").classList.remove("drag");load(e.dataTransfer.files[0]);});
+$("uploadBase").onclick=()=>{if($("mode").value==="steady")$("baselineFile").click();};
+$("saveBase").onclick=()=>{if(!current||current.synthetic||!current.features.usable||$("mode").value!=="steady")return;baseline={features:current.features,name:current.name,synthetic:false,key:contextKey()};clearAI();render();status("Current recording saved as your healthy reference.","good");};
+$("clearBase").onclick=()=>{baseline=null;clearAI();render();status("Healthy reference cleared.");};
+$("demo").onclick=()=>{
+ lock(true);try {
+ $("mode").value="steady";$("symptom").value="unknown";
+ const healthy=features(synth(false));baseline={features:healthy,name:"Synthetic healthy reference",synthetic:true,key:contextKey()};
+ setCurrent(synth(true),"Simulated machine noise",true);
+ }finally{lock(false);}
+};
+$("export").onclick=download;
+$("record").onclick=async()=>{
+ if(busy)return;
+ if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){status("Microphone recording is unavailable here. Open on HTTPS/localhost or upload a sound.","error");return;}
+ lock(true);status("Requesting microphone access…");
+ const chunks=[];
+ try{
+  stream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+  recorder=new MediaRecorder(stream);
+  recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};
+  recorder.onerror=()=>{clearInterval(timer);stream?.getTracks().forEach(t=>t.stop());lock(false);status("Microphone recording failed.","error");};
+  recorder.onstop=async()=>{
+   clearInterval(timer);stream?.getTracks().forEach(t=>t.stop());const blob=new Blob(chunks,{type:recorder.mimeType||"audio/webm"});
+   recorder=null;stream=null;lock(false);await load(blob);
+  };
+  recorder.start();recordStart=Date.now();$("stop").disabled=false;status("Recording… 0 s");
+  timer=setInterval(()=>{const seconds=(Date.now()-recordStart)/1000;status("Recording… "+Math.floor(seconds)+" / 30 s");if(seconds>=MAX_SECONDS&&recorder?.state==="recording")recorder.stop();},200);
+ }catch(e){stream?.getTracks().forEach(t=>t.stop());recorder=null;stream=null;lock(false);status("Microphone unavailable. Allow access or upload an audio file.","error");}
+};
+$("stop").onclick=()=>{if(recorder?.state==="recording"){recorder.stop();$("stop").disabled=true;}};
+function dataURL(blob){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(blob);});}
+$("aiRun").onclick=async()=>{
+ if(!current||!report||current.synthetic||!current.features.usable)return;
+ const access=$("access").value;if(!access){$("aiOut").hidden=false;$("aiOut").textContent="Enter the private access code for your configured Echo-Load server.";return;}
+ const revision=++aiRevision;
+ $("aiRun").disabled=true;$("aiBadge").textContent="ANALYZING";$("aiOut").hidden=false;$("aiOut").textContent="Sending audio and measured features…";
+ try{
+  const audio=await dataURL(wav(current.samples));
+  const response=await fetch("/api/analyze",{method:"POST",headers:{"Content-Type":"application/json","X-Echo-Access":access},body:JSON.stringify({audio,report}),signal:AbortSignal.timeout(100000)});
+  const data=await response.json().catch(()=>({error:"AI endpoint unavailable. Run the included server."}));
+  if(!response.ok)throw Error(data.error||"Server returned "+response.status);
+  if(revision!==aiRevision)return;
+  $("aiOut").textContent=data.analysis;$("aiBadge").textContent="GPT RESPONSE";
+ }catch(e){if(revision===aiRevision){$("aiOut").textContent=e.message||"AI request failed.";$("aiBadge").textContent="UNAVAILABLE";}}
+ finally{if(revision===aiRevision)syncControls();}
+};
+window.addEventListener("resize",draw);window.addEventListener("pagehide",()=>{stream?.getTracks().forEach(t=>t.stop());if(playingURL)URL.revokeObjectURL(playingURL);});
+render();
+</script>
+</body>
+</html>
