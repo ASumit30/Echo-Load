@@ -1,0 +1,5 @@
+numpy>=2.3,<3
+scipy>=1.17,<2
+scikit-learn>=1.8,<2
+requests>=2.32,<3
+remotezip>=0.12,<1

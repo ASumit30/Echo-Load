@@ -16,6 +16,7 @@
 | VII-R | Two-stage gating, unknown fault novelty scores, additive Gaussian-noise robustness, quality abstention | [Report](phases/vii-r/REPORT.md) | No candidate satisfies safe false-alarm and unknown-fault requirements; +10 dB SNR noise severely worsens healthy alarms. |
 | VII-S | Cross-lab FSTF↔Ottawa acoustic fault-transfer test, four common bearing states, load-matched control and OOD check | [Report](phases/vii-s/REPORT.md) · [Code](phases/vii-s/run_cross_lab.py) | **External transfer failed:** hybrid FSTF→Ottawa 10/45; Ottawa→FSTF 5/24; every Ottawa target predicted inner-race fault. Not deployable. |
 | VII-T | Source-only acoustic spectral normalization, internal group CV and cross-lab OOD abstention audit | [Report](phases/vii-t/REPORT.md) · [Executable](phases/vii-t/run_vii_t.py) | Post-hoc envelope z-shape 25/45 FSTF→Ottawa and 8/24 reverse, **but** source-only selection yields only 10/45 and 6/24; not a validated general improvement. Independent runner replay blocked by dataset API 502; [status](phases/vii-t/REPLAY_STATUS.md). |
+| VII-U | Preregistered third-source MAFAULDA microphone evaluation, original-file SHA-256 checks and provisional fault-label audit | [Prereg](phases/vii-u/PREREGISTRATION.md) · [Sampling lock](phases/vii-u/TARGET_SELECTION.md) · [Report](phases/vii-u/REPORT.md) · [Predictions](phases/vii-u/results_measured.json) | **Generalization failed:** frozen and envelope candidate each 7/32, outer-race 0/8; inner-race folder mapping provisional. No model deployed. |
 
 ## Reproduction
 
