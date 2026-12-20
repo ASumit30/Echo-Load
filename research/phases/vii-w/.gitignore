@@ -1,0 +1,12 @@
+# NEVER commit institutional documents, supervisor signatures or raw lab data.
+private_evidence/
+signed_forms/
+raw_recordings/
+recordings/
+meeting_private_notes/
+*.wav
+*.flac
+*.mp3
+*.mp4
+__pycache__/
+*.pyc

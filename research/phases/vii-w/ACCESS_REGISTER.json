@@ -1,0 +1,47 @@
+{
+  "phase": "VII-W",
+  "as_of_date": "2026-12-21",
+  "project": "Echo-Load",
+  "institution": "Veer Surendra Sai University of Technology, Burla",
+  "status": "research_shortlist_only",
+  "physical_recordings_acquired": 0,
+  "faculty_contacts": [
+    {"role": "EEE HoD / home-department sponsor", "name": "Dr. Gyan Ranjan Biswal", "public_email": "hod_eee@vssut.ac.in", "state": "not_contacted", "source": "https://www.vssut.ac.in/department/electrical-electronics-engineering/"},
+    {"role": "Mechanical Engineering HoD", "name": "Dr. Prasanta Kumar Pradhan", "public_email": "pkpradhan_me@vssut.ac.in", "state": "not_contacted", "source": "https://www.vssut.ac.in/department/mechanical-engineering/"},
+    {"role": "Bearing dynamics and condition monitoring consultation", "name": "Dr. Sumanta Panda", "public_email": "spanda_me@vssut.ac.in", "state": "not_contacted", "source": "https://www.vssut.ac.in/images/documents/Information%20Brochure%202024-25.pdf"},
+    {"role": "EEE measurement and instrumentation consultation", "name": "Dr. Bibhuti Prasad Sahoo", "public_email": "bpsahoo_eee@vssut.ac.in", "state": "not_contacted", "source": "https://www.vssut.ac.in/department/faculty-profile/electrical-electronics-engineering/bibhuti-prasad-sahoo"}
+  ],
+  "permissions": {
+    "faculty_sponsor_consented": false,
+    "walkthrough_approval_written": false,
+    "operation_approval_written": false,
+    "machine_specific_risk_assessment_signed": false,
+    "trained_machine_operator_assigned": false,
+    "lab_manager_signed_off": false,
+    "data_rights_written": false
+  },
+  "capabilities": {
+    "guarded_interchangeable_bearing_rig": "unverified",
+    "emergency_stop_and_ratings_verified": "unverified",
+    "verified_independent_specimens": "unverified",
+    "conditioned_microphone": "unverified",
+    "conditioned_accelerometer": "unverified",
+    "isolated_conditioned_tachometer": "unverified",
+    "common_clock_three_channel_48khz_daq": "unverified",
+    "pre_post_sensor_calibration": "unverified",
+    "speed_and_load_within_signed_machine_limits": "unverified",
+    "guarding_earthing_ppe_approved": "unverified",
+    "secure_data_storage": "unverified"
+  },
+  "evidence_references": {
+    "faculty_approval": "",
+    "walkthrough_approval": "",
+    "operation_authorization": "",
+    "risk_assessment": "",
+    "operator_and_lab_manager": "",
+    "instrumentation_validation": "",
+    "specimen_inspection": "",
+    "data_governance": ""
+  },
+  "notes": "The listed contacts and lab web pages do not authorize physical experiments. This record is intentionally a NO-GO pending human and institutional approval."
+}

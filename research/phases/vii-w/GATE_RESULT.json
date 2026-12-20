@@ -1,0 +1,42 @@
+{
+  "blocker_count": 26,
+  "capability_blockers": [
+    "guarded_interchangeable_bearing_rig",
+    "emergency_stop_and_ratings_verified",
+    "verified_independent_specimens",
+    "conditioned_microphone",
+    "conditioned_accelerometer",
+    "isolated_conditioned_tachometer",
+    "common_clock_three_channel_48khz_daq",
+    "pre_post_sensor_calibration",
+    "speed_and_load_within_signed_machine_limits",
+    "guarding_earthing_ppe_approved",
+    "secure_data_storage"
+  ],
+  "evidence_blockers": [
+    "faculty_approval",
+    "walkthrough_approval",
+    "operation_authorization",
+    "risk_assessment",
+    "operator_and_lab_manager",
+    "instrumentation_validation",
+    "specimen_inspection",
+    "data_governance"
+  ],
+  "faculty_sponsorship_documented": false,
+  "permission_blockers": [
+    "faculty_sponsor_consented",
+    "walkthrough_approval_written",
+    "operation_approval_written",
+    "machine_specific_risk_assessment_signed",
+    "trained_machine_operator_assigned",
+    "lab_manager_signed_off",
+    "data_rights_written"
+  ],
+  "phase": "VII-W",
+  "physical_recordings_acquired": 0,
+  "safe_to_operate_asserted_by_software": false,
+  "status": "NO_GO_FOR_PHYSICAL_ACQUISITION",
+  "walkthrough_permission_documented": false,
+  "warning": "An administrative checklist is not proof of an actual signed approval, functioning guard, safe rig, or tested synchronization. A qualified supervisor must inspect and independently authorize all activity."
+}

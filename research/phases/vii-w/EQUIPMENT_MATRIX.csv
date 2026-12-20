@@ -1,0 +1,15 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: EQUIPMENT_MATRIX.csv>
+index,item,criticality,proposed_requirement,public_source_evidence,verified_available,action_to_verify
+0,Enclosed rotating-machine bench,hard,Guarded; interchangeable bearing housing; rated 900/1200/1500 RPM; emergency stop,ME dynamic/vibration lab listed; suitable rig NOT established,no,Mechanical HoD and machine operator inspect specifications
+1,Independent fault-bearing specimens,hard,12 physically identifiable bearings across 4 categories with inspected defect locations,No verified availability,no,Mechanical mentor and independent inspector review provenance
+2,Trained supervisor and operator,hard,Written agreement and named operator for all live rotation,No approvals received,no,ME/EEE HoDs and lab manager
+3,Measurement microphone chain,hard,Known sensitivity; controlled stand; calibrated front end; fixed placement,No inventory of suitable microphone confirmed,no,Instrumentation mentor and lab technician
+4,Housing accelerometer chain,hard,Calibrated sensor and suitable signal conditioner; mounting approval,No inventory confirmed,no,Instrumentation mentor check IEPE/other excitation
+5,Conditioned tachometer chain,hard,Isolated tach pulse with documented pulses per revolution,No inventory confirmed,no,Electrical mentor verify voltage and isolation
+6,Synchronous acquisition recorder,hard,Common-clock three-channel 48 kHz acquisition with measured channel skew,No such DAQ verified,no,Lab engineer inspect hardware capabilities
+7,Acoustic and vibration calibration,hard,Documented pre/post calibration and ambient background baselines,No calibration devices confirmed,no,Lab metrology/measurement custodian
+8,Load control and ratings,hard,Two pre-approved loads with machine-specific documented safe envelope,0 N and 20 N only provisional placeholders in VII-V,no,Machine supervisor to authorize or revise preregistration
+9,Electrical protection,hard,RCD/earthing/current protection and tested emergency cutoff as assessed by lab,No machine-specific safety signoff,no,Lab safety and electrical staff review
+10,Encrypted raw data storage,hard,Controlled access and backup with approved data ownership,Institutional data rights not obtained,no,Faculty and lab manager agree data-governance plan
+11,Spare phones / consumer USB microphones,not_substitute,Cannot replace common-clock three-channel conditioned chain,General instrumentation limitation,no,Do not infer suitable synchronization

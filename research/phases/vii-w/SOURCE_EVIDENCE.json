@@ -1,0 +1,11 @@
+{
+  "checked_on": "2026-12-21",
+  "web_sources": [
+    {"type": "official_university_department", "name": "VSSUT Electrical and Electronics Engineering", "url": "https://www.vssut.ac.in/department/electrical-electronics-engineering/", "supports": ["department head name and departmental email", "stated research themes including DSP and instrumentation"], "does_not_support": ["available fault-bearing rig", "specific synchronized DAQ", "permission for a student experiment"]},
+    {"type": "official_university_department", "name": "VSSUT Mechanical Engineering", "url": "https://www.vssut.ac.in/department/mechanical-engineering/", "supports": ["department head name and departmental contact"], "does_not_support": ["live availability of guarded defect-bearing equipment", "specimen inventory", "faculty agreement"]},
+    {"type": "official_university_laboratory_listing_development_site", "name": "Mechanical Dynamic and Vibration Laboratory", "url": "https://dev.vssut.ac.in/department/laboratory/mechanical-engineering/", "supports": ["listing of a mechanical Dynamic and Vibration Laboratory", "listed bench equipment"], "does_not_support": ["interchangeable bearing diagnostic rig", "hardware status or safety", "laboratory access"]},
+    {"type": "official_university_faculty_profile", "name": "Dr. Bibhuti Prasad Sahoo", "url": "https://www.vssut.ac.in/department/faculty-profile/electrical-electronics-engineering/bibhuti-prasad-sahoo", "supports": ["measurement and instrumentation specialization", "public official email"], "does_not_support": ["instrument availability", "faculty consent"]},
+    {"type": "official_university_brochure_dated", "name": "VSSUT Information Brochure 2024-25", "url": "https://www.vssut.ac.in/images/documents/Information%20Brochure%202024-25.pdf", "supports": ["historical academic contact for Sumanta Panda and research area"], "does_not_support": ["current role and faculty availability", "specific fault specimens"]},
+    {"type": "existing_project_research_protocol", "name": "Echo-Load Phase VII-V protocol", "url": "https://github.com/ASumit30/Echo-Load/blob/research/phase-vii/research/phases/vii-v/PROTOCOL.md", "supports": ["12-bearing 216-recording feasibility design", "synchronization and specimen-split requirements"], "does_not_support": ["physical approval", "actual recordings"]}
+  ]
+}
