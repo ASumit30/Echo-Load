@@ -39,6 +39,18 @@ class TestVII_T(unittest.TestCase):
     def test_deterministic_tiebreak(self):
         cv={typ:{'macro_f1':.5} for typ in m.METHODS}
         self.assertEqual(m.choose_from_source(cv),'frozen_hybrid')
+    def test_gateway_remotezip_retry_classification(self):
+        # Exercise the classifier without a network-installed remotezip dependency.
+        import sys, types
+        from unittest.mock import patch
+        class FakeRemoteIOError(Exception):
+            pass
+        fake = types.SimpleNamespace(RemoteIOError=FakeRemoteIOError)
+        with patch.dict(sys.modules, {'remotezip':fake}):
+            self.assertTrue(m.is_transient_upstream_error(FakeRemoteIOError('502 Server Error: Bad Gateway')))
+            self.assertTrue(m.is_transient_upstream_error(FakeRemoteIOError('503 Server Error: Service Unavailable')))
+            self.assertFalse(m.is_transient_upstream_error(FakeRemoteIOError('404 Not Found')))
+            self.assertFalse(m.is_transient_upstream_error(ValueError('502 Server Error')))
     def test_frozen_hash(self):
         self.assertEqual(m.hashlib.sha256(m.FROZEN_PATH.read_bytes()).hexdigest(),m.FROZEN_SHA256)
 

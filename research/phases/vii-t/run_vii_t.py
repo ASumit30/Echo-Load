@@ -247,6 +247,18 @@ def experiment(fstf,ottawa):
               'OOD threshold from source-only 95th-percentile leave-group-out distances; not a calibrated guarantee']}
 
 
+
+def is_transient_upstream_error(err):
+    # remotezip wraps the provider's HTTP 502/503 in RemoteIOError, which is
+    # NOT requests.exceptions.HTTPError. Retry only these two gateway codes.
+    import requests
+    from remotezip import RemoteIOError
+    if not isinstance(err, (requests.exceptions.HTTPError, RemoteIOError)):
+        return False
+    msg = str(err)
+    return any(f'{code} ' in msg or f'{code}:' in msg for code in (502,503))
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--fstf-zip',type=Path,default=None)
@@ -259,8 +271,7 @@ def main():
     except Exception as err:
         # A transient official Mendeley redirect/Range 502 may be recoverable via
         # the SAME official ZIP's short-lived signed S3 URL, no mirror substitutions.
-        import requests
-        if not isinstance(err, requests.exceptions.HTTPError) or err.response is None or err.response.status_code not in (502,503):
+        if not is_transient_upstream_error(err):
             raise
         stream=sess.get(base.OTTAWA_URL,stream=True,timeout=45)
         stream.raise_for_status()
