@@ -1,0 +1,16 @@
+{
+  "phase": "VII-U",
+  "date": "2026-12-21",
+  "full_prediction_repository_path": "research/phases/vii-u/results_measured.json",
+  "preregistration_commits": ["192f7a05df5cdf73ba460a9c2cefb0565f885a3f", "6b1f99be644a3fba4fa454477d08fb4399c50eb1"],
+  "train_sources": {"FSTF": 24, "Ottawa": 45},
+  "target_source": "MAFAULDA UFRJ",
+  "target_original_recordings": 32,
+  "target_speed_bins_rpm": [900, 1200, 1500, 1800, 2100, 2400, 2700, 3000],
+  "mapping_warning": "underhang/cage_fault is provisionally mapped to inner race; not physically confirmed",
+  "frozen_hybrid": {"correct": 7, "total": 32, "accuracy": 0.21875, "macro_f1": 0.17396, "healthy_false_alarms": 4, "healthy_total": 8, "unambiguous_correct": 6, "unambiguous_total": 24, "low_speed_correct": 3, "low_speed_total": 16, "high_speed_correct": 4, "high_speed_total": 16},
+  "envelope_shape": {"correct": 7, "total": 32, "accuracy": 0.21875, "macro_f1": 0.1239, "healthy_false_alarms": 2, "healthy_total": 8, "unambiguous_correct": 6, "unambiguous_total": 24, "low_speed_correct": 3, "low_speed_total": 16, "high_speed_correct": 4, "high_speed_total": 16},
+  "function_level_committed_replay": "passed: identical source features and all 64 per-record predictions",
+  "independent_full_download_replay": "blocked: official FSTF dataset HTTP 502, integrity gate correctly rejected JSON gateway body",
+  "approved_for_production": false
+}

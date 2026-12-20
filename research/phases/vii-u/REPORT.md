@@ -74,3 +74,13 @@ The preregistered third-source result **does not replicate** the selective Phase
 ## Reproducibility and scope
 
 The initial experiment executed on all SHA-recorded files and the unmodified source-trained models; eight offline unit tests passed for the packaged Python runner. An independent end-to-end execution of the repackaged runner **has not yet been established** unless its execution log is separately appended. Full per-record predictions and original CSV SHA-256 digests are saved in `results_measured.json` in the GitHub research branch. Raw third-party data, main branch, Vercel and production website remain untouched.
+
+## Descriptive speed-range breakdown (post-hoc subgroup; not a separate benchmark)
+
+- In the four target speed bins at or below 1,800 RPM, each model classified **3/16** recordings correctly.
+- In the four target speed bins above 1,800 RPM, each model classified **4/16** recordings correctly.
+- This does not establish invariance to speed, but makes it clear that poor accuracy was **not confined solely** to target speeds outside much of the training range.
+
+## Exact committed-code replay and gateway limitation
+
+The GitHub-committed runner was imported in the isolated research environment and its source-only fitting and evaluation functions replayed on the previously verified raw-data features. It produced all original **64 per-record predictions**, both confusion matrices and identical training-feature hashes. A separate fresh-download subprocess was attempted, but the **official FSTF endpoint returned HTTP 502** (and repeatedly returned HTTP 200 with a JSON gateway-error body, rejected by checksum), so full new-download replay could not finish. See [REPLAY_STATUS.md](REPLAY_STATUS.md). No results were fabricated or substituted.

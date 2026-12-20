@@ -50,3 +50,7 @@ The training source modules have had intermittent official-host 502 failures in 
 - `requirements.txt`, `SHA256SUMS`: dependencies and local research-package integrity.
 
 All research remains on branch `research/phase-vii`; **no main, production site or Vercel change**.
+
+### Replay verification
+
+The committed functions reproduced all 64 predictions and original source feature hashes on SHA-verified recordings. The separate *fresh-download* end-to-end rerun is **blocked by upstream FSTF HTTP 502**; this is not a model computation error. See [REPLAY_STATUS.md](REPLAY_STATUS.md) for exact scope. The local archive includes all source code and its offline test suite; the original full prediction JSON remains linked in the GitHub research directory.
