@@ -1,0 +1,10 @@
+features,condition,accepted,correct_accepted,healthy_accepted,healthy_false_alarms_accepted
+fft,clean2,57,40,20,4
+fft,noisy20,53,35,19,7
+fft,noisy10,50,22,19,18
+hybrid,clean2,57,45,20,2
+hybrid,noisy20,53,42,19,4
+hybrid,noisy10,50,26,19,17
+hybrid_bank,clean2,57,44,20,2
+hybrid_bank,noisy20,53,41,19,4
+hybrid_bank,noisy10,50,27,19,16

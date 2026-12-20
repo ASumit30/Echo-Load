@@ -1,0 +1,303 @@
+{
+  "dataset": {
+    "doi": "10.17632/y2px5tg92h.5",
+    "version": 5,
+    "verified_mat_files": 60,
+    "physical_bearings": 20,
+    "microphone_column_zero_based": 1,
+    "sample_rate_hz": 42000,
+    "duration_sec": 10,
+    "source_sha256_pass": 60
+  },
+  "protocol": {
+    "split": "leave-one-physical-bearing-out",
+    "folds_full": 20,
+    "test_unit": "whole_source_recording",
+    "features": "mean of 5 nonoverlapping 2-second clips",
+    "classifier": "StandardScaler + SVC(C=2,gamma=scale,class_weight=balanced)",
+    "rpm_used": "same fixed nominal 1800 RPM for all classes; raw recorded RPM and load excluded"
+  },
+  "experiments": {
+    "all_10s": {
+      "n": 60,
+      "bearings": 20,
+      "classes": [
+        "healthy",
+        "inner",
+        "outer",
+        "ball",
+        "cage"
+      ],
+      "models": {
+        "majority": [
+          20,
+          0.1,
+          0
+        ],
+        "rms": [
+          30,
+          0.4409961686,
+          9
+        ],
+        "fft": [
+          44,
+          0.7105217391,
+          4
+        ],
+        "envelope": [
+          41,
+          0.6553550543,
+          5
+        ],
+        "cepstral": [
+          44,
+          0.6856470588,
+          1
+        ],
+        "hybrid_no_rpm": [
+          47,
+          0.7654636591,
+          2
+        ],
+        "hybrid": [
+          47,
+          0.7663684211,
+          3
+        ],
+        "hybrid_bank": [
+          47,
+          0.7663684211,
+          3
+        ]
+      },
+      "hybrid_confusion": [
+        [
+          17,
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          5,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          9,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          7
+        ]
+      ],
+      "stage_correct": {
+        "healthy": 17,
+        "developing": 15,
+        "faulted": 15
+      },
+      "specimen_group_bootstrap_accuracy_95pct": [
+        0.6666666667,
+        0.8833333333
+      ]
+    },
+    "matched_load_10s": {
+      "n": 45,
+      "bearings": 15,
+      "classes": [
+        "healthy",
+        "inner",
+        "outer",
+        "cage"
+      ],
+      "excluded_bearings": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "models": {
+        "majority": [
+          15,
+          0.125,
+          0
+        ],
+        "rms": [
+          23,
+          0.4366421569,
+          5
+        ],
+        "fft": [
+          33,
+          0.7190107598,
+          2
+        ],
+        "envelope": [
+          30,
+          0.6522440393,
+          3
+        ],
+        "cepstral": [
+          30,
+          0.6351838235,
+          2
+        ],
+        "hybrid_no_rpm": [
+          35,
+          0.7574754902,
+          1
+        ],
+        "hybrid": [
+          36,
+          0.7841397849,
+          1
+        ],
+        "hybrid_bank": [
+          36,
+          0.7841397849,
+          1
+        ]
+      },
+      "hybrid_confusion": [
+        [
+          14,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          9,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          4
+        ],
+        [
+          2,
+          1,
+          0,
+          7
+        ]
+      ],
+      "specimen_group_bootstrap_accuracy_95pct": [
+        0.6666666667,
+        0.9333333333
+      ]
+    },
+    "all_2s": {
+      "n": 60,
+      "bearings": 20,
+      "models": {
+        "majority": [
+          20,
+          0.1,
+          0
+        ],
+        "rms": [
+          29,
+          0.4377,
+          12
+        ],
+        "fft": [
+          43,
+          0.6933,
+          4
+        ],
+        "envelope": [
+          38,
+          0.6121,
+          7
+        ],
+        "cepstral": [
+          42,
+          0.6595,
+          2
+        ],
+        "hybrid_no_rpm": [
+          48,
+          0.7719,
+          2
+        ],
+        "hybrid": [
+          48,
+          0.7863,
+          2
+        ],
+        "hybrid_bank": [
+          47,
+          0.7637,
+          2
+        ]
+      }
+    },
+    "matched_load_2s": {
+      "n": 45,
+      "bearings": 15,
+      "models": {
+        "majority": [
+          15,
+          0.125,
+          0
+        ],
+        "rms": [
+          25,
+          0.5097,
+          5
+        ],
+        "fft": [
+          32,
+          0.692,
+          2
+        ],
+        "envelope": [
+          30,
+          0.6522,
+          3
+        ],
+        "cepstral": [
+          30,
+          0.6352,
+          2
+        ],
+        "hybrid_no_rpm": [
+          35,
+          0.7478,
+          0
+        ],
+        "hybrid": [
+          36,
+          0.7841,
+          1
+        ],
+        "hybrid_bank": [
+          36,
+          0.7751,
+          0
+        ]
+      }
+    }
+  },
+  "warning": "Results are exploratory LOBO tests on the same test rig, not external validation. Ball faults have recorded load 0 while others load 400. Some RPM distributions differ by defect. Frozen ELAAF v2.1 was not rerun."
+}

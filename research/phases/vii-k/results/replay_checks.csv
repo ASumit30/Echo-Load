@@ -1,0 +1,17 @@
+duration,unit,raw_scores_match,fusion_scores_match,threshold_match,alarms_match
+2,fan-00,True,True,True,True
+2,fan-02,True,True,True,True
+2,fan-04,True,True,True,True
+2,fan-06,True,True,True,True
+2,pump-00,True,True,True,True
+2,pump-02,True,True,True,True
+2,pump-04,True,True,True,True
+2,pump-06,True,True,True,True
+10,fan-00,True,True,True,True
+10,fan-02,True,True,True,True
+10,fan-04,True,True,True,True
+10,fan-06,True,True,True,True
+10,pump-00,True,True,True,True
+10,pump-02,True,True,True,True
+10,pump-04,True,True,True,True
+10,pump-06,True,True,True,True

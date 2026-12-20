@@ -1,0 +1,10 @@
+features,condition,correct,macro_f1,healthy_false_alarms,fault_missed_as_healthy
+fft,clean2,43,0.6933333333333332,4,4
+fft,noisy20,41,0.6744718810601164,7,2
+fft,noisy10,30,0.5086355668829757,18,1
+hybrid,clean2,48,0.7863115104835259,2,3
+hybrid,noisy20,48,0.7931985368827474,4,1
+hybrid,noisy10,35,0.6092478195291494,17,0
+hybrid_bank,clean2,47,0.763704994192799,2,3
+hybrid_bank,noisy20,47,0.7705920205920206,4,1
+hybrid_bank,noisy10,35,0.6106593406593407,16,0

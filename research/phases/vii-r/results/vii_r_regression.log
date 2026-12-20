@@ -1,0 +1,15 @@
+test_clf_dimensions_and_labels (test_vii_r.Tests.test_clf_dimensions_and_labels) ... ok
+test_features_never_require_operating_metadata (test_vii_r.Tests.test_features_never_require_operating_metadata) ... ok
+test_frozen_identity (test_vii_r.Tests.test_frozen_identity) ... ok
+test_group_split (test_vii_r.Tests.test_group_split) ... ok
+test_matched_load_drops_entire_specimens (test_vii_r.Tests.test_matched_load_drops_entire_specimens) ... ok
+test_novelty_modes (test_vii_r.Tests.test_novelty_modes) ... ok
+test_quality_abstention_never_reports_rejection_as_classification (test_vii_r.Tests.test_quality_abstention_never_reports_rejection_as_classification) ... ok
+test_quality_proxy (test_vii_r.Tests.test_quality_proxy) ... ok
+test_two_stage_has_complete_disjoint_predictions (test_vii_r.Tests.test_two_stage_has_complete_disjoint_predictions) ... ok
+test_unknown_holdout_has_disjoint_family_groups (test_vii_r.Tests.test_unknown_holdout_has_disjoint_family_groups) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.801s
+
+OK

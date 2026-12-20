@@ -1,0 +1,13 @@
+test_bad_inputs (test_calibration.Regression.test_bad_inputs) ... ok
+test_candidates_cross_ceiling (test_calibration.Regression.test_candidates_cross_ceiling) ... ok
+test_constant_ref (test_calibration.Regression.test_constant_ref) ... ok
+test_extended_rank_preserves_lower (test_calibration.Regression.test_extended_rank_preserves_lower) ... ok
+test_finite_sample_resolution (test_calibration.Regression.test_finite_sample_resolution) ... ok
+test_frozen_saturation (test_calibration.Regression.test_frozen_saturation) ... ok
+test_no_batch_dependence (test_calibration.Regression.test_no_batch_dependence) ... ok
+test_pvalue_equivalence_and_ties (test_calibration.Regression.test_pvalue_equivalence_and_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.055s
+
+OK

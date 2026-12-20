@@ -1,0 +1,92 @@
+{
+  "protocol": {
+    "withheld_family": [
+      "I",
+      "O",
+      "B",
+      "C"
+    ],
+    "withheld_bearing_specimens_per_family": 5,
+    "known_training_bearings": 15,
+    "known_crossfit_calibration_recordings": 45,
+    "test_unknown_fault_recordings_per_family": 10,
+    "test_healthy_from_unknown_bearings_per_family": 5,
+    "threshold": "95th empirical percentile of group-cross-fitted known-reference nearest neighbor distances",
+    "features": "mean of five 2-second clips, microphone only",
+    "warning": "Not formal conformal calibration, not guaranteed 5% false rejection."
+  },
+  "models": {
+    "fft": {
+      "I": [
+        0,
+        1,
+        4.402326452985505
+      ],
+      "O": [
+        6,
+        3,
+        3.968176967835588
+      ],
+      "B": [
+        0,
+        0,
+        3.5503777634159253
+      ],
+      "C": [
+        1,
+        1,
+        4.0056595420029515
+      ]
+    },
+    "hybrid_no_rpm": {
+      "I": [
+        0,
+        1,
+        5.7474986219306565
+      ],
+      "O": [
+        6,
+        3,
+        4.594228641741567
+      ],
+      "B": [
+        0,
+        0,
+        5.331604646468753
+      ],
+      "C": [
+        0,
+        0,
+        6.20508851241858
+      ]
+    },
+    "hybrid": {
+      "I": [
+        0,
+        1,
+        6.403861955085662
+      ],
+      "O": [
+        6,
+        3,
+        5.086724722296188
+      ],
+      "B": [
+        0,
+        0,
+        6.003639139487666
+      ],
+      "C": [
+        0,
+        0,
+        6.649320350771729
+      ]
+    }
+  },
+  "meaning_per_model_list": [
+    "unknown_fault_recordings_rejected_out_of_10",
+    "healthy_recordings_rejected_out_of_5",
+    "distance_threshold"
+  ],
+  "interpretation": "Negative result; poor unknown fault recognition. Model cannot be promoted."
+}

@@ -1,0 +1,449 @@
+{
+  "dataset": {
+    "name": "University of Ottawa Rolling-element Dataset UORED-VAFCLS",
+    "doi": "10.17632/y2px5tg92h.5",
+    "license": "CC BY 4.0",
+    "sample_rate_hz": 42000,
+    "bearing_ids": 20,
+    "original_mat_recordings": 60,
+    "sha256_checks_passed": 60,
+    "microphone_channel_zero_based": 1,
+    "confound": "ball defect files record load 0, others 400"
+  },
+  "provenance": {
+    "real_audio_access": "Firecrawl isolated Python execution",
+    "date": "2026-12-20",
+    "frozen_comparator": "Phase VII-Q, reproduced exactly for 10-second baseline",
+    "note": "The stored values were copied from the real execution logs. No independent end-to-end execution of THIS packaged script was possible in the local offline container."
+  },
+  "closed_set": [
+    {
+      "subset": "all",
+      "features": "fft",
+      "original_correct": 44,
+      "original_macro_f1": 0.7105217391304348,
+      "original_false_alarms": 4,
+      "original_missed_faults": 4,
+      "two_stage_correct": 45,
+      "two_stage_macro_f1": 0.7300575170779775,
+      "two_stage_false_alarms": 3,
+      "two_stage_missed_faults": 5,
+      "gate_correct": 52,
+      "gate_false_alarms": 3,
+      "gate_detected_faults": 35,
+      "gate_fault_total": 40
+    },
+    {
+      "subset": "all",
+      "features": "hybrid_no_rpm",
+      "original_correct": 47,
+      "original_macro_f1": 0.7654636591478696,
+      "original_false_alarms": 2,
+      "original_missed_faults": 4,
+      "two_stage_correct": 46,
+      "two_stage_macro_f1": 0.7523593073593074,
+      "two_stage_false_alarms": 3,
+      "two_stage_missed_faults": 5,
+      "gate_correct": 52,
+      "gate_false_alarms": 3,
+      "gate_detected_faults": 35,
+      "gate_fault_total": 40
+    },
+    {
+      "subset": "all",
+      "features": "hybrid",
+      "original_correct": 47,
+      "original_macro_f1": 0.7663684210526316,
+      "original_false_alarms": 3,
+      "original_missed_faults": 3,
+      "two_stage_correct": 46,
+      "two_stage_macro_f1": 0.7523593073593074,
+      "two_stage_false_alarms": 3,
+      "two_stage_missed_faults": 5,
+      "gate_correct": 52,
+      "gate_false_alarms": 3,
+      "gate_detected_faults": 35,
+      "gate_fault_total": 40
+    },
+    {
+      "subset": "all",
+      "features": "hybrid_bank",
+      "original_correct": 47,
+      "original_macro_f1": 0.7663684210526316,
+      "original_false_alarms": 3,
+      "original_missed_faults": 3,
+      "two_stage_correct": 47,
+      "two_stage_macro_f1": 0.7662297392529951,
+      "two_stage_false_alarms": 2,
+      "two_stage_missed_faults": 5,
+      "gate_correct": 53,
+      "gate_false_alarms": 2,
+      "gate_detected_faults": 35,
+      "gate_fault_total": 40
+    },
+    {
+      "subset": "loadmatched",
+      "features": "fft",
+      "original_correct": 33,
+      "original_macro_f1": 0.7190107597716293,
+      "original_false_alarms": 2,
+      "original_missed_faults": 5,
+      "two_stage_correct": 33,
+      "two_stage_macro_f1": 0.7132068311195446,
+      "two_stage_false_alarms": 2,
+      "two_stage_missed_faults": 3,
+      "gate_correct": 40,
+      "gate_false_alarms": 2,
+      "gate_detected_faults": 27,
+      "gate_fault_total": 30
+    },
+    {
+      "subset": "loadmatched",
+      "features": "hybrid_no_rpm",
+      "original_correct": 35,
+      "original_macro_f1": 0.7574754901960784,
+      "original_false_alarms": 1,
+      "original_missed_faults": 3,
+      "two_stage_correct": 35,
+      "two_stage_macro_f1": 0.7574754901960784,
+      "two_stage_false_alarms": 1,
+      "two_stage_missed_faults": 3,
+      "gate_correct": 41,
+      "gate_false_alarms": 1,
+      "gate_detected_faults": 27,
+      "gate_fault_total": 30
+    },
+    {
+      "subset": "loadmatched",
+      "features": "hybrid",
+      "original_correct": 36,
+      "original_macro_f1": 0.7841397849462365,
+      "original_false_alarms": 1,
+      "original_missed_faults": 2,
+      "two_stage_correct": 34,
+      "two_stage_macro_f1": 0.7408271519751596,
+      "two_stage_false_alarms": 2,
+      "two_stage_missed_faults": 3,
+      "gate_correct": 40,
+      "gate_false_alarms": 2,
+      "gate_detected_faults": 27,
+      "gate_fault_total": 30
+    },
+    {
+      "subset": "loadmatched",
+      "features": "hybrid_bank",
+      "original_correct": 36,
+      "original_macro_f1": 0.7841397849462365,
+      "original_false_alarms": 1,
+      "original_missed_faults": 2,
+      "two_stage_correct": 34,
+      "two_stage_macro_f1": 0.7408271519751596,
+      "two_stage_false_alarms": 2,
+      "two_stage_missed_faults": 3,
+      "gate_correct": 40,
+      "gate_false_alarms": 2,
+      "gate_detected_faults": 27,
+      "gate_fault_total": 30
+    }
+  ],
+  "unknown_rejection": [
+    {
+      "feature": "fft",
+      "novelty": "knn",
+      "inner_unknown_rejected": 0,
+      "outer_unknown_rejected": 6,
+      "ball_unknown_rejected": 0,
+      "cage_unknown_rejected": 3,
+      "unknown_rejected": 9,
+      "unknown_total": 40,
+      "healthy_rejected_as_unknown": 3,
+      "healthy_total": 20,
+      "healthy_gate_false_alarms": 4,
+      "threshold_rule": "training-only known-fault LOBO distance 95th percentile, nonconformal"
+    },
+    {
+      "feature": "fft",
+      "novelty": "centroid",
+      "inner_unknown_rejected": 0,
+      "outer_unknown_rejected": 6,
+      "ball_unknown_rejected": 0,
+      "cage_unknown_rejected": 1,
+      "unknown_rejected": 7,
+      "unknown_total": 40,
+      "healthy_rejected_as_unknown": 3,
+      "healthy_total": 20,
+      "healthy_gate_false_alarms": 4,
+      "threshold_rule": "training-only known-fault LOBO distance 95th percentile, nonconformal"
+    },
+    {
+      "feature": "fft",
+      "novelty": "class_ratio",
+      "inner_unknown_rejected": 1,
+      "outer_unknown_rejected": 5,
+      "ball_unknown_rejected": 0,
+      "cage_unknown_rejected": 5,
+      "unknown_rejected": 11,
+      "unknown_total": 40,
+      "healthy_rejected_as_unknown": 3,
+      "healthy_total": 20,
+      "healthy_gate_false_alarms": 4,
+      "threshold_rule": "training-only known-fault LOBO distance 95th percentile, nonconformal"
+    },
+    {
+      "feature": "hybrid_no_rpm",
+      "novelty": "knn",
+      "inner_unknown_rejected": 0,
+      "outer_unknown_rejected": 6,
+      "ball_unknown_rejected": 0,
+      "cage_unknown_rejected": 3,
+      "unknown_rejected": 9,
+      "unknown_total": 40,
+      "healthy_rejected_as_unknown": 4,
+      "healthy_total": 20,
+      "healthy_gate_false_alarms": 5,
+      "threshold_rule": "training-only known-fault LOBO distance 95th percentile, nonconformal"
+    },
+    {
+      "feature": "hybrid_no_rpm",
+      "novelty": "centroid",
+      "inner_unknown_rejected": 0,
+      "outer_unknown_rejected": 6,
+      "ball_unknown_rejected": 0,
+      "cage_unknown_rejected": 2,
+      "unknown_rejected": 8,
+      "unknown_total": 40,
+      "healthy_rejected_as_unknown": 4,
+      "healthy_total": 20,
+      "healthy_gate_false_alarms": 5,
+      "threshold_rule": "training-only known-fault LOBO distance 95th percentile, nonconformal"
+    },
+    {
+      "feature": "hybrid_no_rpm",
+      "novelty": "class_ratio",
+      "inner_unknown_rejected": 0,
+      "outer_unknown_rejected": 4,
+      "ball_unknown_rejected": 0,
+      "cage_unknown_rejected": 3,
+      "unknown_rejected": 7,
+      "unknown_total": 40,
+      "healthy_rejected_as_unknown": 2,
+      "healthy_total": 20,
+      "healthy_gate_false_alarms": 5,
+      "threshold_rule": "training-only known-fault LOBO distance 95th percentile, nonconformal"
+    },
+    {
+      "feature": "hybrid",
+      "novelty": "knn",
+      "inner_unknown_rejected": 1,
+      "outer_unknown_rejected": 6,
+      "ball_unknown_rejected": 0,
+      "cage_unknown_rejected": 3,
+      "unknown_rejected": 10,
+      "unknown_total": 40,
+      "healthy_rejected_as_unknown": 4,
+      "healthy_total": 20,
+      "healthy_gate_false_alarms": 5,
+      "threshold_rule": "training-only known-fault LOBO distance 95th percentile, nonconformal"
+    },
+    {
+      "feature": "hybrid",
+      "novelty": "centroid",
+      "inner_unknown_rejected": 0,
+      "outer_unknown_rejected": 6,
+      "ball_unknown_rejected": 0,
+      "cage_unknown_rejected": 1,
+      "unknown_rejected": 7,
+      "unknown_total": 40,
+      "healthy_rejected_as_unknown": 4,
+      "healthy_total": 20,
+      "healthy_gate_false_alarms": 5,
+      "threshold_rule": "training-only known-fault LOBO distance 95th percentile, nonconformal"
+    },
+    {
+      "feature": "hybrid",
+      "novelty": "class_ratio",
+      "inner_unknown_rejected": 6,
+      "outer_unknown_rejected": 1,
+      "ball_unknown_rejected": 0,
+      "cage_unknown_rejected": 3,
+      "unknown_rejected": 10,
+      "unknown_total": 40,
+      "healthy_rejected_as_unknown": 1,
+      "healthy_total": 20,
+      "healthy_gate_false_alarms": 5,
+      "threshold_rule": "training-only known-fault LOBO distance 95th percentile, nonconformal"
+    }
+  ],
+  "noise": [
+    {
+      "features": "fft",
+      "condition": "clean2",
+      "correct": 43,
+      "macro_f1": 0.6933333333333332,
+      "healthy_false_alarms": 4,
+      "fault_missed_as_healthy": 4
+    },
+    {
+      "features": "fft",
+      "condition": "noisy20",
+      "correct": 41,
+      "macro_f1": 0.6744718810601164,
+      "healthy_false_alarms": 7,
+      "fault_missed_as_healthy": 2
+    },
+    {
+      "features": "fft",
+      "condition": "noisy10",
+      "correct": 30,
+      "macro_f1": 0.5086355668829757,
+      "healthy_false_alarms": 18,
+      "fault_missed_as_healthy": 1
+    },
+    {
+      "features": "hybrid",
+      "condition": "clean2",
+      "correct": 48,
+      "macro_f1": 0.7863115104835259,
+      "healthy_false_alarms": 2,
+      "fault_missed_as_healthy": 3
+    },
+    {
+      "features": "hybrid",
+      "condition": "noisy20",
+      "correct": 48,
+      "macro_f1": 0.7931985368827474,
+      "healthy_false_alarms": 4,
+      "fault_missed_as_healthy": 1
+    },
+    {
+      "features": "hybrid",
+      "condition": "noisy10",
+      "correct": 35,
+      "macro_f1": 0.6092478195291494,
+      "healthy_false_alarms": 17,
+      "fault_missed_as_healthy": 0
+    },
+    {
+      "features": "hybrid_bank",
+      "condition": "clean2",
+      "correct": 47,
+      "macro_f1": 0.763704994192799,
+      "healthy_false_alarms": 2,
+      "fault_missed_as_healthy": 3
+    },
+    {
+      "features": "hybrid_bank",
+      "condition": "noisy20",
+      "correct": 47,
+      "macro_f1": 0.7705920205920206,
+      "healthy_false_alarms": 4,
+      "fault_missed_as_healthy": 1
+    },
+    {
+      "features": "hybrid_bank",
+      "condition": "noisy10",
+      "correct": 35,
+      "macro_f1": 0.6106593406593407,
+      "healthy_false_alarms": 16,
+      "fault_missed_as_healthy": 0
+    }
+  ],
+  "quality": [
+    {
+      "features": "fft",
+      "condition": "clean2",
+      "accepted": 57,
+      "correct_accepted": 40,
+      "healthy_accepted": 20,
+      "healthy_false_alarms_accepted": 4
+    },
+    {
+      "features": "fft",
+      "condition": "noisy20",
+      "accepted": 53,
+      "correct_accepted": 35,
+      "healthy_accepted": 19,
+      "healthy_false_alarms_accepted": 7
+    },
+    {
+      "features": "fft",
+      "condition": "noisy10",
+      "accepted": 50,
+      "correct_accepted": 22,
+      "healthy_accepted": 19,
+      "healthy_false_alarms_accepted": 18
+    },
+    {
+      "features": "hybrid",
+      "condition": "clean2",
+      "accepted": 57,
+      "correct_accepted": 45,
+      "healthy_accepted": 20,
+      "healthy_false_alarms_accepted": 2
+    },
+    {
+      "features": "hybrid",
+      "condition": "noisy20",
+      "accepted": 53,
+      "correct_accepted": 42,
+      "healthy_accepted": 19,
+      "healthy_false_alarms_accepted": 4
+    },
+    {
+      "features": "hybrid",
+      "condition": "noisy10",
+      "accepted": 50,
+      "correct_accepted": 26,
+      "healthy_accepted": 19,
+      "healthy_false_alarms_accepted": 17
+    },
+    {
+      "features": "hybrid_bank",
+      "condition": "clean2",
+      "accepted": 57,
+      "correct_accepted": 44,
+      "healthy_accepted": 20,
+      "healthy_false_alarms_accepted": 2
+    },
+    {
+      "features": "hybrid_bank",
+      "condition": "noisy20",
+      "accepted": 53,
+      "correct_accepted": 41,
+      "healthy_accepted": 19,
+      "healthy_false_alarms_accepted": 4
+    },
+    {
+      "features": "hybrid_bank",
+      "condition": "noisy10",
+      "accepted": 50,
+      "correct_accepted": 27,
+      "healthy_accepted": 19,
+      "healthy_false_alarms_accepted": 16
+    }
+  ],
+  "specimen_bootstrap": {
+    "seed": 20261220,
+    "iterations": 10000,
+    "n_specimens": 20,
+    "noise10_minus_clean_accuracy_pp_95_interval": [
+      -28.33,
+      -15.0
+    ],
+    "two_stage_minus_direct_accuracy_pp_95_interval": [
+      -6.67,
+      3.33
+    ],
+    "note": "Descriptive fixed-prediction bootstrap at bearing level; excludes retraining and source selection uncertainty."
+  },
+  "limitations": [
+    "Dataset previously used to explore candidate models; not a pristine test.",
+    "Shared laboratory rig and microphone, so unknown field environments not tested.",
+    "Different recorded load for ball-fault family confounds multiclass results.",
+    "No real unknown-fault mixture was held out across multiple independent machines.",
+    "Unknown threshold 95th percentile is a heuristic, not conformal calibration.",
+    "Noise artificially injected as Gaussian noise; not separately recorded factory noise.",
+    "Signal-quality proxy fails to catch major false alarm errors at 10dB.",
+    "No end-to-end ELAAF v2.1 rerun, only DSP/hybrid candidates."
+  ]
+}

@@ -1,0 +1,6 @@
+Envelope_SVM [(False, np.float64(0.7105)), (True, np.float64(0.4468))]
+FFT_SVM [(False, np.float64(0.4057)), (True, np.float64(0.2442))]
+Hybrid_oracle_RPM [(False, np.float64(1.0)), (True, np.float64(0.5869))]
+Hybrid_perturbed_RPM [(False, np.float64(0.79)), (True, np.float64(0.4659))]
+Physics_SVM_oracle_RPM [(False, np.float64(0.9926)), (True, np.float64(0.549))]
+Physics_SVM_perturbed_RPM [(False, np.float64(0.5681)), (True, np.float64(0.2329))]

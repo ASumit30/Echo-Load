@@ -1,0 +1,13 @@
+test_bearing_group_is_never_split (test_protocol.PhaseVIIQTests.test_bearing_group_is_never_split) ... ok
+test_features_are_finite (test_protocol.PhaseVIIQTests.test_features_are_finite) ... ok
+test_identity_and_stages (test_protocol.PhaseVIIQTests.test_identity_and_stages) ... ok
+test_loadmatched_excludes_entire_bearings (test_protocol.PhaseVIIQTests.test_loadmatched_excludes_entire_bearings) ... ok
+test_reject_insufficient_signal (test_protocol.PhaseVIIQTests.test_reject_insufficient_signal) ... ok
+test_reject_wrong_family_or_stage (test_protocol.PhaseVIIQTests.test_reject_wrong_family_or_stage) ... ok
+test_scale_invariance_of_normalized_spectrum (test_protocol.PhaseVIIQTests.test_scale_invariance_of_normalized_spectrum) ... ok
+test_unknown_family_trial_uses_physically_excluded_families (test_protocol.PhaseVIIQTests.test_unknown_family_trial_uses_physically_excluded_families) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.622s
+
+OK

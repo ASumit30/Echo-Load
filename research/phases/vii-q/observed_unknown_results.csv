@@ -1,0 +1,13 @@
+model,withheld_fault_family,unknown_rejected,unknown_total,healthy_rejected,healthy_total,threshold
+fft,I,0,10,1,5,4.402326452985505
+fft,O,6,10,3,5,3.968176967835588
+fft,B,0,10,0,5,3.5503777634159253
+fft,C,1,10,1,5,4.0056595420029515
+hybrid_no_rpm,I,0,10,1,5,5.7474986219306565
+hybrid_no_rpm,O,6,10,3,5,4.594228641741567
+hybrid_no_rpm,B,0,10,0,5,5.331604646468753
+hybrid_no_rpm,C,0,10,0,5,6.20508851241858
+hybrid,I,0,10,1,5,6.403861955085662
+hybrid,O,6,10,3,5,5.086724722296188
+hybrid,B,0,10,0,5,6.003639139487666
+hybrid,C,0,10,0,5,6.649320350771729

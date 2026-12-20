@@ -1,0 +1,14 @@
+./README.md: OK
+./REPORT.md: OK
+./frozen_vii_q/run_ottawa.py: OK
+./frozen_vii_q/test_protocol.py: OK
+./requirements.txt: OK
+./results/closed_set.csv: OK
+./results/frozen_vii_q_regression.log: OK
+./results/noise_stress.csv: OK
+./results/observed_results.json: OK
+./results/quality_gate.csv: OK
+./results/unknown_rejection.csv: OK
+./results/vii_r_regression.log: OK
+./run_vii_r.py: OK
+./test_vii_r.py: OK

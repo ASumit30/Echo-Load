@@ -1,0 +1,10 @@
+feature,novelty,inner_unknown_rejected,outer_unknown_rejected,ball_unknown_rejected,cage_unknown_rejected,unknown_rejected,unknown_total,healthy_rejected_as_unknown,healthy_total,healthy_gate_false_alarms,threshold_rule
+fft,knn,0,6,0,3,9,40,3,20,4,"training-only known-fault LOBO distance 95th percentile, nonconformal"
+fft,centroid,0,6,0,1,7,40,3,20,4,"training-only known-fault LOBO distance 95th percentile, nonconformal"
+fft,class_ratio,1,5,0,5,11,40,3,20,4,"training-only known-fault LOBO distance 95th percentile, nonconformal"
+hybrid_no_rpm,knn,0,6,0,3,9,40,4,20,5,"training-only known-fault LOBO distance 95th percentile, nonconformal"
+hybrid_no_rpm,centroid,0,6,0,2,8,40,4,20,5,"training-only known-fault LOBO distance 95th percentile, nonconformal"
+hybrid_no_rpm,class_ratio,0,4,0,3,7,40,2,20,5,"training-only known-fault LOBO distance 95th percentile, nonconformal"
+hybrid,knn,1,6,0,3,10,40,4,20,5,"training-only known-fault LOBO distance 95th percentile, nonconformal"
+hybrid,centroid,0,6,0,1,7,40,4,20,5,"training-only known-fault LOBO distance 95th percentile, nonconformal"
+hybrid,class_ratio,6,1,0,3,10,40,1,20,5,"training-only known-fault LOBO distance 95th percentile, nonconformal"

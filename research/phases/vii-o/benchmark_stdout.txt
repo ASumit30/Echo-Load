@@ -1,0 +1,16 @@
+FFT_SVM                         clean=0.4057 stress=0.2442
+Envelope_SVM                    clean=0.7105 stress=0.4468
+Physics_SVM_oracle_RPM          clean=0.9926 stress=0.5490
+Physics_SVM_perturbed_RPM       clean=0.5681 stress=0.2329
+Hybrid_oracle_RPM               clean=1.0000 stress=0.5869
+Hybrid_perturbed_RPM            clean=0.7900 stress=0.4659
+Physics_SVM_bank_RPM            clean=0.9771 stress=0.4831
+Hybrid_bank_RPM                 clean=0.9927 stress=0.5218
+Physics_SVM_refined_RPM         clean=0.9963 stress=0.5618
+Hybrid_refined_RPM              clean=1.0000 stress=0.5834
+RPM summary: {"False": {"n": 270, "median_prior_error_pct": 3.8767412632822906, "median_refined_error_pct": 0.015962245017470122, "p90_refined_error_pct": 0.034321768116851725, "refined_within_2pct": 1.0}, "True": {"n": 270, "median_prior_error_pct": 3.858976517575802, "median_refined_error_pct": 0.01877152601976184, "p90_refined_error_pct": 0.05137862832637951, "refined_within_2pct": 1.0}}
+Ablation:
+Envelope_SVM [(False, 0.7105), (True, 0.4468)]
+Hybrid_perturbed_RPM [(False, 0.7772), (True, 0.4531)]
+Hybrid_bank_RPM [(False, 1.0), (True, 0.5347)]
+Hybrid_refined_RPM [(False, 0.602), (True, 0.4184)]

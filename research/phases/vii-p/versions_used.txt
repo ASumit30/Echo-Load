@@ -1,0 +1,6 @@
+Python 3.11.2
+NumPy 2.4.6
+SciPy 1.17.1
+scikit-learn 1.9.1
+Dataset: FSTF 2023 (v1), https://doi.org/10.17632/n9y9c7xrz3.1
+Original ZIP SHA256: 6881d7eaefb3af0b17b6d54996a4221631326c2d019d712893fc0245b490ed0d

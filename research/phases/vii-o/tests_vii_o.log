@@ -1,0 +1,11 @@
+test_bank_independent_of_labels_and_true_rpm (test_vii_o.PhaseVIIOTests.test_bank_independent_of_labels_and_true_rpm) ... ok
+test_interval_contains_true_for_defined_error (test_vii_o.PhaseVIIOTests.test_interval_contains_true_for_defined_error) ... ok
+test_low_signal_does_not_crash (test_vii_o.PhaseVIIOTests.test_low_signal_does_not_crash) ... ok
+test_notch_removes_shaft_tone (test_vii_o.PhaseVIIOTests.test_notch_removes_shaft_tone) ... ok
+test_original_equations_unchanged (test_vii_o.PhaseVIIOTests.test_original_equations_unchanged) ... ok
+test_peak_recovery_for_clean_sine (test_vii_o.PhaseVIIOTests.test_peak_recovery_for_clean_sine) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.078s
+
+OK

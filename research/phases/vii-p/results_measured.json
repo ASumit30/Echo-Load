@@ -1,0 +1,57 @@
+{
+  "title": "Echo-Load Phase VII-P — FSTF real acoustic speed-transfer pilot",
+  "date": "2026-12-20",
+  "data_source": "https://doi.org/10.17632/n9y9c7xrz3.1",
+  "data_license": "CC BY 4.0",
+  "archive_sha256": "6881d7eaefb3af0b17b6d54996a4221631326c2d019d712893fc0245b490ed0d",
+  "source_recordings": 36,
+  "source_recordings_per_sensor": 18,
+  "classes": ["inner", "outer", "ball", "healthy", "looseness", "combined"],
+  "nominal_speed_folds_rpm": [600, 1200, 1800],
+  "protocol": "One non-overlapping 2.0-second prefix per original recording; three leave-speed-group-out folds. No same recording across fitting and testing; physical bearing identities shared across speed folds. Nominal speed, not exact class-correlated filename RPM, used in order features.",
+  "models_are_exact_ELAAF_v2_1": false,
+  "model_note": "Feature-level DSP and VII-O-inspired SVM adaptations, not frozen ELAAF end-to-end implementation.",
+  "direct": {
+    "rms": {"correct": 6, "n": 18, "accuracy": 0.3333333333333333, "macro_f1": 0.30158730158730157},
+    "fft": {"correct": 7, "n": 18, "accuracy": 0.3888888888888889, "macro_f1": 0.3650793650793651},
+    "env": {"correct": 7, "n": 18, "accuracy": 0.3888888888888889, "macro_f1": 0.3611111111111111},
+    "order": {"correct": 11, "n": 18, "accuracy": 0.6111111111111112, "macro_f1": 0.5674603174603173},
+    "hybrid": {"correct": 12, "n": 18, "accuracy": 0.6666666666666666, "macro_f1": 0.653968253968254},
+    "hybrid_bank": {"correct": 14, "n": 18, "accuracy": 0.7777777777777778, "macro_f1": 0.765079365079365},
+    "hybrid_refined": {"correct": 13, "n": 18, "accuracy": 0.7222222222222222, "macro_f1": 0.6968253968253967}
+  },
+  "stethoscope": {
+    "rms": {"correct": 5, "n": 18, "macro_f1": 0.24537037037037038},
+    "fft": {"correct": 10, "n": 18, "macro_f1": 0.546031746031746},
+    "env": {"correct": 7, "n": 18, "macro_f1": 0.34722222222222215},
+    "order": {"correct": 7, "n": 18, "macro_f1": 0.38585858585858585},
+    "hybrid": {"correct": 11, "n": 18, "macro_f1": 0.6026455026455027},
+    "hybrid_bank": {"correct": 11, "n": 18, "macro_f1": 0.5880952380952381},
+    "hybrid_refined": {"correct": 10, "n": 18, "macro_f1": 0.5123015873015873}
+  },
+  "pooled": {
+    "rms": {"correct": 14, "n": 36, "macro_f1": 0.3825549450549451},
+    "fft": {"correct": 20, "n": 36, "macro_f1": 0.5467643467643467},
+    "env": {"correct": 11, "n": 36, "macro_f1": 0.27816627816627815},
+    "order": {"correct": 11, "n": 36, "macro_f1": 0.2693376068376068},
+    "hybrid": {"correct": 24, "n": 36, "macro_f1": 0.6422262922262924},
+    "hybrid_bank": {"correct": 25, "n": 36, "macro_f1": 0.6788119288119289},
+    "hybrid_refined": {"correct": 21, "n": 36, "macro_f1": 0.5585710585710586}
+  },
+  "sensor_transfer": {
+    "direct_to_stethoscope": {"hybrid": {"correct": 6, "n": 18, "macro_f1": 0.2513888888888889}, "hybrid_bank": {"correct": 7, "n": 18, "macro_f1": 0.28433048433048436}},
+    "stethoscope_to_direct": {"hybrid": {"correct": 6, "n": 18, "macro_f1": 0.23484848484848486}, "hybrid_bank": {"correct": 3, "n": 18, "macro_f1": 0.14393939393939395}}
+  },
+  "direct_bank_confusion_class_order": [
+    [2,0,0,0,0,1],
+    [0,2,0,1,0,0],
+    [0,0,3,0,0,0],
+    [1,1,0,1,0,0],
+    [0,0,0,0,3,0],
+    [0,0,0,0,0,3]
+  ],
+  "paired_bank_vs_hybrid_direct": {"improved": 2, "worsened": 0, "unchanged": 16},
+  "per_speed_direct_bank_correct_out_of_six": {"600": 5, "1200": 5, "1800": 4},
+  "healthy_direct_bank_correct_out_of_three": 1,
+  "disclaimer": "Exploratory research only. N=18 direct-microphone heldout-speed predictions, physical bearing labels confounded with specimens. Real component diagnosis accuracy across independent machines is unknown. Models were inspected on this development dataset; no untouched final test exists. No real RPM estimation accuracy measured."
+}

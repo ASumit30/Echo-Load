@@ -1,0 +1,9 @@
+test_finite (test_fingerprints.TestFingerprints.test_finite) ... ok
+test_reference (test_fingerprints.TestFingerprints.test_reference) ... ok
+test_reproducible (test_fingerprints.TestFingerprints.test_reproducible) ... ok
+test_sum (test_fingerprints.TestFingerprints.test_sum) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.018s
+
+OK
