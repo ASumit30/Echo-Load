@@ -1,0 +1,31 @@
+test_01_tach_correct_speed (test_phase_vii_v.TestAcquisitionQA.test_01_tach_correct_speed) ... ok
+test_02_tach_missing_edges (test_phase_vii_v.TestAcquisitionQA.test_02_tach_missing_edges) ... ok
+test_03_tach_pulses_per_rev (test_phase_vii_v.TestAcquisitionQA.test_03_tach_pulses_per_rev) ... ok
+test_04_safe_local_path (test_phase_vii_v.TestAcquisitionQA.test_04_safe_local_path) ... ok
+test_05_reject_parent_escape (test_phase_vii_v.TestAcquisitionQA.test_05_reject_parent_escape) ... ok
+test_06_reject_absolute_path (test_phase_vii_v.TestAcquisitionQA.test_06_reject_absolute_path) ... ok
+test_07_verify_wav_integrity_and_conditions (test_phase_vii_v.TestAcquisitionQA.test_07_verify_wav_integrity_and_conditions) ... ok
+test_08_detect_bad_hash (test_phase_vii_v.TestAcquisitionQA.test_08_detect_bad_hash) ... ok
+test_09_detect_clipping (test_phase_vii_v.TestAcquisitionQA.test_09_detect_clipping) ... ok
+test_10_detect_incorrect_channel_count (test_phase_vii_v.TestAcquisitionQA.test_10_detect_incorrect_channel_count) ... ok
+test_11_detect_wrong_sample_rate (test_phase_vii_v.TestAcquisitionQA.test_11_detect_wrong_sample_rate) ... ok
+test_12_reject_separate_clocks (test_phase_vii_v.TestAcquisitionQA.test_12_reject_separate_clocks) ... ok
+test_13_reject_claimed_not_simultaneous (test_phase_vii_v.TestAcquisitionQA.test_13_reject_claimed_not_simultaneous) ... ok
+test_14_evidence_hash_mismatch (test_phase_vii_v.TestAcquisitionQA.test_14_evidence_hash_mismatch) ... ok
+test_15_independent_verifier_required (test_phase_vii_v.TestAcquisitionQA.test_15_independent_verifier_required) ... ok
+test_16_synthetic_flag_denies_training (test_phase_vii_v.TestAcquisitionQA.test_16_synthetic_flag_denies_training) ... ok
+test_17_complete_schedule_216 (test_phase_vii_v.TestAcquisitionQA.test_17_complete_schedule_216) ... ok
+test_18_schedule_deterministic (test_phase_vii_v.TestAcquisitionQA.test_18_schedule_deterministic) ... ok
+test_19_heldout_specimen_no_leakage (test_phase_vii_v.TestAcquisitionQA.test_19_heldout_specimen_no_leakage) ... ok
+test_20_no_single_specimen_per_class_split (test_phase_vii_v.TestAcquisitionQA.test_20_no_single_specimen_per_class_split) ... ok
+test_21_duplicate_record_rejected (test_phase_vii_v.TestAcquisitionQA.test_21_duplicate_record_rejected) ... ok
+test_22_unknown_fault_label_rejected (test_phase_vii_v.TestAcquisitionQA.test_22_unknown_fault_label_rejected) ... ok
+test_audit_example_is_not_ground_truth (test_phase_vii_v.TestMetadataDefenses.test_audit_example_is_not_ground_truth) ... ok
+test_empty_path (test_phase_vii_v.TestMetadataDefenses.test_empty_path) ... ok
+test_plan_zero_specimens (test_phase_vii_v.TestMetadataDefenses.test_plan_zero_specimens) ... ok
+test_synthetic_never_passes_independent_verification (test_phase_vii_v.TestMetadataDefenses.test_synthetic_never_passes_independent_verification) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.201s
+
+OK

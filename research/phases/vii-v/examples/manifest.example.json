@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "EXAMPLE_NOT_A_REAL_DATASET",
+  "site_id": "SYNTHETIC_EXAMPLE_SITE",
+  "is_synthetic": true,
+  "acquisition": {
+    "device_model": "REPLACE_WITH_VALIDATED_DAQ",
+    "device_serial": "REPLACE",
+    "sample_clock": "hardware_shared",
+    "simultaneous_sampling": true,
+    "channel_order": ["microphone", "accelerometer", "tachometer"],
+    "sample_rate_hz": 48000,
+    "pulses_per_rev": 1,
+    "signal_conditioner": "REPLACE_WITH_APPROVED_FRONT_END",
+    "mic_model": "REPLACE",
+    "accel_model": "REPLACE",
+    "tach_model": "REPLACE",
+    "calibration_reference": "REPLACE_WITH_DOCUMENTED_CALIBRATION"
+  },
+  "specimens": [
+    {
+      "specimen_id": "EXAMPLE-ONLY-001",
+      "bearing_model": "EXAMPLE",
+      "bearing_serial": "EXAMPLE",
+      "fault_label": "healthy",
+      "verification_status": "pending",
+      "verification_method": "inspection of actual hardware REQUIRED",
+      "inspection_by": "not supplied",
+      "verified_by": "not supplied",
+      "evidence_path": "evidence/PLACEHOLDER.txt",
+      "evidence_sha256": "" 
+    }
+  ],
+  "records": []
+}

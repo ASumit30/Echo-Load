@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+field_data/
+raw_recordings/
+*.wav
+*.flac
+*.mp3
+*.npy
+*.npz
+*.joblib
+*_real_manifest.json
+*_qa_report.json

@@ -1,0 +1,14 @@
+{
+  "record_id": "REPLACE_WITH_UNIQUE_RAW_SESSION_ID",
+  "specimen_id": "REPLACE_WITH_VERIFIED_PHYSICAL_SPECIMEN_ID",
+  "session_id": "REPLACE_WITH_SESSION_ID",
+  "operator_id": "PSEUDONYMIZED_OPERATOR_ID",
+  "capture_utc": "2026-12-21T00:00:00Z",
+  "rpm_target": 900,
+  "load_n": 0,
+  "repeat_index": 1,
+  "mic_distance_mm": 200,
+  "mic_angle_deg": 90,
+  "wav_path": "records/REPLACE_WITH_REAL_CAPTURE.wav",
+  "wav_sha256": "REPLACE_WITH_REAL_RAW_FILE_SHA256"
+}
