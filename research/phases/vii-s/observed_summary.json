@@ -3,21 +3,89 @@
   "experiment_date": "2026-12-20",
   "status": "negative external validation; not production ready",
   "source_datasets": {
-    "FSTF": {"doi": "10.17632/n9y9c7xrz3.1", "original_archive_sha256": "6881d7eaefb3af0b17b6d54996a4221631326c2d019d712893fc0245b490ed0d", "recordings": 24, "sample_rate": 44100},
-    "Ottawa": {"doi": "10.17632/y2px5tg92h.5", "original_files_sha256_pass": 45, "recordings": 45, "physical_specimens": 15, "sample_rate": 42000}
+    "FSTF": {
+      "doi": "10.17632/n9y9c7xrz3.1",
+      "original_archive_sha256": "6881d7eaefb3af0b17b6d54996a4221631326c2d019d712893fc0245b490ed0d",
+      "recordings": 24,
+      "sample_rate": 44100
+    },
+    "Ottawa": {
+      "doi": "10.17632/y2px5tg92h.5",
+      "original_files_sha256_pass": 45,
+      "recordings": 45,
+      "physical_specimens": 15,
+      "sample_rate": 42000
+    }
   },
-  "common_classes": ["healthy", "inner", "outer", "ball"],
+  "common_classes": [
+    "healthy",
+    "inner",
+    "outer",
+    "ball"
+  ],
   "method": "2 seconds each; 16kHz; Welch logbands, Hilbert envelope, SVM C=2 gamma=scale balanced; train only on source lab",
   "measured_hybrid_results": {
-    "FSTF_both_to_Ottawa_four": {"correct": 10, "n": 45, "accuracy": 0.2222222222222222, "macro_f1": 0.0909090909090909, "healthy_false_alarms": 15, "healthy_total": 15, "predicted_all_as": "inner"},
-    "Ottawa_to_FSTF_both_four": {"correct": 5, "n": 24, "accuracy": 0.20833333333333334, "macro_f1": 0.1590909090909091, "healthy_false_alarms": 4, "healthy_total": 6},
-    "Ottawa_to_FSTF_1800_four": {"correct": 3, "n": 8, "accuracy": 0.375},
-    "FSTF_both_to_Ottawa_three_loadcontrol": {"correct": 10, "n": 35, "accuracy": 0.2857142857142857, "macro_f1": 0.14814814814814814, "healthy_false_alarms": 15, "healthy_total": 15},
-    "Ottawa_to_FSTF_both_three_loadcontrol": {"correct": 4, "n": 18, "accuracy": 0.2222222222222222, "macro_f1": 0.1693, "healthy_false_alarms": 5, "healthy_total": 6}
+    "FSTF_both_to_Ottawa_four": {
+      "correct": 10,
+      "n": 45,
+      "accuracy": 0.2222222222222222,
+      "macro_f1": 0.0909090909090909,
+      "healthy_false_alarms": 15,
+      "healthy_total": 15,
+      "predicted_all_as": "inner"
+    },
+    "Ottawa_to_FSTF_both_four": {
+      "correct": 5,
+      "n": 24,
+      "accuracy": 0.20833333333333334,
+      "macro_f1": 0.1590909090909091,
+      "healthy_false_alarms": 4,
+      "healthy_total": 6
+    },
+    "Ottawa_to_FSTF_1800_four": {
+      "correct": 3,
+      "n": 8,
+      "accuracy": 0.375
+    },
+    "FSTF_both_to_Ottawa_three_loadcontrol": {
+      "correct": 10,
+      "n": 35,
+      "accuracy": 0.2857142857142857,
+      "macro_f1": 0.14814814814814814,
+      "healthy_false_alarms": 15,
+      "healthy_total": 15
+    },
+    "Ottawa_to_FSTF_both_three_loadcontrol": {
+      "correct": 4,
+      "n": 18,
+      "accuracy": 0.2222222222222222,
+      "macro_f1": 0.1693,
+      "healthy_false_alarms": 5,
+      "healthy_total": 6
+    }
   },
   "out_of_domain_filter": {
-    "FSTF_to_Ottawa": {"hybrid_rejected": 45, "test_n": 45, "fft_rejected": 45, "envelope_rejected": 41},
-    "Ottawa_to_FSTF": {"hybrid_rejected": 24, "test_n": 24, "fft_rejected": 24, "envelope_rejected": 12}
+    "FSTF_to_Ottawa": {
+      "hybrid_rejected": 45,
+      "test_n": 45,
+      "fft_rejected": 45,
+      "envelope_rejected": 41
+    },
+    "Ottawa_to_FSTF": {
+      "hybrid_rejected": 24,
+      "test_n": 24,
+      "fft_rejected": 24,
+      "envelope_rejected": 12
+    }
   },
-  "disclosure": "Summary assembled from actually executed Firecrawl-hosted benchmark. The packaged local script passed unit tests but has not been rerun end-to-end locally. Third-party recordings not bundled."
+  "disclosure": "Initial measurements performed in one isolated real-audio research session. Exact committed runner independently rerun end-to-end in a second subprocess, matching all 60 model×protocol outcomes, predictions, confusions and six OOD metric sets. Independent laboratory replication and pristine third dataset still absent.",
+  "rerun": {
+    "runner_committed_sha256": "d4b957463bc6019218dc0cefd96a77c2de1e80eee0ab34520bd7ff337681976a",
+    "n_protocols": 10,
+    "n_model_protocol_cells": 60,
+    "classification_diff_count": 0,
+    "ood_method_domain_pairs": 6,
+    "ood_max_absolute_numeric_diff": 0.0,
+    "runner_exit_code": 0
+  }
 }
