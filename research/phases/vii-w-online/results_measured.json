@@ -1,0 +1,2557 @@
+{
+  "ahu": {
+    "license": "not explicitly identified on source GitHub repository; do not redistribute raw MAT",
+    "manifest_dm": [
+      {
+        "drive_id": "1UcykWQhHBuIotGZXGmMic5WzqRpsTKGA",
+        "filename": "DM_L05_r1200_B02.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "crack",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "4d49f2e1e43840ae40704d65c84a186461619472c961aff3e738ee9aa863e6f2",
+        "source_path": "Raw data/DM/ball/crack/DM_L05_r1200_B02.mat",
+        "specimen": "B02"
+      },
+      {
+        "drive_id": "10zN-dCkhsHgwsNevI-dp1NywCa_h0Ws0",
+        "filename": "DM_L05_r600_B02.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "crack",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "c02128f128d15a093fa802f8559c95f4454b5cb2bc4c543a95a513a6d7a9fde7",
+        "source_path": "Raw data/DM/ball/crack/DM_L05_r600_B02.mat",
+        "specimen": "B02"
+      },
+      {
+        "drive_id": "1cmN8JiCu_yGBWfNtHxO_WUnkdPm2KN3S",
+        "filename": "DM_L05_r900_B02.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "crack",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "d3aa91860b52b7f54e4acc9f91bf5848912d44df04fbf96b000d65eb8a99f85f",
+        "source_path": "Raw data/DM/ball/crack/DM_L05_r900_B02.mat",
+        "specimen": "B02"
+      },
+      {
+        "drive_id": "1_5AOhHnxJBxTARINDkq2OTW68wwPjXjE",
+        "filename": "DM_L05_r1200_B01.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "pitting",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "d24d742901f516622813e30383ff930f109683ea5a3765265821ef46e9c20ef9",
+        "source_path": "Raw data/DM/ball/pitting/DM_L05_r1200_B01.mat",
+        "specimen": "B01"
+      },
+      {
+        "drive_id": "1sODiAOG4SlpabKRJ_jb_6NvsFna8kKUa",
+        "filename": "DM_L05_r600_B01.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "pitting",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "bdaf5e2023a263bb87d3c652ff9d723c40481415ec297c2ee0977b1f405cd3ee",
+        "source_path": "Raw data/DM/ball/pitting/DM_L05_r600_B01.mat",
+        "specimen": "B01"
+      },
+      {
+        "drive_id": "1MJ-rzUIprB-5rg7NP5xgpWUQ_ht4vUK1",
+        "filename": "DM_L05_r900_B01.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "pitting",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "be9d08b2d2af0c9ebc6f2a7b0635d6b4a37105b15e172c3d02d2b81d0b5287d3",
+        "source_path": "Raw data/DM/ball/pitting/DM_L05_r900_B01.mat",
+        "specimen": "B01"
+      },
+      {
+        "drive_id": "1kaURUa1fzdYKHSXijwpzNjBgb8iUlUJP",
+        "filename": "DM_L05_r1200_B03.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "wear",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "a8a085f10f25b7c491dc0963626b7b2d62b13c45ff037d899e8db59c9cc5e6bd",
+        "source_path": "Raw data/DM/ball/wear/DM_L05_r1200_B03.mat",
+        "specimen": "B03"
+      },
+      {
+        "drive_id": "115RJdRDJLvyVrxtEZK1Ydg4M43TXFMbx",
+        "filename": "DM_L05_r600_B03.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "wear",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "2a4fc65de1138e26959b39a3402cae5eb6cb25fca48c2169f58f3939b1319ead",
+        "source_path": "Raw data/DM/ball/wear/DM_L05_r600_B03.mat",
+        "specimen": "B03"
+      },
+      {
+        "drive_id": "1QeKH3P8NGPwlxMfPh1i_namkA6WoI3sE",
+        "filename": "DM_L05_r900_B03.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "wear",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "3dd03143eec828515cc7f4c21dffd2e61bc7bb036ed3d110e03c9bb278b7b7bb",
+        "source_path": "Raw data/DM/ball/wear/DM_L05_r900_B03.mat",
+        "specimen": "B03"
+      },
+      {
+        "drive_id": "1GKL8LL64ErXf_496cnq5SOG4uRtapn3Q",
+        "filename": "DM_L05_r1200_N.mat",
+        "fs": 20000,
+        "label": "healthy",
+        "mechanism": "healthy",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "9125beb8f8a64a216084481d9e4ceab4495c251bf860b9f921be16762954826f",
+        "source_path": "Raw data/DM/Healthy/DM_L05_r1200_N.mat",
+        "specimen": "healthy_ref"
+      },
+      {
+        "drive_id": "1FzGQHfyCtgApra37i-cg1OXR0zO3GjdW",
+        "filename": "DM_L05_r600_N.mat",
+        "fs": 20000,
+        "label": "healthy",
+        "mechanism": "healthy",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "0fa55ec65eb2fdf5d84aaa849c8b81655d6bcda7580ace9b48ad885672ad2baa",
+        "source_path": "Raw data/DM/Healthy/DM_L05_r600_N.mat",
+        "specimen": "healthy_ref"
+      },
+      {
+        "drive_id": "1lovTz2u9egHdItkOxSLL7goyTMPuJi4s",
+        "filename": "DM_L05_r900_N.mat",
+        "fs": 20000,
+        "label": "healthy",
+        "mechanism": "healthy",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "efd9dc54172b7f0923e066b6c5484d151bd1082bca9c14485eb6ab18fe3c44e9",
+        "source_path": "Raw data/DM/Healthy/DM_L05_r900_N.mat",
+        "specimen": "healthy_ref"
+      },
+      {
+        "drive_id": "1tbL09YXatjMvH2Xp1qlhNdOC0rDSytTc",
+        "filename": "DM_L05_r1200_IR02.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "crack",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "b3263eab9a745079fd527d37e885b7b8ecadae7afa919aabb1c7c5b1cfc92e26",
+        "source_path": "Raw data/DM/inner ring/crack/DM_L05_r1200_IR02.mat",
+        "specimen": "IR02"
+      },
+      {
+        "drive_id": "1B4AZO2nzfQwH_WM8U61gYfEt3HshT_51",
+        "filename": "DM_L05_r600_IR02.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "crack",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "2d42e54e4898ec64dd3a3952bca662997f84c13392f5e48ec36176dadd0e55b0",
+        "source_path": "Raw data/DM/inner ring/crack/DM_L05_r600_IR02.mat",
+        "specimen": "IR02"
+      },
+      {
+        "drive_id": "1HZq4h53lrmirWF7EenCNhuv9hGBhyq3p",
+        "filename": "DM_L05_r900_IR02.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "crack",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "afda5f13a625bcde06c4f6546bf017c0df2b6f096328f9fe680affc4ad66c07c",
+        "source_path": "Raw data/DM/inner ring/crack/DM_L05_r900_IR02.mat",
+        "specimen": "IR02"
+      },
+      {
+        "drive_id": "1JL1jwaDadF7PKMJvTz49v3hmQZn9Axs6",
+        "filename": "DM_L05_r1200_IR01.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "pitting",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "f407812664f25fdca3c372178af44d56d3cf54fe08ae2628cdb929608aa9f68c",
+        "source_path": "Raw data/DM/inner ring/pitting/DM_L05_r1200_IR01.mat",
+        "specimen": "IR01"
+      },
+      {
+        "drive_id": "1fGeMEYTzJLu-6onWWKB-n0a6F4R54FvG",
+        "filename": "DM_L05_r600_IR01.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "pitting",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "b4d003b19911eb19db270938501336a2cd389f0d7e0dae2bb79863e6c528da60",
+        "source_path": "Raw data/DM/inner ring/pitting/DM_L05_r600_IR01.mat",
+        "specimen": "IR01"
+      },
+      {
+        "drive_id": "11kkCcCEIh_jqHV-aGVl2p5clYQ8iWx8F",
+        "filename": "DM_L05_r900_IR01.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "pitting",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "4410349ea83d43e9b3025ce4148f8d44707ec18d842471b72fbecf234d437cbf",
+        "source_path": "Raw data/DM/inner ring/pitting/DM_L05_r900_IR01.mat",
+        "specimen": "IR01"
+      },
+      {
+        "drive_id": "12i2b5ua0zbbFcYSQ_fuuybpBRM0Y_uZD",
+        "filename": "DM_L05_r1200_IR03.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "wear",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "5bc05a196c1cb725ffdea1023c7d3936729f4f28494d99f8115309883032e5ab",
+        "source_path": "Raw data/DM/inner ring/wear/DM_L05_r1200_IR03.mat",
+        "specimen": "IR03"
+      },
+      {
+        "drive_id": "19MrUltz4XX53Synqsg-vlBk2hNegxlZW",
+        "filename": "DM_L05_r600_IR03.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "wear",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "4f9850253892d39fd0f3a5468ca1e8c766432fed527187e026c6e447bada8765",
+        "source_path": "Raw data/DM/inner ring/wear/DM_L05_r600_IR03.mat",
+        "specimen": "IR03"
+      },
+      {
+        "drive_id": "1XTQCYCRLxcyLSbZm75Umdh_l0_ygt4qR",
+        "filename": "DM_L05_r900_IR03.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "wear",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "34163f860b3290e6315e2959f186d847556c2286a8389f1f4f614f9005ba3e3f",
+        "source_path": "Raw data/DM/inner ring/wear/DM_L05_r900_IR03.mat",
+        "specimen": "IR03"
+      },
+      {
+        "drive_id": "1frGzbKaicIfFYK_2FJc_NyCKHNbFJwMY",
+        "filename": "DM_L05_r1200_OR02.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "crack",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "1eef521f979ef0d797a8e7453d17a4e7530b434654b3cf383e7c238eaddc8f87",
+        "source_path": "Raw data/DM/outer ring/crack/DM_L05_r1200_OR02.mat",
+        "specimen": "OR02"
+      },
+      {
+        "drive_id": "1FS1R1yU8VwXZtZXewUQ4LcZiqY76mN20",
+        "filename": "DM_L05_r600_OR02.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "crack",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "51ae6359883d65e987fc738caf3e074fcb1e3ebbb937f4728eabea4dacbc91cc",
+        "source_path": "Raw data/DM/outer ring/crack/DM_L05_r600_OR02.mat",
+        "specimen": "OR02"
+      },
+      {
+        "drive_id": "1FHjF10MjYpcSzoqoZdQUz9F9po8hig2S",
+        "filename": "DM_L05_r900_OR02.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "crack",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "59bdc2690ab8207f8701784e98fa5fded178834c35746abc4479c1f65c9bbcfa",
+        "source_path": "Raw data/DM/outer ring/crack/DM_L05_r900_OR02.mat",
+        "specimen": "OR02"
+      },
+      {
+        "drive_id": "1NOCpbAI_hMoYgToxTTHmh-57T6l7QFJ1",
+        "filename": "DM_L05_r1200_OR01.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "pitting",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "105b396ba2d36d3ebff1f8e45745bd4bcb37047d7d40baf6af0303ce29eddf6e",
+        "source_path": "Raw data/DM/outer ring/pitting/DM_L05_r1200_OR01.mat",
+        "specimen": "OR01"
+      },
+      {
+        "drive_id": "1GyR4nXxVCVmq14WER_M0ni6EjU4dPhXo",
+        "filename": "DM_L05_r600_OR01.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "pitting",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "396aff36220cf4c8e01ce4f3e5cd0520592ce08be7d75ca823c7ffa6bb064200",
+        "source_path": "Raw data/DM/outer ring/pitting/DM_L05_r600_OR01.mat",
+        "specimen": "OR01"
+      },
+      {
+        "drive_id": "17eb77kypuL2TAXcVECIhxrrKXlqZr_WI",
+        "filename": "DM_L05_r900_OR01.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "pitting",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "b542a288f94439c7dfe9b3b1cea321b1b799aa3017c1b5541af95efc75f139e5",
+        "source_path": "Raw data/DM/outer ring/pitting/DM_L05_r900_OR01.mat",
+        "specimen": "OR01"
+      },
+      {
+        "drive_id": "10gvHi9Q9fmA74MSWTZWiuhdAtcyC9m0Z",
+        "filename": "DM_L05_r1200_OR03.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "wear",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "4a0c1e9b7d62530f7fe0fe490293a2372c60d540d90418d9d7d292c68ba691f1",
+        "source_path": "Raw data/DM/outer ring/wear/DM_L05_r1200_OR03.mat",
+        "specimen": "OR03"
+      },
+      {
+        "drive_id": "1GmACUoGAJtKkrkE5s9HdgHN4JT4-DIGo",
+        "filename": "DM_L05_r600_OR03.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "wear",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "9ee4c2740fb82e250de4ed7ab7e32021696350a5f892426f668b7092d77a7467",
+        "source_path": "Raw data/DM/outer ring/wear/DM_L05_r600_OR03.mat",
+        "specimen": "OR03"
+      },
+      {
+        "drive_id": "1B9c8KTnvVVHbHohmZ_QoZqkjxbLYShwd",
+        "filename": "DM_L05_r900_OR03.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "wear",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "90aa83a22ee8b08bc80d036de423cbdfb08ff8fbaace7b8b1679e312f347a195",
+        "source_path": "Raw data/DM/outer ring/wear/DM_L05_r900_OR03.mat",
+        "specimen": "OR03"
+      }
+    ],
+    "manifest_pm": [
+      {
+        "drive_id": "1sySI41Ai3577v-9RlVmmnhJw7PY_6JB5",
+        "filename": "PM_L05_r1200_B02.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "crack",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "e544c29391c67df0c1f6cbed04276c81a897212eac762f978d30d5ee0f6b7f9d",
+        "source_path": "Raw data/PM/ball/crack/PM_L05_r1200_B02.mat",
+        "specimen": "B02"
+      },
+      {
+        "drive_id": "1v0eeckdxekLzHSsnQ5HLfOKRwAMj_5RG",
+        "filename": "PM_L05_r600_B02.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "crack",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "85fc9a65e9a20493b1280a4fd2a583ffcb94e0f302db143fbab9e772c1fd0479",
+        "source_path": "Raw data/PM/ball/crack/PM_L05_r600_B02.mat",
+        "specimen": "B02"
+      },
+      {
+        "drive_id": "184xHr1XEYTuEPcfGuimH-h0SianFli6R",
+        "filename": "PM_L05_r900_B02.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "crack",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "0ac70eea3057a3a585399a183ad677e027d850fe006d60f8b5cb5e09e68ac69d",
+        "source_path": "Raw data/PM/ball/crack/PM_L05_r900_B02.mat",
+        "specimen": "B02"
+      },
+      {
+        "drive_id": "1QyFpxJcA01gQ5y_w4_PTUhrRz3h2ctwo",
+        "filename": "PM_L05_r1200_B01.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "pitting",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "4509dc206670301d4ed2027729f7d1b48d79e154a0e349ffd384685d31c490f1",
+        "source_path": "Raw data/PM/ball/pitting/PM_L05_r1200_B01.mat",
+        "specimen": "B01"
+      },
+      {
+        "drive_id": "1I0zBHThjmqY7Ijrv-IqGYCAsICulF194",
+        "filename": "PM_L05_r600_B01.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "pitting",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "6a51d93bf1cdab1a8da417e29c063a51d1194a398d364a762312f1e38a701fec",
+        "source_path": "Raw data/PM/ball/pitting/PM_L05_r600_B01.mat",
+        "specimen": "B01"
+      },
+      {
+        "drive_id": "102-sXMetVQOOXjK8EEZCKH3ZDQkRJZ2M",
+        "filename": "PM_L05_r900_B01.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "pitting",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "9b4be1db5cb90e03f1039d93c15c97972fabdc5713296492739cc6fd989a4cfc",
+        "source_path": "Raw data/PM/ball/pitting/PM_L05_r900_B01.mat",
+        "specimen": "B01"
+      },
+      {
+        "drive_id": "1QeQL_gzYdcCmzeFnTcWHk0GJsoCqMWo1",
+        "filename": "PM_L05_r1200_B03.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "wear",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "16e950d1f12e1416d7cefc53f7bde99dde56e52d80758f2b8fb117dcecc46c9a",
+        "source_path": "Raw data/PM/ball/wear/PM_L05_r1200_B03.mat",
+        "specimen": "B03"
+      },
+      {
+        "drive_id": "1QTLPmHN-SLp6Ssi0qwcRCFxFNKSNPB74",
+        "filename": "PM_L05_r600_B03.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "wear",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "04037ba7f56bfda3a940cac878dfd61ee5c744f9611423d23154f17d5d3b3d78",
+        "source_path": "Raw data/PM/ball/wear/PM_L05_r600_B03.mat",
+        "specimen": "B03"
+      },
+      {
+        "drive_id": "1fM7yI7Bc8AQnD4BmdBq-ZZN54jk7V7CL",
+        "filename": "PM_L05_r900_B03.mat",
+        "fs": 20000,
+        "label": "ball",
+        "mechanism": "wear",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "8e1939d2db901e8533a102cecb704ab92562dfa8793d8e0570d4c269a5ad5ba4",
+        "source_path": "Raw data/PM/ball/wear/PM_L05_r900_B03.mat",
+        "specimen": "B03"
+      },
+      {
+        "drive_id": "1MkyCtNUBAxNrdedQYGDWGK5OGVVoxKca",
+        "filename": "PM_L05_r1200_N.mat",
+        "fs": 20000,
+        "label": "healthy",
+        "mechanism": "healthy",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "bc4e4f2ad4b987f755c3bd65148b1a29b4a27347904aaea64396ba719285c59b",
+        "source_path": "Raw data/PM/Healthy/PM_L05_r1200_N.mat",
+        "specimen": "healthy_ref"
+      },
+      {
+        "drive_id": "1rLlwAXGGHEzIVUlSnDAyyW5Oa28WLmw1",
+        "filename": "PM_L05_r600_N.mat",
+        "fs": 20000,
+        "label": "healthy",
+        "mechanism": "healthy",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "b294869ba6f749c15d2f9036ac31ebf32b0893e329584402aec8f5a601a4ec24",
+        "source_path": "Raw data/PM/Healthy/PM_L05_r600_N.mat",
+        "specimen": "healthy_ref"
+      },
+      {
+        "drive_id": "1CoaTCeSnW49bxiw4OAMMdS4IgwaPupiq",
+        "filename": "PM_L05_r900_N.mat",
+        "fs": 20000,
+        "label": "healthy",
+        "mechanism": "healthy",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "8da26a547256b560b57c2d776c55fa01869643301f3a668cfabf67b4fd7f6f81",
+        "source_path": "Raw data/PM/Healthy/PM_L05_r900_N.mat",
+        "specimen": "healthy_ref"
+      },
+      {
+        "drive_id": "1rEVZUw3H4zkKG0vAvSd4Cg6GHhHZlQHV",
+        "filename": "PM_L05_r1200_IR02.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "crack",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "3b9ab531dc235d6ebb3c2849ad26ab5198492d2ac77b1b8a7d4dd52b25429e9c",
+        "source_path": "Raw data/PM/inner ring/crack/PM_L05_r1200_IR02.mat",
+        "specimen": "IR02"
+      },
+      {
+        "drive_id": "1ZNKfLW8i8d0uwkXknsmZdLIV0u3ckP9W",
+        "filename": "PM_L05_r600_IR02.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "crack",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "0937c24bac1facbedc38a437da2ed8dfb99b58860d952f67755adf104afd0c4c",
+        "source_path": "Raw data/PM/inner ring/crack/PM_L05_r600_IR02.mat",
+        "specimen": "IR02"
+      },
+      {
+        "drive_id": "1o0zl5yaWfTGEUgJImx3QrqOb4HUVO1cH",
+        "filename": "PM_L05_r900_IR02.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "crack",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "f94d90c3a2cf7436870e0ced2ab57edafd598a52fa3639b94a5727cf3e9eaac4",
+        "source_path": "Raw data/PM/inner ring/crack/PM_L05_r900_IR02.mat",
+        "specimen": "IR02"
+      },
+      {
+        "drive_id": "1zSLjljEdWj7c4iONb79k-JTHGkNIs7uF",
+        "filename": "PM_L05_r1200_IR01.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "pitting",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "2ce74df8a91d8987b8ab26760193661680f665417873f3caf164fe619ecca750",
+        "source_path": "Raw data/PM/inner ring/pitting/PM_L05_r1200_IR01.mat",
+        "specimen": "IR01"
+      },
+      {
+        "drive_id": "1paaX5CbWP4M4fo2OfxBX2ulmaUqqR-JG",
+        "filename": "PM_L05_r600_IR01.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "pitting",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "a7f61c5ef91be1e40ee5b1080ea1ae691b413c8e02447c811c13adb9fbcf613d",
+        "source_path": "Raw data/PM/inner ring/pitting/PM_L05_r600_IR01.mat",
+        "specimen": "IR01"
+      },
+      {
+        "drive_id": "1jRXEk-PgnGpT--b7skfnIs7rnI4imNEu",
+        "filename": "PM_L05_r900_IR01.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "pitting",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "f602801241ab7645080e0f42134e66b18a78a488db487e7813f626e5aae68c1e",
+        "source_path": "Raw data/PM/inner ring/pitting/PM_L05_r900_IR01.mat",
+        "specimen": "IR01"
+      },
+      {
+        "drive_id": "1Rc7jUn0o7NEo6KUlG98Jvdi1qy6rvKD8",
+        "filename": "PM_L05_r1200_IR03.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "wear",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "97cc6aed6a29592a4672109139c8f02ec17d50450e999c4071370e54c905057f",
+        "source_path": "Raw data/PM/inner ring/wear/PM_L05_r1200_IR03.mat",
+        "specimen": "IR03"
+      },
+      {
+        "drive_id": "1LSPfRi_NjysMgYAtnPO8yF9GVEo3j0gx",
+        "filename": "PM_L05_r600_IR03.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "wear",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "af765849abb0defda61d7b902a7373a22757e5116a94cb4a3f00a458ecce7927",
+        "source_path": "Raw data/PM/inner ring/wear/PM_L05_r600_IR03.mat",
+        "specimen": "IR03"
+      },
+      {
+        "drive_id": "1ODzowZ9EDH8YOcDwvEykFG-lWObVRhsH",
+        "filename": "PM_L05_r900_IR03.mat",
+        "fs": 20000,
+        "label": "inner",
+        "mechanism": "wear",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "1e18eab5505ea951dc1e08cb890ad14638bb4f6dd57def11ea90c54617b40382",
+        "source_path": "Raw data/PM/inner ring/wear/PM_L05_r900_IR03.mat",
+        "specimen": "IR03"
+      },
+      {
+        "drive_id": "1VFg4x0I21_CL4lwzEfKoiaEfCawQvpZJ",
+        "filename": "PM_L05_r1200_OR02.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "crack",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "891ef559dbb303940b22115d290c94c512117131eaee3f1cbe32428cd95d875d",
+        "source_path": "Raw data/PM/outer ring/crack/PM_L05_r1200_OR02.mat",
+        "specimen": "OR02"
+      },
+      {
+        "drive_id": "1NHe2VzM0RX7sjOh5XdKmQOIL7hJj6z7j",
+        "filename": "PM_L05_r600_OR02.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "crack",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "7eaeec25c4b7d53fb31f468c5d1d0187b8653a4bf7c70e2de9a499522bbe328a",
+        "source_path": "Raw data/PM/outer ring/crack/PM_L05_r600_OR02.mat",
+        "specimen": "OR02"
+      },
+      {
+        "drive_id": "1UwvqcOzDd6Tp5lAABu1jRNCmNXe-gD1_",
+        "filename": "PM_L05_r900_OR02.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "crack",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "a8334f7ed790e6baa62f6cafd7bc996968dded8c65c7028137f0eaed1d2094d5",
+        "source_path": "Raw data/PM/outer ring/crack/PM_L05_r900_OR02.mat",
+        "specimen": "OR02"
+      },
+      {
+        "drive_id": "1CIN9xLpXRqhH8dtdNFqyemiSsoXzVWic",
+        "filename": "PM_L05_r1200_OR01.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "pitting",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "a1de6a01ab4ac8bc6e57c64ee0039175fa44796b884158f18245adad082448ed",
+        "source_path": "Raw data/PM/outer ring/pitting/PM_L05_r1200_OR01.mat",
+        "specimen": "OR01"
+      },
+      {
+        "drive_id": "1jzMJj2S6h027tM35wS2jkQDpkuZa4ddq",
+        "filename": "PM_L05_r600_OR01.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "pitting",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "cc061e9884cda0ed07caf4d3c7c638ff1ed40ffaf2aa70b800feb91f25af5bbf",
+        "source_path": "Raw data/PM/outer ring/pitting/PM_L05_r600_OR01.mat",
+        "specimen": "OR01"
+      },
+      {
+        "drive_id": "18R0fc0mgwZjrMbVfe19bKj4DfNo2dFcw",
+        "filename": "PM_L05_r900_OR01.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "pitting",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "4577364894a5fb92d3ef1f3652c67c40a84998fac435a5d8e594766550ca3a4a",
+        "source_path": "Raw data/PM/outer ring/pitting/PM_L05_r900_OR01.mat",
+        "specimen": "OR01"
+      },
+      {
+        "drive_id": "1N3QcQ4cST0zk-gmXM4WMHSLc0SawFYfV",
+        "filename": "PM_L05_r1200_OR03.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "wear",
+        "rpm": 1200,
+        "samples": 500000,
+        "sha256": "6b5b442dc072d0ff598cf8d9528cb313c86d424646a97ac4a7bd8825a0ca9b74",
+        "source_path": "Raw data/PM/outer ring/wear/PM_L05_r1200_OR03.mat",
+        "specimen": "OR03"
+      },
+      {
+        "drive_id": "1JEkX9-8Jr_tYvymnKMWPczfY65eOgBCl",
+        "filename": "PM_L05_r600_OR03.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "wear",
+        "rpm": 600,
+        "samples": 500000,
+        "sha256": "e4a8629df6901be85b07254402bc27de157dc60c6341588af99947fe8517e446",
+        "source_path": "Raw data/PM/outer ring/wear/PM_L05_r600_OR03.mat",
+        "specimen": "OR03"
+      },
+      {
+        "drive_id": "1RQOjslUBRcmgR5H9YuHEGK-0-g8qatiY",
+        "filename": "PM_L05_r900_OR03.mat",
+        "fs": 20000,
+        "label": "outer",
+        "mechanism": "wear",
+        "rpm": 900,
+        "samples": 500000,
+        "sha256": "738531a55b0e7ede6d86e990544922db2fcd731c0ae343b76c4e0241c44c107b",
+        "source_path": "Raw data/PM/outer ring/wear/PM_L05_r900_OR03.mat",
+        "specimen": "OR03"
+      }
+    ],
+    "note": "Paired PM/DM use the SAME physical fault specimens; speeds from a specimen are repeated measures.",
+    "original_recordings_dm": 30,
+    "original_recordings_pm": 30,
+    "physical_specimens_faulty": 9,
+    "physical_specimens_healthy": 1,
+    "physical_specimens_total": 10
+  },
+  "asof": "2026-12-21",
+  "limitations": [
+    "AHU has only 9 damaged physical bearings (3 per fault location) plus one healthy reference; statistical independence is specimens, not 60 recordings.",
+    "Within-AHU LOBO has no independent healthy class and no new laboratory; 27 labels represent repeated speeds of 9 specimens.",
+    "Cross-laboratory performance failed. Neither model is suitable for industrial deployment.",
+    "AHU data license ambiguous; public code and metrics only, no redistributed source files.",
+    "MCAD restricted BKC download and proprietary decoding not solved.",
+    "Original frozen ELAAF v2.1 is not the SVM feature models tested here."
+  ],
+  "mcad": {
+    "dataset_inventory": [
+      {
+        "dataset_id": "j99rf8rsrz",
+        "doi": "{'id': '10.17632/j99rf8rsrz.1', 'status': 'allocated', 'prefix': '10.17632'}",
+        "extensions": {
+          "bkc": 45
+        },
+        "files": 45,
+        "first": [
+          {
+            "bytes": 235945353,
+            "download_url": "https://data.mendeley.com/public-files/datasets/j99rf8rsrz/files/60a67dbb-1509-4ffb-baa0-03cb0fc27baf/file_downloaded",
+            "filename": "nm1000r-0-32Khz.1.bkc",
+            "sha256": "6035c174eb291d818a944dc02f551b18e7857b5a060fb9837f69d2e62ab93253"
+          },
+          {
+            "bytes": 235945353,
+            "download_url": "https://data.mendeley.com/public-files/datasets/j99rf8rsrz/files/e3558e35-401b-4f12-9166-01d1a4df633c/file_downloaded",
+            "filename": "nm1000r-0-32Khz.2.bkc",
+            "sha256": "fdefdfe738f36ce3a2752919d50d9f605324c4e9b9382a4db07463606dd3ddc2"
+          }
+        ],
+        "label": "healthy",
+        "license": "None",
+        "total_size_bytes": 10617540947,
+        "version": 1
+      },
+      {
+        "dataset_id": "w9d6g35kcy",
+        "doi": "{'id': '10.17632/w9d6g35kcy.1', 'status': 'allocated', 'prefix': '10.17632'}",
+        "extensions": {
+          "bkc": 45
+        },
+        "files": 45,
+        "first": [
+          {
+            "bytes": 235945353,
+            "download_url": "https://data.mendeley.com/public-files/datasets/w9d6g35kcy/files/757ba2af-c8ab-473d-b159-bf2dd78bcd31/file_downloaded",
+            "filename": "Ids1000r-0-32Khz.1.bkc",
+            "sha256": "99b97d656910ce0ee31f01d296359e23431aaf03a2f2bb1df1a78870ace4b848"
+          },
+          {
+            "bytes": 235945353,
+            "download_url": "https://data.mendeley.com/public-files/datasets/w9d6g35kcy/files/332c8bfc-fbcf-4826-8571-25622e7e2a83/file_downloaded",
+            "filename": "Ids1000r-0-32Khz.2.bkc",
+            "sha256": "b4479305e1619addd93f78cd21498d2d85861587cb74d0e97bffc32a69a9255b"
+          }
+        ],
+        "label": "inner",
+        "license": "None",
+        "total_size_bytes": 10617540945,
+        "version": 1
+      },
+      {
+        "dataset_id": "g2kzkwnkgw",
+        "doi": "{'id': '10.17632/g2kzkwnkgw.1', 'status': 'allocated', 'prefix': '10.17632'}",
+        "extensions": {
+          "bkc": 45
+        },
+        "files": 45,
+        "first": [
+          {
+            "bytes": 235945355,
+            "download_url": "https://data.mendeley.com/public-files/datasets/g2kzkwnkgw/files/4ada11dd-c007-4069-bfb0-8c0b6e09c7f1/file_downloaded",
+            "filename": "Ods1000r-0-32Khz.1.bkc",
+            "sha256": "03ebfb7d46ca89351307e5f8ea2e380b0e51bb6f13602cd4f3343ddea3efd255"
+          },
+          {
+            "bytes": 235945355,
+            "download_url": "https://data.mendeley.com/public-files/datasets/g2kzkwnkgw/files/3ef04664-b2ae-446c-9246-0bb7e33baa57/file_downloaded",
+            "filename": "Ods1000r-0-32Khz.2.bkc",
+            "sha256": "dbe728c8985f510bbe50d42ae4758685188bf29a6a92c899a630960b21407ab2"
+          }
+        ],
+        "label": "outer",
+        "license": "None",
+        "total_size_bytes": 10617540961,
+        "version": 1
+      },
+      {
+        "dataset_id": "jvv7p4wfgv",
+        "doi": "{'id': '10.17632/jvv7p4wfgv.1', 'status': 'allocated', 'prefix': '10.17632'}",
+        "extensions": {
+          "bkc": 45
+        },
+        "files": 45,
+        "first": [
+          {
+            "bytes": 235945355,
+            "download_url": "https://data.mendeley.com/public-files/datasets/jvv7p4wfgv/files/68df2c3f-2ed8-4860-b896-02d6929bf0bb/file_downloaded",
+            "filename": "lc1000r-0-32Khz.1.bkc",
+            "sha256": "547ffa110c199d051e3a0d710e7ae1845dead96512451a855300868e43202b23"
+          },
+          {
+            "bytes": 235945355,
+            "download_url": "https://data.mendeley.com/public-files/datasets/jvv7p4wfgv/files/2276d271-902d-470e-a5bf-bc7095ee58d5/file_downloaded",
+            "filename": "lc1000r-0-32Khz.2.bkc",
+            "sha256": "34e0b737912748a63c85affe892a70bbe2c4d6d75aed4c35cefd560d233ffa61"
+          }
+        ],
+        "label": "cage",
+        "license": "None",
+        "total_size_bytes": 10617540939,
+        "version": 1
+      },
+      {
+        "dataset_id": "bbvhrygxjz",
+        "doi": "{'id': '10.17632/bbvhrygxjz.1', 'status': 'allocated', 'prefix': '10.17632'}",
+        "extensions": {
+          "bkc": 45
+        },
+        "files": 45,
+        "first": [
+          {
+            "bytes": 235945355,
+            "download_url": "https://data.mendeley.com/public-files/datasets/bbvhrygxjz/files/f1ccf1d6-968a-47cf-bac5-36aeb82a585c/file_downloaded",
+            "filename": "IOds1000r-0-32Khz.1.bkc",
+            "sha256": "c8b5efa5961544913c14bd7d1118a8648e2765cf6c3155bb0d4725e24a9dbc72"
+          },
+          {
+            "bytes": 235945355,
+            "download_url": "https://data.mendeley.com/public-files/datasets/bbvhrygxjz/files/3c04e1ba-3c7a-4fa5-9a4f-2aa0ee2feadf/file_downloaded",
+            "filename": "IOds1000r-0-32Khz.2.bkc",
+            "sha256": "db52e858f6b7fb8b38f2971c779b5682f0b9d43d040d90046cd11a494cf0b264"
+          }
+        ],
+        "label": "compound",
+        "license": "None",
+        "total_size_bytes": 10617540931,
+        "version": 1
+      }
+    ],
+    "decoder": "https://github.com/tekniskakustik/readbkc; MATLAB, BSD-3-Clause, not demonstrated against MCAD",
+    "license": "Mendeley landing pages show CC BY 4.0",
+    "paper": "10.1016/j.dib.2026.112919",
+    "status": "Metadata verified via official public API; file byte-range request returned HTTP 403 challenge; BKC source bytes not validated",
+    "total_catalogue_bytes": 53087704723,
+    "total_files": 225
+  },
+  "phase": "VII-W/Online",
+  "reproduction": {
+    "ahu_original_samples": 500000,
+    "ahu_sampling_hz": 20000,
+    "classification": "sklearn StandardScaler + SVC(C=2,gamma=scale,class_weight=balanced)",
+    "feature_window_sec": 2,
+    "frozen_feature_script_sha256": "d4b957463bc6019218dc0cefd96a77c2de1e80eee0ab34520bd7ff337681976a",
+    "gdown": "7.0.0",
+    "numpy": "2.4.6",
+    "python": "3.11.2",
+    "resampled_hz": 16000,
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1",
+    "source_fstf_original_count": 24,
+    "source_ottawa_original_count": 45,
+    "source_train_original_count": 69,
+    "training_features_sha256": {
+      "envelope_shape": "7db05bdf5efb90bc6d1b9f53f0fdc05991139c3e0f87461deb5cd5f8c05d8428",
+      "frozen_hybrid": "87abbdcfffaab1d87c95827e63b5d6cd74a9869a0c7309f662a54ba58327661b"
+    }
+  },
+  "results": {
+    "AHU_DM_fault_only_leave_one_specimen_out": {
+      "envelope_shape": {
+        "accuracy": 0.8148148148148148,
+        "balanced_accuracy": 0.8148148148148148,
+        "classes": [
+          "ball",
+          "inner",
+          "outer"
+        ],
+        "confusion": [
+          [
+            8,
+            0,
+            1
+          ],
+          [
+            0,
+            8,
+            1
+          ],
+          [
+            2,
+            1,
+            6
+          ]
+        ],
+        "correct": 22,
+        "macro_f1": 0.81229216832932,
+        "n": 27,
+        "per_class_recall": {
+          "ball": 0.8888888888888888,
+          "inner": 0.8888888888888888,
+          "outer": 0.6666666666666666
+        },
+        "predictions": [
+          {
+            "file": "DM_L05_r1200_B01.mat",
+            "mechanism": "pitting",
+            "pred": "ball",
+            "rpm": 1200,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r600_B01.mat",
+            "mechanism": "pitting",
+            "pred": "ball",
+            "rpm": 600,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r900_B01.mat",
+            "mechanism": "pitting",
+            "pred": "ball",
+            "rpm": 900,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r1200_B02.mat",
+            "mechanism": "crack",
+            "pred": "ball",
+            "rpm": 1200,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r600_B02.mat",
+            "mechanism": "crack",
+            "pred": "ball",
+            "rpm": 600,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r900_B02.mat",
+            "mechanism": "crack",
+            "pred": "ball",
+            "rpm": 900,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r1200_B03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r600_B03.mat",
+            "mechanism": "wear",
+            "pred": "ball",
+            "rpm": 600,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r900_B03.mat",
+            "mechanism": "wear",
+            "pred": "ball",
+            "rpm": 900,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r1200_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "inner",
+            "rpm": 1200,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r600_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "inner",
+            "rpm": 600,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r900_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r1200_IR02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 1200,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r600_IR02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 600,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r900_IR02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r1200_IR03.mat",
+            "mechanism": "wear",
+            "pred": "inner",
+            "rpm": 1200,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r600_IR03.mat",
+            "mechanism": "wear",
+            "pred": "inner",
+            "rpm": 600,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r900_IR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r1200_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "ball",
+            "rpm": 1200,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r600_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "ball",
+            "rpm": 600,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r900_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r1200_OR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r600_OR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r900_OR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r1200_OR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR03",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r600_OR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "OR03",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r900_OR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "OR03",
+            "truth": "outer"
+          }
+        ]
+      },
+      "frozen_hybrid": {
+        "accuracy": 0.7037037037037037,
+        "balanced_accuracy": 0.7037037037037037,
+        "classes": [
+          "ball",
+          "inner",
+          "outer"
+        ],
+        "confusion": [
+          [
+            7,
+            2,
+            0
+          ],
+          [
+            2,
+            4,
+            3
+          ],
+          [
+            1,
+            0,
+            8
+          ]
+        ],
+        "correct": 19,
+        "macro_f1": 0.6900584795321638,
+        "n": 27,
+        "per_class_recall": {
+          "ball": 0.7777777777777778,
+          "inner": 0.4444444444444444,
+          "outer": 0.8888888888888888
+        },
+        "predictions": [
+          {
+            "file": "DM_L05_r1200_B01.mat",
+            "mechanism": "pitting",
+            "pred": "ball",
+            "rpm": 1200,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r600_B01.mat",
+            "mechanism": "pitting",
+            "pred": "ball",
+            "rpm": 600,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r900_B01.mat",
+            "mechanism": "pitting",
+            "pred": "ball",
+            "rpm": 900,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r1200_B02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 1200,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r600_B02.mat",
+            "mechanism": "crack",
+            "pred": "ball",
+            "rpm": 600,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r900_B02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r1200_B03.mat",
+            "mechanism": "wear",
+            "pred": "ball",
+            "rpm": 1200,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r600_B03.mat",
+            "mechanism": "wear",
+            "pred": "ball",
+            "rpm": 600,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r900_B03.mat",
+            "mechanism": "wear",
+            "pred": "ball",
+            "rpm": 900,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "file": "DM_L05_r1200_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r600_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "ball",
+            "rpm": 600,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r900_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r1200_IR02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 1200,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r600_IR02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 600,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r900_IR02.mat",
+            "mechanism": "crack",
+            "pred": "ball",
+            "rpm": 900,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r1200_IR03.mat",
+            "mechanism": "wear",
+            "pred": "inner",
+            "rpm": 1200,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r600_IR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r900_IR03.mat",
+            "mechanism": "wear",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "file": "DM_L05_r1200_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r600_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "ball",
+            "rpm": 600,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r900_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r1200_OR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r600_OR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r900_OR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r1200_OR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR03",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r600_OR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "OR03",
+            "truth": "outer"
+          },
+          {
+            "file": "DM_L05_r900_OR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "OR03",
+            "truth": "outer"
+          }
+        ]
+      }
+    },
+    "AHU_DM_source_trained_external": {
+      "envelope_shape": {
+        "accuracy": 0.13333333333333333,
+        "balanced_accuracy": 0.1111111111111111,
+        "classes": [
+          "healthy",
+          "inner",
+          "outer",
+          "ball"
+        ],
+        "confusion": [
+          [
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            3,
+            2
+          ],
+          [
+            3,
+            3,
+            3,
+            0
+          ],
+          [
+            2,
+            1,
+            6,
+            0
+          ]
+        ],
+        "correct": 4,
+        "healthy_fp": 3,
+        "healthy_n": 3,
+        "macro_f1": 0.10084033613445378,
+        "n": 30,
+        "predictions": [
+          {
+            "filename": "DM_L05_r1200_B02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r600_B02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r900_B02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r1200_B01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r600_B01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r900_B01.mat",
+            "mechanism": "pitting",
+            "pred": "healthy",
+            "rpm": 900,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r1200_B03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r600_B03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r900_B03.mat",
+            "mechanism": "wear",
+            "pred": "healthy",
+            "rpm": 900,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r1200_N.mat",
+            "mechanism": "healthy",
+            "pred": "inner",
+            "rpm": 1200,
+            "specimen": "healthy_ref",
+            "truth": "healthy"
+          },
+          {
+            "filename": "DM_L05_r600_N.mat",
+            "mechanism": "healthy",
+            "pred": "inner",
+            "rpm": 600,
+            "specimen": "healthy_ref",
+            "truth": "healthy"
+          },
+          {
+            "filename": "DM_L05_r900_N.mat",
+            "mechanism": "healthy",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "healthy_ref",
+            "truth": "healthy"
+          },
+          {
+            "filename": "DM_L05_r1200_IR02.mat",
+            "mechanism": "crack",
+            "pred": "healthy",
+            "rpm": 1200,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r600_IR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r900_IR02.mat",
+            "mechanism": "crack",
+            "pred": "ball",
+            "rpm": 900,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r1200_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "healthy",
+            "rpm": 1200,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r600_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r900_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "ball",
+            "rpm": 900,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r1200_IR03.mat",
+            "mechanism": "wear",
+            "pred": "healthy",
+            "rpm": 1200,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r600_IR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r900_IR03.mat",
+            "mechanism": "wear",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r1200_OR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r600_OR02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 600,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r900_OR02.mat",
+            "mechanism": "crack",
+            "pred": "healthy",
+            "rpm": 900,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r1200_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r600_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "inner",
+            "rpm": 600,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r900_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r1200_OR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR03",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r600_OR03.mat",
+            "mechanism": "wear",
+            "pred": "healthy",
+            "rpm": 600,
+            "specimen": "OR03",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r900_OR03.mat",
+            "mechanism": "wear",
+            "pred": "healthy",
+            "rpm": 900,
+            "specimen": "OR03",
+            "truth": "outer"
+          }
+        ]
+      },
+      "frozen_hybrid": {
+        "accuracy": 0.26666666666666666,
+        "balanced_accuracy": 0.2222222222222222,
+        "classes": [
+          "healthy",
+          "inner",
+          "outer",
+          "ball"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            2,
+            1
+          ],
+          [
+            3,
+            0,
+            6,
+            0
+          ],
+          [
+            1,
+            0,
+            8,
+            0
+          ],
+          [
+            3,
+            1,
+            5,
+            0
+          ]
+        ],
+        "correct": 8,
+        "healthy_fp": 3,
+        "healthy_n": 3,
+        "macro_f1": 0.13333333333333333,
+        "n": 30,
+        "predictions": [
+          {
+            "filename": "DM_L05_r1200_B02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 1200,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r600_B02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r900_B02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r1200_B01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r600_B01.mat",
+            "mechanism": "pitting",
+            "pred": "healthy",
+            "rpm": 600,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r900_B01.mat",
+            "mechanism": "pitting",
+            "pred": "healthy",
+            "rpm": 900,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r1200_B03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r600_B03.mat",
+            "mechanism": "wear",
+            "pred": "healthy",
+            "rpm": 600,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r900_B03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "filename": "DM_L05_r1200_N.mat",
+            "mechanism": "healthy",
+            "pred": "ball",
+            "rpm": 1200,
+            "specimen": "healthy_ref",
+            "truth": "healthy"
+          },
+          {
+            "filename": "DM_L05_r600_N.mat",
+            "mechanism": "healthy",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "healthy_ref",
+            "truth": "healthy"
+          },
+          {
+            "filename": "DM_L05_r900_N.mat",
+            "mechanism": "healthy",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "healthy_ref",
+            "truth": "healthy"
+          },
+          {
+            "filename": "DM_L05_r1200_IR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r600_IR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r900_IR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r1200_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "healthy",
+            "rpm": 1200,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r600_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "healthy",
+            "rpm": 600,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r900_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "healthy",
+            "rpm": 900,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r1200_IR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r600_IR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r900_IR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "filename": "DM_L05_r1200_OR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r600_OR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r900_OR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r1200_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r600_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r900_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r1200_OR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR03",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r600_OR03.mat",
+            "mechanism": "wear",
+            "pred": "healthy",
+            "rpm": 600,
+            "specimen": "OR03",
+            "truth": "outer"
+          },
+          {
+            "filename": "DM_L05_r900_OR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "OR03",
+            "truth": "outer"
+          }
+        ]
+      }
+    },
+    "AHU_PM_source_trained_external": {
+      "envelope_shape": {
+        "accuracy": 0.2,
+        "balanced_accuracy": 0.16666666666666666,
+        "classes": [
+          "healthy",
+          "inner",
+          "outer",
+          "ball"
+        ],
+        "confusion": [
+          [
+            0,
+            2,
+            1,
+            0
+          ],
+          [
+            3,
+            3,
+            3,
+            0
+          ],
+          [
+            2,
+            4,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            5,
+            0
+          ]
+        ],
+        "correct": 6,
+        "healthy_fp": 3,
+        "healthy_n": 3,
+        "macro_f1": 0.14285714285714285,
+        "n": 30,
+        "predictions": [
+          {
+            "filename": "PM_L05_r1200_B02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r600_B02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 600,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r900_B02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r1200_B01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r600_B01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r900_B01.mat",
+            "mechanism": "pitting",
+            "pred": "healthy",
+            "rpm": 900,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r1200_B03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r600_B03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r900_B03.mat",
+            "mechanism": "wear",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r1200_N.mat",
+            "mechanism": "healthy",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "healthy_ref",
+            "truth": "healthy"
+          },
+          {
+            "filename": "PM_L05_r600_N.mat",
+            "mechanism": "healthy",
+            "pred": "inner",
+            "rpm": 600,
+            "specimen": "healthy_ref",
+            "truth": "healthy"
+          },
+          {
+            "filename": "PM_L05_r900_N.mat",
+            "mechanism": "healthy",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "healthy_ref",
+            "truth": "healthy"
+          },
+          {
+            "filename": "PM_L05_r1200_IR02.mat",
+            "mechanism": "crack",
+            "pred": "healthy",
+            "rpm": 1200,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r600_IR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r900_IR02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r1200_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "healthy",
+            "rpm": 1200,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r600_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r900_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r1200_IR03.mat",
+            "mechanism": "wear",
+            "pred": "healthy",
+            "rpm": 1200,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r600_IR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r900_IR03.mat",
+            "mechanism": "wear",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r1200_OR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r600_OR02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 600,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r900_OR02.mat",
+            "mechanism": "crack",
+            "pred": "healthy",
+            "rpm": 900,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r1200_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r600_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "inner",
+            "rpm": 600,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r900_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "inner",
+            "rpm": 900,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r1200_OR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR03",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r600_OR03.mat",
+            "mechanism": "wear",
+            "pred": "inner",
+            "rpm": 600,
+            "specimen": "OR03",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r900_OR03.mat",
+            "mechanism": "wear",
+            "pred": "healthy",
+            "rpm": 900,
+            "specimen": "OR03",
+            "truth": "outer"
+          }
+        ]
+      },
+      "frozen_hybrid": {
+        "accuracy": 0.3,
+        "balanced_accuracy": 0.25,
+        "classes": [
+          "healthy",
+          "inner",
+          "outer",
+          "ball"
+        ],
+        "confusion": [
+          [
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            9,
+            0
+          ],
+          [
+            1,
+            1,
+            7,
+            0
+          ]
+        ],
+        "correct": 9,
+        "healthy_fp": 3,
+        "healthy_n": 3,
+        "macro_f1": 0.12162162162162163,
+        "n": 30,
+        "predictions": [
+          {
+            "filename": "PM_L05_r1200_B02.mat",
+            "mechanism": "crack",
+            "pred": "inner",
+            "rpm": 1200,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r600_B02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r900_B02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "B02",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r1200_B01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r600_B01.mat",
+            "mechanism": "pitting",
+            "pred": "healthy",
+            "rpm": 600,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r900_B01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "B01",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r1200_B03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r600_B03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r900_B03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "B03",
+            "truth": "ball"
+          },
+          {
+            "filename": "PM_L05_r1200_N.mat",
+            "mechanism": "healthy",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "healthy_ref",
+            "truth": "healthy"
+          },
+          {
+            "filename": "PM_L05_r600_N.mat",
+            "mechanism": "healthy",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "healthy_ref",
+            "truth": "healthy"
+          },
+          {
+            "filename": "PM_L05_r900_N.mat",
+            "mechanism": "healthy",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "healthy_ref",
+            "truth": "healthy"
+          },
+          {
+            "filename": "PM_L05_r1200_IR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r600_IR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r900_IR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "IR02",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r1200_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r600_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r900_IR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "IR01",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r1200_IR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r600_IR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r900_IR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "IR03",
+            "truth": "inner"
+          },
+          {
+            "filename": "PM_L05_r1200_OR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r600_OR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r900_OR02.mat",
+            "mechanism": "crack",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "OR02",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r1200_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r600_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r900_OR01.mat",
+            "mechanism": "pitting",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "OR01",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r1200_OR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 1200,
+            "specimen": "OR03",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r600_OR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 600,
+            "specimen": "OR03",
+            "truth": "outer"
+          },
+          {
+            "filename": "PM_L05_r900_OR03.mat",
+            "mechanism": "wear",
+            "pred": "outer",
+            "rpm": 900,
+            "specimen": "OR03",
+            "truth": "outer"
+          }
+        ]
+      }
+    }
+  },
+  "source_urls": {
+    "ahu_raw_google_drive": "https://drive.google.com/drive/folders/1Ul3F-i-szqncYjdr7SBZS-g7-fdw6eT0",
+    "ahu_repository": "https://github.com/Lab-of-AMFD/AHU-Parabolic-Acoustic-Mirror-Bearing-Dataset",
+    "fstf": "https://doi.org/10.17632/n9y9c7xrz3.1",
+    "mcad_matlab_reader": "https://github.com/tekniskakustik/readbkc",
+    "mcad_paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13264077/",
+    "ottawa": "https://doi.org/10.17632/y2px5tg92h.5"
+  }
+}
