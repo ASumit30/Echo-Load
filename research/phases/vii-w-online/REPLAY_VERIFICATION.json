@@ -1,0 +1,53 @@
+{
+  "phase": "VII-W/Online",
+  "asof": "2026-12-21",
+  "published_script_sha256": "2a4c58e156f1d706eae7539bd4c4369ed5df8923cd08c22b1275104691a4c036",
+  "published_frozen_results_canonical_sha256": "9e69f585e8b11b97d405c124ef5591aeb8ef2256811229a76776c0fa19acd4f8",
+  "fresh_lobo_replay": {
+    "exit": 0,
+    "verified_ahu_direct_files": 30,
+    "model_results": {
+      "frozen_hybrid": [
+        19,
+        27
+      ],
+      "envelope_shape": [
+        22,
+        27
+      ]
+    },
+    "per_file_predictions_identical": true,
+    "confusion_matrices_identical": true
+  },
+  "fresh_full_replay": {
+    "exit": 0,
+    "verified_ahu_direct_files": 30,
+    "verified_ahu_mirror_files": 30,
+    "source_training_originals": 69,
+    "results": {
+      "dm_hybrid": [
+        8,
+        30
+      ],
+      "dm_envelope": [
+        4,
+        30
+      ],
+      "pm_hybrid": [
+        9,
+        30
+      ],
+      "pm_envelope": [
+        6,
+        30
+      ]
+    },
+    "every_external_per_file_prediction_identical": true,
+    "every_external_confusion_matrix_identical": true,
+    "source_feature_hashes_identical": true
+  },
+  "local_offline_unit_tests": 21,
+  "research_only": true,
+  "production_changes": false,
+  "limitation": "Data-source replay does not demonstrate diagnosis on independent new machines and does not prove fault localization within complex assemblies."
+}

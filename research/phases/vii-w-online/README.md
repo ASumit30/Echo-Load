@@ -48,7 +48,7 @@ The runner retrieves an immutable historical `results_measured.json` manifest (a
 
 ### Reproducibility status
 
-Actual scientific measurements and 60/60 SHA checks passed in the isolated research environment. Regression checks of the packaged runner pass offline. Running the **packaged end-to-end CLI afresh** and comparing its full output to the published manifest is still an independent verification step; source-provider download availability can fluctuate.
+Actual scientific measurements and 60/60 SHA checks passed in the isolated research environment. **The committed, published runner has also passed a fresh independent end-to-end replay**, downloading AHU files anew and reproducing every specimen-LOBO and source-trained external prediction. The 30-file DM-only replay finished with matching 19/27 and 22/27 results; the complete replay reproduced all four 30-file external configurations plus both LOBO results. Both frozen source feature hashes matched. The 21 offline contract tests passed separately. See [replay verification](REPLAY_VERIFICATION.json). Source-provider availability may still fluctuate on future runs.
 
 ## Source evidence
 

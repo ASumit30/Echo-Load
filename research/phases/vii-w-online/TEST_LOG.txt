@@ -21,6 +21,6 @@ test_wave_frequency_guard (test_ahu.AhuContractTests.test_wave_frequency_guard) 
 test_wave_nonfinite_guard (test_ahu.AhuContractTests.test_wave_nonfinite_guard) ... ok
 
 ----------------------------------------------------------------------
-Ran 21 tests in 0.092s
+Ran 21 tests in 0.097s
 
 OK
