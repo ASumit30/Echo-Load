@@ -1,0 +1,16 @@
+{
+  "phase": "VII-W/Online",
+  "asof": "2026-12-21",
+  "AHU_original_verified": {"direct_mic": 30, "parabolic_mirror": 30, "distinct_faulty_bearings": 9, "healthy_reference_groups": 1, "speeds_rpm": [600,900,1200], "sampling_hz": 20000, "samples_per_recording": 500000},
+  "external_source_trained_on_69_FSTF_Ottawa": {
+    "direct_mic": {"hybrid": {"correct": 8, "n": 30, "macro_f1": 0.1333, "healthy_fp": 3}, "envelope_shape": {"correct": 4, "n": 30, "macro_f1": 0.1008, "healthy_fp": 3}},
+    "parabolic_mirror": {"hybrid": {"correct": 9, "n": 30, "macro_f1": 0.1216, "healthy_fp": 3}, "envelope_shape": {"correct": 6, "n": 30, "macro_f1": 0.1429, "healthy_fp": 3}}
+  },
+  "within_AHU_9_specimen_LOBO_fault_location_only": {
+    "hybrid": {"correct": 19, "n": 27, "macro_f1": 0.6901, "confusion_order": ["ball","inner","outer"], "confusion": [[7,2,0],[2,4,3],[1,0,8]]},
+    "envelope_shape": {"correct": 22, "n": 27, "macro_f1": 0.8123, "confusion_order": ["ball","inner","outer"], "confusion": [[8,0,1],[0,8,1],[2,1,6]]}
+  },
+  "MCAD_mendeley_catalogue": {"states": 5, "files_per_state": 45, "total_files": 225, "total_bytes": 53087704723, "raw_audio_decoded": false, "first_byte_range_result": "HTTP 403 challenge"},
+  "scientific_approval": "no production deployment; no reliable cross-lab transfer",
+  "complete_per_record_sha_and_predictions": "https://github.com/ASumit30/Echo-Load/blob/research/phase-vii/research/phases/vii-w-online/results_measured.json"
+}

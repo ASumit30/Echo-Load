@@ -1,0 +1,26 @@
+test_actual_mat_roundtrip (test_ahu.AhuContractTests.test_actual_mat_roundtrip) ... ok
+test_disallow_label_folder_conflict (test_ahu.AhuContractTests.test_disallow_label_folder_conflict) ... ok
+test_disallow_sensor_mode_mismatch (test_ahu.AhuContractTests.test_disallow_sensor_mode_mismatch) ... ok
+test_disallow_unknown_speed (test_ahu.AhuContractTests.test_disallow_unknown_speed) ... ok
+test_disallow_unlabeled_folder (test_ahu.AhuContractTests.test_disallow_unlabeled_folder) ... ok
+test_feature_shapes_finite (test_ahu.AhuContractTests.test_feature_shapes_finite) ... ok
+test_feature_vector_shapes (test_ahu.AhuContractTests.test_feature_vector_shapes) ... ok
+test_feature_vector_zerovar (test_ahu.AhuContractTests.test_feature_vector_zerovar) ... ok
+test_lobo_group_nonoverlap (test_ahu.AhuContractTests.test_lobo_group_nonoverlap) ... ok
+test_lobo_group_repeated_measure (test_ahu.AhuContractTests.test_lobo_group_repeated_measure) ... ok
+test_lobo_reject_incomplete (test_ahu.AhuContractTests.test_lobo_reject_incomplete) ... ok
+test_measure_correct_convention (test_ahu.AhuContractTests.test_measure_correct_convention) ... ok
+test_parse_ball (test_ahu.AhuContractTests.test_parse_ball) ... ok
+test_parse_healthy (test_ahu.AhuContractTests.test_parse_healthy) ... ok
+test_parse_inner (test_ahu.AhuContractTests.test_parse_inner) ... ok
+test_parse_outer (test_ahu.AhuContractTests.test_parse_outer) ... ok
+test_pinned_source_hash_guard (test_ahu.AhuContractTests.test_pinned_source_hash_guard) ... ok
+test_strict_sha_mismatch (test_ahu.AhuContractTests.test_strict_sha_mismatch) ... ok
+test_wave_duration_guard (test_ahu.AhuContractTests.test_wave_duration_guard) ... ok
+test_wave_frequency_guard (test_ahu.AhuContractTests.test_wave_frequency_guard) ... ok
+test_wave_nonfinite_guard (test_ahu.AhuContractTests.test_wave_nonfinite_guard) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.092s
+
+OK

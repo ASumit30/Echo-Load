@@ -1,0 +1,7 @@
+private_ahu_cache/
+*.mat
+*.bkc
+*.zip
+__pycache__/
+new_ahu_results.json
+*.pyc
