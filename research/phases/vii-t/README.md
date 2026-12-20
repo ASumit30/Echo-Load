@@ -10,7 +10,7 @@ Can fixed microphone-only spectral representations identify **healthy, inner-rac
 
 The best *post-hoc development candidate*, `envelope_shape`, raised FSTF → Ottawa four-class correct predictions from **10/45 to 25/45**, and Ottawa → FSTF from **5/24 to 8/24**. However, source-only selection using group-disjoint validation chose **other** representations for the four-class trials, achieving only **10/45 and 6/24** externally. The normalized-envelope representation degraded FSTF source-speed-holdout performance **14/24 → 6/24**. This is **not** a generalization breakthrough and **not** production quality.
 
-Most source-only OOD cutoffs still reject too many recordings, and accepting more target recordings does not establish reliable fault diagnosis. Full per-record predictions and confusion matrices are committed separately as `results_measured.json` on the research branch.
+Most source-only OOD cutoffs still reject too many recordings, and accepting more target recordings does not establish reliable fault diagnosis. Full per-record predictions and confusion matrices are committed separately as `results_measured.json` on the research branch. **Independent end-to-end runner replay is currently blocked by upstream dataset gateway errors; see `REPLAY_STATUS.md`.**
 
 ## Reproduction
 

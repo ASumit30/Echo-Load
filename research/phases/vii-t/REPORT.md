@@ -65,6 +65,6 @@ Next research priority: obtain a **third, untouched and independently recorded**
 
 ## Reproducibility status
 
-Executed original frozen Phase VII-S code with its pinned SHA-256 and verified source files; frozen cross-lab results reproduced. All candidate scores above are measured in the isolated research runtime; exact committed runner replay status is documented separately if performed. See `README.md`, `run_vii_t.py`, `test_vii_t.py`, `results_measured.json` and `SHA256SUMS`.
+Executed original frozen Phase VII-S code with its pinned SHA-256 and verified source files; frozen cross-lab results reproduced. All candidate scores above are measured in the isolated research runtime; independent end-to-end replay is **blocked by upstream Mendeley API 502 responses**, including a misleading HTTP 200 JSON `code: 502` body that the frozen FSTF SHA-256 check correctly rejects. See `REPLAY_STATUS.md`. See `README.md`, `run_vii_t.py`, `test_vii_t.py`, `results_measured.json` and `SHA256SUMS`.
 
 **Production main, application and Vercel were not touched.**

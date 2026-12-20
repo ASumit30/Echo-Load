@@ -15,7 +15,7 @@
 | VII-Q | 60 raw Ottawa acoustic recordings, 20 physical bearings; specimen-disjoint tests | [Report](phases/vii-q/REPORT.md) | Five-class hybrid 47/60, macro-F1 0.7664; fixed and RPM-bank models tie; open-set reject performs poorly. |
 | VII-R | Two-stage gating, unknown fault novelty scores, additive Gaussian-noise robustness, quality abstention | [Report](phases/vii-r/REPORT.md) | No candidate satisfies safe false-alarm and unknown-fault requirements; +10 dB SNR noise severely worsens healthy alarms. |
 | VII-S | Cross-lab FSTF↔Ottawa acoustic fault-transfer test, four common bearing states, load-matched control and OOD check | [Report](phases/vii-s/REPORT.md) · [Code](phases/vii-s/run_cross_lab.py) | **External transfer failed:** hybrid FSTF→Ottawa 10/45; Ottawa→FSTF 5/24; every Ottawa target predicted inner-race fault. Not deployable. |
-| VII-T | Source-only acoustic spectral normalization, internal group CV and cross-lab OOD abstention audit | [Report](phases/vii-t/REPORT.md) · [Executable](phases/vii-t/run_vii_t.py) | Post-hoc envelope z-shape 25/45 FSTF→Ottawa and 8/24 reverse, **but** source-only selection yields only 10/45 and 6/24; not a validated general improvement. |
+| VII-T | Source-only acoustic spectral normalization, internal group CV and cross-lab OOD abstention audit | [Report](phases/vii-t/REPORT.md) · [Executable](phases/vii-t/run_vii_t.py) | Post-hoc envelope z-shape 25/45 FSTF→Ottawa and 8/24 reverse, **but** source-only selection yields only 10/45 and 6/24; not a validated general improvement. Independent runner replay blocked by dataset API 502; [status](phases/vii-t/REPLAY_STATUS.md). |
 
 ## Reproduction
 
