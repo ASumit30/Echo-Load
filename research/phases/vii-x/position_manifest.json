@@ -1,0 +1,258 @@
+[
+  {
+    "position": "overhang",
+    "element": "ball_fault",
+    "bin": 900,
+    "rpm": 946.176,
+    "name": "overhang/ball_fault/0g/15.7696.csv",
+    "sha256": "77a46f5bafb4c0e19a1aacb1e391ae5b25def031bb668812dfd6d74c662185ad"
+  },
+  {
+    "position": "overhang",
+    "element": "ball_fault",
+    "bin": 1200,
+    "rpm": 1179.648,
+    "name": "overhang/ball_fault/0g/19.6608.csv",
+    "sha256": "22abcd950390e1c1f824e11ce3a8b2c2df1bf0cf1d4e8e6c092d4ef321ecf211"
+  },
+  {
+    "position": "overhang",
+    "element": "ball_fault",
+    "bin": 1500,
+    "rpm": 1462.2720000000002,
+    "name": "overhang/ball_fault/0g/24.3712.csv",
+    "sha256": "fd06406e1fc85d3859e739c3be3bd0d7734fc82f8ca24ac0ce9b46abdc036a18"
+  },
+  {
+    "position": "overhang",
+    "element": "ball_fault",
+    "bin": 1800,
+    "rpm": 1806.336,
+    "name": "overhang/ball_fault/0g/30.1056.csv",
+    "sha256": "ef40dabc6de7ed1eb8514b3c11d4bffa204a63a939e955f0364c29fd5b228bb2"
+  },
+  {
+    "position": "overhang",
+    "element": "ball_fault",
+    "bin": 2100,
+    "rpm": 2064.384,
+    "name": "overhang/ball_fault/0g/34.4064.csv",
+    "sha256": "f39bfc26367d81e430e1b63d4c9100f0981f08d87993f6063ea64af7325da647"
+  },
+  {
+    "position": "overhang",
+    "element": "ball_fault",
+    "bin": 2400,
+    "rpm": 2420.736,
+    "name": "overhang/ball_fault/0g/40.3456.csv",
+    "sha256": "4ebcc4df12af8f02abcb444393bca4018c47b390c542f6b653ce3df65831fd0d"
+  },
+  {
+    "position": "overhang",
+    "element": "ball_fault",
+    "bin": 2700,
+    "rpm": 2715.648,
+    "name": "overhang/ball_fault/0g/45.2608.csv",
+    "sha256": "ebba424bfabc38765c18dd51bc6462eb26d17f296d436619ffc72e2c147c62e2"
+  },
+  {
+    "position": "overhang",
+    "element": "ball_fault",
+    "bin": 3000,
+    "rpm": 2973.696,
+    "name": "overhang/ball_fault/0g/49.5616.csv",
+    "sha256": "1ec56fd4a909c018c1a40fbf91436705c9abef5ebf907903f48a03b7325b4e8b"
+  },
+  {
+    "position": "overhang",
+    "element": "outer_race",
+    "bin": 900,
+    "rpm": 921.5999999999999,
+    "name": "overhang/outer_race/0g/15.36.csv",
+    "sha256": "4f09a119dfa8044ec149abf9be682553171ecd0f0f4f1281c0967c95d328dfa0"
+  },
+  {
+    "position": "overhang",
+    "element": "outer_race",
+    "bin": 1200,
+    "rpm": 1179.648,
+    "name": "overhang/outer_race/0g/19.6608.csv",
+    "sha256": "89bdccefc8092bcddb65bda8ebbad75279c546b6c34577abca68bb81c73be7da"
+  },
+  {
+    "position": "overhang",
+    "element": "outer_race",
+    "bin": 1500,
+    "rpm": 1486.848,
+    "name": "overhang/outer_race/0g/24.7808.csv",
+    "sha256": "d9645963f3f786e49070d69f9b684d1b215ac71113064c6ff12b1b2abbf8e935"
+  },
+  {
+    "position": "overhang",
+    "element": "outer_race",
+    "bin": 1800,
+    "rpm": 1806.336,
+    "name": "overhang/outer_race/0g/30.1056.csv",
+    "sha256": "297cb2572ca99758e4edf6e504aa0723294b751f6d8e169f5bc89171f26e0b25"
+  },
+  {
+    "position": "overhang",
+    "element": "outer_race",
+    "bin": 2100,
+    "rpm": 2125.824,
+    "name": "overhang/outer_race/0g/35.4304.csv",
+    "sha256": "465b0394b9a3ed36f0de7296225bdbb2a0fac62b0b8972f4a91d46d4c3b50e8d"
+  },
+  {
+    "position": "overhang",
+    "element": "outer_race",
+    "bin": 2400,
+    "rpm": 2433.0240000000003,
+    "name": "overhang/outer_race/0g/40.5504.csv",
+    "sha256": "fa7f56c0d8e5a488e93d585f127337ccfcdd68be749f745fc5b9074e96db503f"
+  },
+  {
+    "position": "overhang",
+    "element": "outer_race",
+    "bin": 2700,
+    "rpm": 2727.936,
+    "name": "overhang/outer_race/0g/45.4656.csv",
+    "sha256": "a9297a673e265ce2483d078e8efb15262f828bfc354f0d83d88be18db2d719f8"
+  },
+  {
+    "position": "overhang",
+    "element": "outer_race",
+    "bin": 3000,
+    "rpm": 3010.56,
+    "name": "overhang/outer_race/0g/50.176.csv",
+    "sha256": "ec7fff5b991c675d4882ac69ceab491f33b355c0237ff04a6e6306f35894f905"
+  },
+  {
+    "position": "underhang",
+    "element": "ball_fault",
+    "bin": 900,
+    "rpm": 909.312,
+    "name": "underhang/ball_fault/0g/15.1552.csv",
+    "sha256": "c55686b87d7dd0857f28428c81eb55cb39b23598f27d1d9966cdf86bccca9d4d"
+  },
+  {
+    "position": "underhang",
+    "element": "ball_fault",
+    "bin": 1200,
+    "rpm": 1204.224,
+    "name": "underhang/ball_fault/0g/20.0704.csv",
+    "sha256": "7f13ec1f25400f34a12baf5b556d092dc5221af2db6870c484d91d116eb71dec"
+  },
+  {
+    "position": "underhang",
+    "element": "ball_fault",
+    "bin": 1500,
+    "rpm": 1511.424,
+    "name": "underhang/ball_fault/0g/25.1904.csv",
+    "sha256": "f06890e3b2ef7caa91a72e0d5f423d708b2c0a740c4b76d6f3759d83ffbef422"
+  },
+  {
+    "position": "underhang",
+    "element": "ball_fault",
+    "bin": 1800,
+    "rpm": 1794.048,
+    "name": "underhang/ball_fault/0g/29.9008.csv",
+    "sha256": "2e8bb6bff85f89d7a0dba7cf94e35bd3cc7d64da44a52ca711b5b48c0f291dae"
+  },
+  {
+    "position": "underhang",
+    "element": "ball_fault",
+    "bin": 2100,
+    "rpm": 2088.96,
+    "name": "underhang/ball_fault/0g/34.816.csv",
+    "sha256": "dd9762ae2692c5dd5e713e2658e2faf0e649aea436e069747fb702d128a53d97"
+  },
+  {
+    "position": "underhang",
+    "element": "ball_fault",
+    "bin": 2400,
+    "rpm": 2420.736,
+    "name": "underhang/ball_fault/0g/40.3456.csv",
+    "sha256": "4646d1f7ac8cea911a03b29ca7690e6eab6692d3681f6696318b64e65942bc90"
+  },
+  {
+    "position": "underhang",
+    "element": "ball_fault",
+    "bin": 2700,
+    "rpm": 2740.224,
+    "name": "underhang/ball_fault/0g/45.6704.csv",
+    "sha256": "abbfedd9ad3e42f72183b4307e0f68f781967f580fca915b455d3b0b1ac891cf"
+  },
+  {
+    "position": "underhang",
+    "element": "ball_fault",
+    "bin": 3000,
+    "rpm": 2973.696,
+    "name": "underhang/ball_fault/0g/49.5616.csv",
+    "sha256": "b87c2a27197834f1101fec02baa6a98bad3db32b7c431c1d0a59374a2a864e15"
+  },
+  {
+    "position": "underhang",
+    "element": "outer_race",
+    "bin": 900,
+    "rpm": 884.736,
+    "name": "underhang/outer_race/0g/14.7456.csv",
+    "sha256": "1d59f326c054fb5a8fc6660d6810d9c4aebf1897c926dfefbf2f75d2f7dd2e6e"
+  },
+  {
+    "position": "underhang",
+    "element": "outer_race",
+    "bin": 1200,
+    "rpm": 1179.648,
+    "name": "underhang/outer_race/0g/19.6608.csv",
+    "sha256": "3000c8f065c3c0847626f4833bba6f78a12579fead5c6ac298ef498bd5ce9a8f"
+  },
+  {
+    "position": "underhang",
+    "element": "outer_race",
+    "bin": 1500,
+    "rpm": 1474.56,
+    "name": "underhang/outer_race/0g/24.576.csv",
+    "sha256": "2e724e48a0d9c277fe656a15f3ee40b32c13ea5c5240c2229b2a4cd00b7a70cc"
+  },
+  {
+    "position": "underhang",
+    "element": "outer_race",
+    "bin": 1800,
+    "rpm": 1769.472,
+    "name": "underhang/outer_race/0g/29.4912.csv",
+    "sha256": "25109b0f463cf0dcd8cbbeee1ee2f194533c7e921b5b62ed6c2681d5cf362343"
+  },
+  {
+    "position": "underhang",
+    "element": "outer_race",
+    "bin": 2100,
+    "rpm": 2088.96,
+    "name": "underhang/outer_race/0g/34.816.csv",
+    "sha256": "a2deaddf9343e173ee6d518d50f33df5ce565a0a449ecb027967704ed28ac392"
+  },
+  {
+    "position": "underhang",
+    "element": "outer_race",
+    "bin": 2400,
+    "rpm": 2371.5840000000003,
+    "name": "underhang/outer_race/0g/39.5264.csv",
+    "sha256": "d46409254d615b3c9ca5fdb75b480f345d30b13aa2d4ff162d812ebe104e3065"
+  },
+  {
+    "position": "underhang",
+    "element": "outer_race",
+    "bin": 2700,
+    "rpm": 2678.784,
+    "name": "underhang/outer_race/0g/44.6464.csv",
+    "sha256": "ed56ac0d36e903dd7159f950269d21247e5f2bfc68053cc2daf7a4f749bcfcea"
+  },
+  {
+    "position": "underhang",
+    "element": "outer_race",
+    "bin": 3000,
+    "rpm": 2998.2720000000004,
+    "name": "underhang/outer_race/0g/49.9712.csv",
+    "sha256": "a56795dfec10526475088c2601c6200b8f87a564e5b4e5bc5fb4d84d56bd45ac"
+  }
+]

@@ -1,6 +1,6 @@
 # Echo-Load Research Lab — experimental evidence index
 
-**Updated 20 December 2026.** This is the **research/phase-vii branch**, not the production application. The aim is acoustic detection of **which physical machine component is defective and the specific fault mechanism**, not only anomaly scoring. This work is exploratory and is **not validated for industrial deployment**.
+**Updated 22 December 2026.** This is the **research/phase-vii branch**, not the production application. The aim is acoustic detection of **which physical machine component is defective and the specific fault mechanism**, not only anomaly scoring. This work is exploratory and is **not validated for industrial deployment**.
 
 ## Research history
 
@@ -20,6 +20,7 @@
 | VII-V | Controlled data acquisition pilot with 12 independent bearing specimens, validated shared-clock mic+accel+tach recordings, integrity QA and leakage-safe split generator | [Protocol](phases/vii-v/PROTOCOL.md) · [Code](phases/vii-v/echo_vii_v/) · [Status](phases/vii-v/RESULTS_STATUS.md) | **Tools and protocol only:** 26/26 offline tests passed; zero new physical recordings. No field diagnosis or production model. |
 | VII-W | Institutional access feasibility, verified VSSUT contacts, rig/instrument checklists, faculty outreach drafts, human-approval tracking gate | [Shortlist](phases/vii-w/FACILITY_SHORTLIST.md) · [Project brief](phases/vii-w/PROJECT_BRIEF.md) · [Decision gate](phases/vii-w/GATE_RESULT.json) | **Access not secured:** 15/15 offline gate tests pass; 26 pending approvals/capabilities/evidence; 0 contacts sent and 0 physical recordings. |
 | VII-W/Online | Internet-first AHU source acquisition and GUET/MCAD file audit; 9 specimen leave-one-out study and frozen cross-laboratory transfer | [Prereg](phases/vii-w-online/PREREGISTRATION.md) · [Report](phases/vii-w-online/REPORT.md) · [Raw SHA + predictions](phases/vii-w-online/results_measured.json) · [Reproducer](phases/vii-w-online/run_ahu.py) | **60 AHU originals verified**. Within-AHU fault-only LOBO 22/27 normalized-envelope, **but new-lab source model only 8/30 DM and 9/30 PM (hybrid)**. MCAD metadata indexed; raw .bkc not decoded. Not deployable. **Full independent original-data replay passed.** |
+| VII-X | Matched three-class transfer, microphone switch, installed bearing position test and one MCAD decode | [Report](phases/vii-x/REPORT.md) · [Reproduce](phases/vii-x/README.md) | AHU direct envelope 22/27 same rig and 4/27 externally trained. Both position models tied the RPM control at 16/32. One verified MCAD normal file decoded. |
 
 ## Reproduction
 

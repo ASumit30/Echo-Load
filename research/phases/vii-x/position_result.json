@@ -1,0 +1,185 @@
+{
+  "frozen_hybrid": {
+    "n": 32,
+    "correct": 16,
+    "order": [
+      "underhang",
+      "overhang"
+    ],
+    "confusion": [
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "correct_by_element": {
+      "ball_fault": 7,
+      "outer_race": 9
+    },
+    "pairs_with_0_1_2_correct": [
+      2,
+      12,
+      2
+    ],
+    "predictions": {
+      "overhang/ball_fault/0g/15.7696.csv": "underhang",
+      "overhang/ball_fault/0g/19.6608.csv": "underhang",
+      "overhang/ball_fault/0g/24.3712.csv": "underhang",
+      "overhang/ball_fault/0g/30.1056.csv": "overhang",
+      "overhang/ball_fault/0g/34.4064.csv": "underhang",
+      "overhang/ball_fault/0g/40.3456.csv": "underhang",
+      "overhang/ball_fault/0g/45.2608.csv": "underhang",
+      "overhang/ball_fault/0g/49.5616.csv": "underhang",
+      "overhang/outer_race/0g/15.36.csv": "overhang",
+      "overhang/outer_race/0g/19.6608.csv": "overhang",
+      "overhang/outer_race/0g/24.7808.csv": "overhang",
+      "overhang/outer_race/0g/30.1056.csv": "underhang",
+      "overhang/outer_race/0g/35.4304.csv": "overhang",
+      "overhang/outer_race/0g/40.5504.csv": "overhang",
+      "overhang/outer_race/0g/45.4656.csv": "underhang",
+      "overhang/outer_race/0g/50.176.csv": "underhang",
+      "underhang/ball_fault/0g/15.1552.csv": "underhang",
+      "underhang/ball_fault/0g/20.0704.csv": "underhang",
+      "underhang/ball_fault/0g/25.1904.csv": "underhang",
+      "underhang/ball_fault/0g/29.9008.csv": "overhang",
+      "underhang/ball_fault/0g/34.816.csv": "overhang",
+      "underhang/ball_fault/0g/40.3456.csv": "underhang",
+      "underhang/ball_fault/0g/45.6704.csv": "underhang",
+      "underhang/ball_fault/0g/49.5616.csv": "underhang",
+      "underhang/outer_race/0g/14.7456.csv": "underhang",
+      "underhang/outer_race/0g/19.6608.csv": "overhang",
+      "underhang/outer_race/0g/24.576.csv": "overhang",
+      "underhang/outer_race/0g/29.4912.csv": "underhang",
+      "underhang/outer_race/0g/34.816.csv": "underhang",
+      "underhang/outer_race/0g/39.5264.csv": "overhang",
+      "underhang/outer_race/0g/44.6464.csv": "overhang",
+      "underhang/outer_race/0g/49.9712.csv": "underhang"
+    }
+  },
+  "envelope_shape": {
+    "n": 32,
+    "correct": 16,
+    "order": [
+      "underhang",
+      "overhang"
+    ],
+    "confusion": [
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "correct_by_element": {
+      "ball_fault": 8,
+      "outer_race": 8
+    },
+    "pairs_with_0_1_2_correct": [
+      1,
+      14,
+      1
+    ],
+    "predictions": {
+      "overhang/ball_fault/0g/15.7696.csv": "underhang",
+      "overhang/ball_fault/0g/19.6608.csv": "underhang",
+      "overhang/ball_fault/0g/24.3712.csv": "underhang",
+      "overhang/ball_fault/0g/30.1056.csv": "overhang",
+      "overhang/ball_fault/0g/34.4064.csv": "underhang",
+      "overhang/ball_fault/0g/40.3456.csv": "underhang",
+      "overhang/ball_fault/0g/45.2608.csv": "overhang",
+      "overhang/ball_fault/0g/49.5616.csv": "underhang",
+      "overhang/outer_race/0g/15.36.csv": "overhang",
+      "overhang/outer_race/0g/19.6608.csv": "overhang",
+      "overhang/outer_race/0g/24.7808.csv": "overhang",
+      "overhang/outer_race/0g/30.1056.csv": "underhang",
+      "overhang/outer_race/0g/35.4304.csv": "underhang",
+      "overhang/outer_race/0g/40.5504.csv": "overhang",
+      "overhang/outer_race/0g/45.4656.csv": "underhang",
+      "overhang/outer_race/0g/50.176.csv": "underhang",
+      "underhang/ball_fault/0g/15.1552.csv": "underhang",
+      "underhang/ball_fault/0g/20.0704.csv": "underhang",
+      "underhang/ball_fault/0g/25.1904.csv": "underhang",
+      "underhang/ball_fault/0g/29.9008.csv": "overhang",
+      "underhang/ball_fault/0g/34.816.csv": "overhang",
+      "underhang/ball_fault/0g/40.3456.csv": "underhang",
+      "underhang/ball_fault/0g/45.6704.csv": "underhang",
+      "underhang/ball_fault/0g/49.5616.csv": "underhang",
+      "underhang/outer_race/0g/14.7456.csv": "overhang",
+      "underhang/outer_race/0g/19.6608.csv": "overhang",
+      "underhang/outer_race/0g/24.576.csv": "overhang",
+      "underhang/outer_race/0g/29.4912.csv": "underhang",
+      "underhang/outer_race/0g/34.816.csv": "underhang",
+      "underhang/outer_race/0g/39.5264.csv": "overhang",
+      "underhang/outer_race/0g/44.6464.csv": "underhang",
+      "underhang/outer_race/0g/49.9712.csv": "underhang"
+    }
+  },
+  "rpm_only": {
+    "n": 32,
+    "correct": 16,
+    "order": [
+      "underhang",
+      "overhang"
+    ],
+    "confusion": [
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "correct_by_element": {
+      "ball_fault": 8,
+      "outer_race": 8
+    },
+    "pairs_with_0_1_2_correct": [
+      0,
+      16,
+      0
+    ],
+    "predictions": {
+      "overhang/ball_fault/0g/15.7696.csv": "underhang",
+      "overhang/ball_fault/0g/19.6608.csv": "underhang",
+      "overhang/ball_fault/0g/24.3712.csv": "underhang",
+      "overhang/ball_fault/0g/30.1056.csv": "underhang",
+      "overhang/ball_fault/0g/34.4064.csv": "underhang",
+      "overhang/ball_fault/0g/40.3456.csv": "overhang",
+      "overhang/ball_fault/0g/45.2608.csv": "overhang",
+      "overhang/ball_fault/0g/49.5616.csv": "overhang",
+      "overhang/outer_race/0g/15.36.csv": "overhang",
+      "overhang/outer_race/0g/19.6608.csv": "overhang",
+      "overhang/outer_race/0g/24.7808.csv": "overhang",
+      "overhang/outer_race/0g/30.1056.csv": "underhang",
+      "overhang/outer_race/0g/35.4304.csv": "underhang",
+      "overhang/outer_race/0g/40.5504.csv": "underhang",
+      "overhang/outer_race/0g/45.4656.csv": "underhang",
+      "overhang/outer_race/0g/50.176.csv": "underhang",
+      "underhang/ball_fault/0g/15.1552.csv": "underhang",
+      "underhang/ball_fault/0g/20.0704.csv": "underhang",
+      "underhang/ball_fault/0g/25.1904.csv": "underhang",
+      "underhang/ball_fault/0g/29.9008.csv": "underhang",
+      "underhang/ball_fault/0g/34.816.csv": "underhang",
+      "underhang/ball_fault/0g/40.3456.csv": "overhang",
+      "underhang/ball_fault/0g/45.6704.csv": "overhang",
+      "underhang/ball_fault/0g/49.5616.csv": "overhang",
+      "underhang/outer_race/0g/14.7456.csv": "overhang",
+      "underhang/outer_race/0g/19.6608.csv": "overhang",
+      "underhang/outer_race/0g/24.576.csv": "overhang",
+      "underhang/outer_race/0g/29.4912.csv": "underhang",
+      "underhang/outer_race/0g/34.816.csv": "underhang",
+      "underhang/outer_race/0g/39.5264.csv": "underhang",
+      "underhang/outer_race/0g/44.6464.csv": "underhang",
+      "underhang/outer_race/0g/49.9712.csv": "underhang"
+    }
+  }
+}

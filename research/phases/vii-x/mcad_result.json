@@ -1,0 +1,39 @@
+{
+  "source": "https://data.mendeley.com/public-api/zip/j99rf8rsrz/download/1",
+  "filename": "nm1000r-0-32Khz.1.bkc",
+  "sha256": "6035c174eb291d818a944dc02f551b18e7857b5a060fb9837f69d2e62ab93253",
+  "bytes": 235945353,
+  "condition": "normal",
+  "nominal_rpm": 1000,
+  "load_percent": 0,
+  "fs_hz": 32768,
+  "samples_per_channel": 19660800,
+  "seconds": 600.0,
+  "block_size": 4096,
+  "channels": [
+    {
+      "signal": 1,
+      "unit": "V",
+      "sha256_float32_le": "d909b7279a5ea286249b0e2dd540c99355944a681c60055fc2f04af987f11855",
+      "rms": 0.0003460486889221799,
+      "peak": 0.0023448122665286064,
+      "mean_step_ratio": 0.996199607741657
+    },
+    {
+      "signal": 2,
+      "unit": "Pa",
+      "sha256_float32_le": "81561d917f6934fe09f4fb25bf6440736b5ef117c566894bea4a3da69a9c21ca",
+      "rms": 0.017659972832035683,
+      "peak": 0.11659981310367584,
+      "mean_step_ratio": 1.0118038332185015
+    },
+    {
+      "signal": 3,
+      "unit": "Pa",
+      "sha256_float32_le": "15e9c65cbf18d22a628acbce886f1080ce2d012caaf5e1518f43606eed85d613",
+      "rms": 0.012235126513598949,
+      "peak": 0.09323716163635254,
+      "mean_step_ratio": 1.007415717599961
+    }
+  ]
+}
