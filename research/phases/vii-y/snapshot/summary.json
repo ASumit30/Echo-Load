@@ -1,0 +1,68 @@
+{
+  "confirmed_blind_bearing_rigs": 0,
+  "decoded": 669,
+  "matched_files": 127,
+  "registry": 849,
+  "reserved_audio_opened": 0,
+  "reserved_metadata": 256,
+  "sources": {
+    "AHU": {
+      "decoded": 60,
+      "files": 60,
+      "partition": "validation",
+      "target3": {
+        "inner": 18,
+        "normal": 6,
+        "outer": 18
+      }
+    },
+    "DCASE": {
+      "decoded": 320,
+      "files": 320,
+      "partition": "anomaly_only",
+      "target3": {}
+    },
+    "ESC10": {
+      "decoded": 100,
+      "files": 100,
+      "partition": "background_only",
+      "target3": {}
+    },
+    "FSTF": {
+      "decoded": 36,
+      "files": 36,
+      "partition": "fit",
+      "target3": {
+        "inner": 6,
+        "normal": 6,
+        "outer": 6
+      }
+    },
+    "MAFAULDA": {
+      "decoded": 48,
+      "files": 48,
+      "partition": "position_audit",
+      "target3": {}
+    },
+    "MCAD": {
+      "decoded": 45,
+      "files": 225,
+      "partition": "transfer",
+      "target3": {
+        "inner": 9,
+        "normal": 9,
+        "outer": 9
+      }
+    },
+    "Ottawa": {
+      "decoded": 60,
+      "files": 60,
+      "partition": "fit",
+      "target3": {
+        "inner": 10,
+        "normal": 20,
+        "outer": 10
+      }
+    }
+  }
+}
