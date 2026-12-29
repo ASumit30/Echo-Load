@@ -1,0 +1,5901 @@
+{
+  "count": 127,
+  "environment": {
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "labels": [
+    "normal",
+    "inner",
+    "outer"
+  ],
+  "methods": {
+    "envelope": {
+      "groups": {
+        "AHU_DM": {
+          "accuracy": 0.19047619047619047,
+          "confusion": [
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              3,
+              3,
+              3
+            ],
+            [
+              5,
+              3,
+              1
+            ]
+          ],
+          "correct": 4,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.1623931623931624,
+          "n": 21,
+          "recall": {
+            "inner": 0.3333333333333333,
+            "normal": 0.0,
+            "outer": 0.1111111111111111
+          }
+        },
+        "AHU_PM": {
+          "accuracy": 0.23809523809523808,
+          "confusion": [
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              4,
+              2,
+              3
+            ],
+            [
+              5,
+              1,
+              3
+            ]
+          ],
+          "correct": 5,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.22023809523809523,
+          "n": 21,
+          "recall": {
+            "inner": 0.2222222222222222,
+            "normal": 0.0,
+            "outer": 0.3333333333333333
+          }
+        },
+        "MCAD": {
+          "accuracy": 0.37037037037037035,
+          "confusion": [
+            [
+              5,
+              1,
+              3
+            ],
+            [
+              5,
+              1,
+              3
+            ],
+            [
+              2,
+              3,
+              4
+            ]
+          ],
+          "correct": 10,
+          "healthy_count": 9,
+          "healthy_false_alarms": 4,
+          "macro_f1": 0.3467000835421888,
+          "n": 27,
+          "recall": {
+            "inner": 0.1111111111111111,
+            "normal": 0.5555555555555556,
+            "outer": 0.4444444444444444
+          }
+        }
+      },
+      "mcad_by_load": {
+        "0": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "correct": 3,
+          "healthy_count": 3,
+          "healthy_false_alarms": 2,
+          "macro_f1": 0.33968253968253964,
+          "n": 9,
+          "recall": {
+            "inner": 0.3333333333333333,
+            "normal": 0.3333333333333333,
+            "outer": 0.3333333333333333
+          }
+        },
+        "15": {
+          "accuracy": 0.4444444444444444,
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "correct": 4,
+          "healthy_count": 3,
+          "healthy_false_alarms": 0,
+          "macro_f1": 0.3968253968253968,
+          "n": 9,
+          "recall": {
+            "inner": 0.0,
+            "normal": 1.0,
+            "outer": 0.3333333333333333
+          }
+        },
+        "30": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              2
+            ]
+          ],
+          "correct": 3,
+          "healthy_count": 3,
+          "healthy_false_alarms": 2,
+          "macro_f1": 0.2619047619047619,
+          "n": 9,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.3333333333333333,
+            "outer": 0.6666666666666666
+          }
+        }
+      },
+      "mcad_by_speed": {
+        "1000": {
+          "accuracy": 0.1111111111111111,
+          "confusion": [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0
+            ]
+          ],
+          "correct": 1,
+          "healthy_count": 3,
+          "healthy_false_alarms": 2,
+          "macro_f1": 0.07407407407407407,
+          "n": 9,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.3333333333333333,
+            "outer": 0.0
+          }
+        },
+        "1200": {
+          "accuracy": 0.4444444444444444,
+          "confusion": [
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "correct": 4,
+          "healthy_count": 3,
+          "healthy_false_alarms": 1,
+          "macro_f1": 0.47301587301587295,
+          "n": 9,
+          "recall": {
+            "inner": 0.3333333333333333,
+            "normal": 0.6666666666666666,
+            "outer": 0.3333333333333333
+          }
+        },
+        "800": {
+          "accuracy": 0.5555555555555556,
+          "confusion": [
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 5,
+          "healthy_count": 3,
+          "healthy_false_alarms": 1,
+          "macro_f1": 0.4761904761904761,
+          "n": 9,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.6666666666666666,
+            "outer": 1.0
+          }
+        }
+      },
+      "predictions": [
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r1200_N.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:healthy_ref:1200",
+          "sha256": "9125beb8f8a64a216084481d9e4ceab4495c251bf860b9f921be16762954826f",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r600_N.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:healthy_ref:600",
+          "sha256": "0fa55ec65eb2fdf5d84aaa849c8b81655d6bcda7580ace9b48ad885672ad2baa",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r900_N.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:healthy_ref:900",
+          "sha256": "efd9dc54172b7f0923e066b6c5484d151bd1082bca9c14485eb6ab18fe3c44e9",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r1200_IR02.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:IR02:1200",
+          "sha256": "b3263eab9a745079fd527d37e885b7b8ecadae7afa919aabb1c7c5b1cfc92e26",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r600_IR02.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR02:600",
+          "sha256": "2d42e54e4898ec64dd3a3952bca662997f84c13392f5e48ec36176dadd0e55b0",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r900_IR02.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:IR02:900",
+          "sha256": "afda5f13a625bcde06c4f6546bf017c0df2b6f096328f9fe680affc4ad66c07c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r1200_IR01.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:IR01:1200",
+          "sha256": "f407812664f25fdca3c372178af44d56d3cf54fe08ae2628cdb929608aa9f68c",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r600_IR01.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR01:600",
+          "sha256": "b4d003b19911eb19db270938501336a2cd389f0d7e0dae2bb79863e6c528da60",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r900_IR01.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:IR01:900",
+          "sha256": "4410349ea83d43e9b3025ce4148f8d44707ec18d842471b72fbecf234d437cbf",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r1200_IR03.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:IR03:1200",
+          "sha256": "5bc05a196c1cb725ffdea1023c7d3936729f4f28494d99f8115309883032e5ab",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r600_IR03.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR03:600",
+          "sha256": "4f9850253892d39fd0f3a5468ca1e8c766432fed527187e026c6e447bada8765",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r900_IR03.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:IR03:900",
+          "sha256": "34163f860b3290e6315e2959f186d847556c2286a8389f1f4f614f9005ba3e3f",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r1200_OR02.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:OR02:1200",
+          "sha256": "1eef521f979ef0d797a8e7453d17a4e7530b434654b3cf383e7c238eaddc8f87",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r600_OR02.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:OR02:600",
+          "sha256": "51ae6359883d65e987fc738caf3e074fcb1e3ebbb937f4728eabea4dacbc91cc",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r900_OR02.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR02:900",
+          "sha256": "59bdc2690ab8207f8701784e98fa5fded178834c35746abc4479c1f65c9bbcfa",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r1200_OR01.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:OR01:1200",
+          "sha256": "105b396ba2d36d3ebff1f8e45745bd4bcb37047d7d40baf6af0303ce29eddf6e",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r600_OR01.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:OR01:600",
+          "sha256": "396aff36220cf4c8e01ce4f3e5cd0520592ce08be7d75ca823c7ffa6bb064200",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r900_OR01.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:OR01:900",
+          "sha256": "b542a288f94439c7dfe9b3b1cea321b1b799aa3017c1b5541af95efc75f139e5",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r1200_OR03.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:OR03:1200",
+          "sha256": "4a0c1e9b7d62530f7fe0fe490293a2372c60d540d90418d9d7d292c68ba691f1",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r600_OR03.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR03:600",
+          "sha256": "9ee4c2740fb82e250de4ed7ab7e32021696350a5f892426f668b7092d77a7467",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r900_OR03.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR03:900",
+          "sha256": "90aa83a22ee8b08bc80d036de423cbdfb08ff8fbaace7b8b1679e312f347a195",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r1200_N.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:healthy_ref:1200",
+          "sha256": "bc4e4f2ad4b987f755c3bd65148b1a29b4a27347904aaea64396ba719285c59b",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r600_N.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:healthy_ref:600",
+          "sha256": "b294869ba6f749c15d2f9036ac31ebf32b0893e329584402aec8f5a601a4ec24",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r900_N.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:healthy_ref:900",
+          "sha256": "8da26a547256b560b57c2d776c55fa01869643301f3a668cfabf67b4fd7f6f81",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r1200_IR02.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:IR02:1200",
+          "sha256": "3b9ab531dc235d6ebb3c2849ad26ab5198492d2ac77b1b8a7d4dd52b25429e9c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r600_IR02.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR02:600",
+          "sha256": "0937c24bac1facbedc38a437da2ed8dfb99b58860d952f67755adf104afd0c4c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r900_IR02.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:IR02:900",
+          "sha256": "f94d90c3a2cf7436870e0ced2ab57edafd598a52fa3639b94a5727cf3e9eaac4",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r1200_IR01.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:IR01:1200",
+          "sha256": "2ce74df8a91d8987b8ab26760193661680f665417873f3caf164fe619ecca750",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r600_IR01.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR01:600",
+          "sha256": "a7f61c5ef91be1e40ee5b1080ea1ae691b413c8e02447c811c13adb9fbcf613d",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r900_IR01.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:IR01:900",
+          "sha256": "f602801241ab7645080e0f42134e66b18a78a488db487e7813f626e5aae68c1e",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r1200_IR03.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:IR03:1200",
+          "sha256": "97cc6aed6a29592a4672109139c8f02ec17d50450e999c4071370e54c905057f",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r600_IR03.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR03:600",
+          "sha256": "af765849abb0defda61d7b902a7373a22757e5116a94cb4a3f00a458ecce7927",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r900_IR03.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:IR03:900",
+          "sha256": "1e18eab5505ea951dc1e08cb890ad14638bb4f6dd57def11ea90c54617b40382",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r1200_OR02.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:OR02:1200",
+          "sha256": "891ef559dbb303940b22115d290c94c512117131eaee3f1cbe32428cd95d875d",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r600_OR02.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR02:600",
+          "sha256": "7eaeec25c4b7d53fb31f468c5d1d0187b8653a4bf7c70e2de9a499522bbe328a",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r900_OR02.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR02:900",
+          "sha256": "a8334f7ed790e6baa62f6cafd7bc996968dded8c65c7028137f0eaed1d2094d5",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r1200_OR01.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:OR01:1200",
+          "sha256": "a1de6a01ab4ac8bc6e57c64ee0039175fa44796b884158f18245adad082448ed",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r600_OR01.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:OR01:600",
+          "sha256": "cc061e9884cda0ed07caf4d3c7c638ff1ed40ffaf2aa70b800feb91f25af5bbf",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r900_OR01.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR01:900",
+          "sha256": "4577364894a5fb92d3ef1f3652c67c40a84998fac435a5d8e594766550ca3a4a",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r1200_OR03.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:OR03:1200",
+          "sha256": "6b5b442dc072d0ff598cf8d9528cb313c86d424646a97ac4a7bd8825a0ca9b74",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r600_OR03.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR03:600",
+          "sha256": "e4a8629df6901be85b07254402bc27de157dc60c6341588af99947fe8517e446",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r900_OR03.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR03:900",
+          "sha256": "738531a55b0e7ede6d86e990544922db2fcd731c0ae343b76c4e0241c44c107b",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-0-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-0-32Khz",
+          "sha256": "99b97d656910ce0ee31f01d296359e23431aaf03a2f2bb1df1a78870ace4b848",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-15%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-15%-32Khz",
+          "sha256": "8056fbe6c12f9c9b85976b2045cb109b18dc969f67fc99a8375fb7f07f654368",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-30%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-30%-32Khz",
+          "sha256": "7680d324ad7e529db5e952b970c63cbcf5a19b7c8b7e0e438e8e05a113667c57",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-0-32Khz",
+          "sha256": "082871e3f6b8449cd4b1ba9a2542b70c0021a1fb261c4ae1c380585b270418a1",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-15%-32Khz",
+          "sha256": "2b995ae3a97dc978a32a1acbc4e4ea7ba7e4ac0c72ab6def08ba57d06d15e59e",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-30%-32Khz",
+          "sha256": "7869a4a55a2b4e2327fd71d2db455bc78a2589886dc5465837767b185f603e10",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-0-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-0-32Khz",
+          "sha256": "c2efd2c864dd12330ba1ac2a91b54f15363743a9f29c5f84a580a0f9d7f50ddc",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-15%-32Khz",
+          "sha256": "2c3ba56b27a3c907fc72d6d8843cb09f9ff6ec416aa8f26b404f9fe553f63aad",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-30%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-30%-32Khz",
+          "sha256": "7c71ac8640f89e1dda59f11b8915e6a9fdb6454a67bb857733291b279cb3d4a5",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-0-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-0-32Khz",
+          "sha256": "03ebfb7d46ca89351307e5f8ea2e380b0e51bb6f13602cd4f3343ddea3efd255",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-15%-32Khz",
+          "sha256": "faaac716dd59c920cc21f055b88e55604c820e11923508e907e357c4adcb8a66",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-30%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-30%-32Khz",
+          "sha256": "2ed2338caea56363cd025bc33f8259d3b46c0267a0aca0e4f0c864507e9e1381",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-0-32Khz",
+          "sha256": "1ef3410116257f985bdd4560da73554b4b9690da6f461cb5f126da277b76c745",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-15%-32Khz",
+          "sha256": "1da69d79902bea8980df4b5dbf243347b678c7a495b8e36dfd210fe7353291c5",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-30%-32Khz",
+          "sha256": "2b8e4f000a6ef13fb2ab9eeee5dd32c2d014e689bb616d6981388a01845b80a1",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-0-32Khz",
+          "sha256": "3fca88e50774e69a31cbbc8654dfa8669b70ab506b7dad7912dadca031c83a20",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-15%-32Khz",
+          "sha256": "7954828ade21829e5d6c1fca1d4c3c379f5cc5093cbd01d2a0d8788209802e65",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-30%-32Khz",
+          "sha256": "4ee4ddd3caabfab7bbc36843ad17ce020d2d71933ea3d330a2b977b2dff3352f",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-0-32Khz",
+          "sha256": "6035c174eb291d818a944dc02f551b18e7857b5a060fb9837f69d2e62ab93253",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-15%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-15%-32Khz",
+          "sha256": "1acb1e0087c45064b633cef71196861de04edcb6dee50a711f90403def1f13bb",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-30%-32Khz",
+          "sha256": "62626ab9ee18c39f5d43085db61c3bcb1c375811e72175e0f3f680e3925b7820",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-0-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-0-32Khz",
+          "sha256": "a3965b9b48de88839b23259135b2791e9da81cee6b57dffc3f57a094f80bf543",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-15%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-15%-32Khz",
+          "sha256": "44411f2fdd15b23b8914ff4004cf9b9cb582f3f74aa1413d57e8048ccfe4ac3b",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-30%-32Khz",
+          "sha256": "423838221028105f84cea5be1b1373375e160af543e635fe7cea1d91300c9e3f",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:nm800r-0-32Khz",
+          "sha256": "f88d716f4bc4c5c1a32e402eae4b250a2fd3d54e114745cf0f222288278b9a78",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-15%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "800",
+          "session": "MCAD:nm800r-15%-32Khz",
+          "sha256": "0b4ec8084b4b39fba04d6dc672173a2a771ea43a6818bd391941a31839cbf866",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-30%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "800",
+          "session": "MCAD:nm800r-30%-32Khz",
+          "sha256": "824b74e77bd3e7385f9937eafeb7a8124719aa32a0be81d7463af310eb4570ea",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        }
+      ]
+    },
+    "fusion": {
+      "groups": {
+        "AHU_DM": {
+          "accuracy": 0.047619047619047616,
+          "confusion": [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              7
+            ],
+            [
+              8,
+              1,
+              0
+            ]
+          ],
+          "correct": 1,
+          "healthy_count": 3,
+          "healthy_false_alarms": 2,
+          "macro_f1": 0.047619047619047616,
+          "n": 21,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.3333333333333333,
+            "outer": 0.0
+          }
+        },
+        "AHU_PM": {
+          "accuracy": 0.0,
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              1,
+              0,
+              8
+            ],
+            [
+              8,
+              1,
+              0
+            ]
+          ],
+          "correct": 0,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.0,
+          "n": 21,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.0,
+            "outer": 0.0
+          }
+        },
+        "MCAD": {
+          "accuracy": 0.4444444444444444,
+          "confusion": [
+            [
+              0,
+              3,
+              6
+            ],
+            [
+              2,
+              3,
+              4
+            ],
+            [
+              0,
+              0,
+              9
+            ]
+          ],
+          "correct": 12,
+          "healthy_count": 9,
+          "healthy_false_alarms": 9,
+          "macro_f1": 0.34761904761904766,
+          "n": 27,
+          "recall": {
+            "inner": 0.3333333333333333,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        }
+      },
+      "mcad_by_load": {
+        "0": {
+          "accuracy": 0.5555555555555556,
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 5,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.4666666666666666,
+          "n": 9,
+          "recall": {
+            "inner": 0.6666666666666666,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        },
+        "15": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 3,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.25,
+          "n": 9,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        },
+        "30": {
+          "accuracy": 0.4444444444444444,
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 4,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.3666666666666667,
+          "n": 9,
+          "recall": {
+            "inner": 0.3333333333333333,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        }
+      },
+      "mcad_by_speed": {
+        "1000": {
+          "accuracy": 0.4444444444444444,
+          "confusion": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 4,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.3833333333333333,
+          "n": 9,
+          "recall": {
+            "inner": 0.3333333333333333,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        },
+        "1200": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 3,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.1818181818181818,
+          "n": 9,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        },
+        "800": {
+          "accuracy": 0.5555555555555556,
+          "confusion": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 5,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.4444444444444444,
+          "n": 9,
+          "recall": {
+            "inner": 0.6666666666666666,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        }
+      },
+      "predictions": [
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r1200_N.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:healthy_ref:1200",
+          "sha256": "9125beb8f8a64a216084481d9e4ceab4495c251bf860b9f921be16762954826f",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r600_N.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:healthy_ref:600",
+          "sha256": "0fa55ec65eb2fdf5d84aaa849c8b81655d6bcda7580ace9b48ad885672ad2baa",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r900_N.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:healthy_ref:900",
+          "sha256": "efd9dc54172b7f0923e066b6c5484d151bd1082bca9c14485eb6ab18fe3c44e9",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r1200_IR02.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR02:1200",
+          "sha256": "b3263eab9a745079fd527d37e885b7b8ecadae7afa919aabb1c7c5b1cfc92e26",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r600_IR02.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR02:600",
+          "sha256": "2d42e54e4898ec64dd3a3952bca662997f84c13392f5e48ec36176dadd0e55b0",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r900_IR02.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:IR02:900",
+          "sha256": "afda5f13a625bcde06c4f6546bf017c0df2b6f096328f9fe680affc4ad66c07c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r1200_IR01.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR01:1200",
+          "sha256": "f407812664f25fdca3c372178af44d56d3cf54fe08ae2628cdb929608aa9f68c",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r600_IR01.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:IR01:600",
+          "sha256": "b4d003b19911eb19db270938501336a2cd389f0d7e0dae2bb79863e6c528da60",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r900_IR01.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:IR01:900",
+          "sha256": "4410349ea83d43e9b3025ce4148f8d44707ec18d842471b72fbecf234d437cbf",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r1200_IR03.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR03:1200",
+          "sha256": "5bc05a196c1cb725ffdea1023c7d3936729f4f28494d99f8115309883032e5ab",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r600_IR03.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:IR03:600",
+          "sha256": "4f9850253892d39fd0f3a5468ca1e8c766432fed527187e026c6e447bada8765",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r900_IR03.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:IR03:900",
+          "sha256": "34163f860b3290e6315e2959f186d847556c2286a8389f1f4f614f9005ba3e3f",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r1200_OR02.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:OR02:1200",
+          "sha256": "1eef521f979ef0d797a8e7453d17a4e7530b434654b3cf383e7c238eaddc8f87",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r600_OR02.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR02:600",
+          "sha256": "51ae6359883d65e987fc738caf3e074fcb1e3ebbb937f4728eabea4dacbc91cc",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r900_OR02.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR02:900",
+          "sha256": "59bdc2690ab8207f8701784e98fa5fded178834c35746abc4479c1f65c9bbcfa",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r1200_OR01.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:OR01:1200",
+          "sha256": "105b396ba2d36d3ebff1f8e45745bd4bcb37047d7d40baf6af0303ce29eddf6e",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r600_OR01.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR01:600",
+          "sha256": "396aff36220cf4c8e01ce4f3e5cd0520592ce08be7d75ca823c7ffa6bb064200",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r900_OR01.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR01:900",
+          "sha256": "b542a288f94439c7dfe9b3b1cea321b1b799aa3017c1b5541af95efc75f139e5",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r1200_OR03.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:OR03:1200",
+          "sha256": "4a0c1e9b7d62530f7fe0fe490293a2372c60d540d90418d9d7d292c68ba691f1",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r600_OR03.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR03:600",
+          "sha256": "9ee4c2740fb82e250de4ed7ab7e32021696350a5f892426f668b7092d77a7467",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r900_OR03.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR03:900",
+          "sha256": "90aa83a22ee8b08bc80d036de423cbdfb08ff8fbaace7b8b1679e312f347a195",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r1200_N.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:healthy_ref:1200",
+          "sha256": "bc4e4f2ad4b987f755c3bd65148b1a29b4a27347904aaea64396ba719285c59b",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r600_N.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:healthy_ref:600",
+          "sha256": "b294869ba6f749c15d2f9036ac31ebf32b0893e329584402aec8f5a601a4ec24",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r900_N.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:healthy_ref:900",
+          "sha256": "8da26a547256b560b57c2d776c55fa01869643301f3a668cfabf67b4fd7f6f81",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r1200_IR02.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR02:1200",
+          "sha256": "3b9ab531dc235d6ebb3c2849ad26ab5198492d2ac77b1b8a7d4dd52b25429e9c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r600_IR02.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR02:600",
+          "sha256": "0937c24bac1facbedc38a437da2ed8dfb99b58860d952f67755adf104afd0c4c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r900_IR02.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:IR02:900",
+          "sha256": "f94d90c3a2cf7436870e0ced2ab57edafd598a52fa3639b94a5727cf3e9eaac4",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r1200_IR01.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR01:1200",
+          "sha256": "2ce74df8a91d8987b8ab26760193661680f665417873f3caf164fe619ecca750",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r600_IR01.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:IR01:600",
+          "sha256": "a7f61c5ef91be1e40ee5b1080ea1ae691b413c8e02447c811c13adb9fbcf613d",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r900_IR01.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:IR01:900",
+          "sha256": "f602801241ab7645080e0f42134e66b18a78a488db487e7813f626e5aae68c1e",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r1200_IR03.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR03:1200",
+          "sha256": "97cc6aed6a29592a4672109139c8f02ec17d50450e999c4071370e54c905057f",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r600_IR03.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR03:600",
+          "sha256": "af765849abb0defda61d7b902a7373a22757e5116a94cb4a3f00a458ecce7927",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r900_IR03.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:IR03:900",
+          "sha256": "1e18eab5505ea951dc1e08cb890ad14638bb4f6dd57def11ea90c54617b40382",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r1200_OR02.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:OR02:1200",
+          "sha256": "891ef559dbb303940b22115d290c94c512117131eaee3f1cbe32428cd95d875d",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r600_OR02.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR02:600",
+          "sha256": "7eaeec25c4b7d53fb31f468c5d1d0187b8653a4bf7c70e2de9a499522bbe328a",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r900_OR02.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR02:900",
+          "sha256": "a8334f7ed790e6baa62f6cafd7bc996968dded8c65c7028137f0eaed1d2094d5",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r1200_OR01.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:OR01:1200",
+          "sha256": "a1de6a01ab4ac8bc6e57c64ee0039175fa44796b884158f18245adad082448ed",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r600_OR01.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR01:600",
+          "sha256": "cc061e9884cda0ed07caf4d3c7c638ff1ed40ffaf2aa70b800feb91f25af5bbf",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r900_OR01.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR01:900",
+          "sha256": "4577364894a5fb92d3ef1f3652c67c40a84998fac435a5d8e594766550ca3a4a",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r1200_OR03.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:OR03:1200",
+          "sha256": "6b5b442dc072d0ff598cf8d9528cb313c86d424646a97ac4a7bd8825a0ca9b74",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r600_OR03.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR03:600",
+          "sha256": "e4a8629df6901be85b07254402bc27de157dc60c6341588af99947fe8517e446",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r900_OR03.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:OR03:900",
+          "sha256": "738531a55b0e7ede6d86e990544922db2fcd731c0ae343b76c4e0241c44c107b",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-0-32Khz",
+          "sha256": "99b97d656910ce0ee31f01d296359e23431aaf03a2f2bb1df1a78870ace4b848",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-15%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-15%-32Khz",
+          "sha256": "8056fbe6c12f9c9b85976b2045cb109b18dc969f67fc99a8375fb7f07f654368",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-30%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-30%-32Khz",
+          "sha256": "7680d324ad7e529db5e952b970c63cbcf5a19b7c8b7e0e438e8e05a113667c57",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-0-32Khz",
+          "sha256": "082871e3f6b8449cd4b1ba9a2542b70c0021a1fb261c4ae1c380585b270418a1",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-15%-32Khz",
+          "sha256": "2b995ae3a97dc978a32a1acbc4e4ea7ba7e4ac0c72ab6def08ba57d06d15e59e",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-30%-32Khz",
+          "sha256": "7869a4a55a2b4e2327fd71d2db455bc78a2589886dc5465837767b185f603e10",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-0-32Khz",
+          "sha256": "c2efd2c864dd12330ba1ac2a91b54f15363743a9f29c5f84a580a0f9d7f50ddc",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-15%-32Khz",
+          "sha256": "2c3ba56b27a3c907fc72d6d8843cb09f9ff6ec416aa8f26b404f9fe553f63aad",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-30%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-30%-32Khz",
+          "sha256": "7c71ac8640f89e1dda59f11b8915e6a9fdb6454a67bb857733291b279cb3d4a5",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-0-32Khz",
+          "sha256": "03ebfb7d46ca89351307e5f8ea2e380b0e51bb6f13602cd4f3343ddea3efd255",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-15%-32Khz",
+          "sha256": "faaac716dd59c920cc21f055b88e55604c820e11923508e907e357c4adcb8a66",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-30%-32Khz",
+          "sha256": "2ed2338caea56363cd025bc33f8259d3b46c0267a0aca0e4f0c864507e9e1381",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-0-32Khz",
+          "sha256": "1ef3410116257f985bdd4560da73554b4b9690da6f461cb5f126da277b76c745",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-15%-32Khz",
+          "sha256": "1da69d79902bea8980df4b5dbf243347b678c7a495b8e36dfd210fe7353291c5",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-30%-32Khz",
+          "sha256": "2b8e4f000a6ef13fb2ab9eeee5dd32c2d014e689bb616d6981388a01845b80a1",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-0-32Khz",
+          "sha256": "3fca88e50774e69a31cbbc8654dfa8669b70ab506b7dad7912dadca031c83a20",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-15%-32Khz",
+          "sha256": "7954828ade21829e5d6c1fca1d4c3c379f5cc5093cbd01d2a0d8788209802e65",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-30%-32Khz",
+          "sha256": "4ee4ddd3caabfab7bbc36843ad17ce020d2d71933ea3d330a2b977b2dff3352f",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-0-32Khz",
+          "sha256": "6035c174eb291d818a944dc02f551b18e7857b5a060fb9837f69d2e62ab93253",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-15%-32Khz",
+          "sha256": "1acb1e0087c45064b633cef71196861de04edcb6dee50a711f90403def1f13bb",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-30%-32Khz",
+          "sha256": "62626ab9ee18c39f5d43085db61c3bcb1c375811e72175e0f3f680e3925b7820",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-0-32Khz",
+          "sha256": "a3965b9b48de88839b23259135b2791e9da81cee6b57dffc3f57a094f80bf543",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-15%-32Khz",
+          "sha256": "44411f2fdd15b23b8914ff4004cf9b9cb582f3f74aa1413d57e8048ccfe4ac3b",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-30%-32Khz",
+          "sha256": "423838221028105f84cea5be1b1373375e160af543e635fe7cea1d91300c9e3f",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:nm800r-0-32Khz",
+          "sha256": "f88d716f4bc4c5c1a32e402eae4b250a2fd3d54e114745cf0f222288278b9a78",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:nm800r-15%-32Khz",
+          "sha256": "0b4ec8084b4b39fba04d6dc672173a2a771ea43a6818bd391941a31839cbf866",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:nm800r-30%-32Khz",
+          "sha256": "824b74e77bd3e7385f9937eafeb7a8124719aa32a0be81d7463af310eb4570ea",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        }
+      ]
+    },
+    "hybrid": {
+      "groups": {
+        "AHU_DM": {
+          "accuracy": 0.47619047619047616,
+          "confusion": [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              7
+            ],
+            [
+              0,
+              0,
+              9
+            ]
+          ],
+          "correct": 10,
+          "healthy_count": 3,
+          "healthy_false_alarms": 2,
+          "macro_f1": 0.3333333333333333,
+          "n": 21,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.3333333333333333,
+            "outer": 1.0
+          }
+        },
+        "AHU_PM": {
+          "accuracy": 0.42857142857142855,
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              9
+            ],
+            [
+              0,
+              0,
+              9
+            ]
+          ],
+          "correct": 9,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.19999999999999998,
+          "n": 21,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        },
+        "MCAD": {
+          "accuracy": 0.37037037037037035,
+          "confusion": [
+            [
+              0,
+              1,
+              8
+            ],
+            [
+              0,
+              1,
+              8
+            ],
+            [
+              0,
+              0,
+              9
+            ]
+          ],
+          "correct": 10,
+          "healthy_count": 9,
+          "healthy_false_alarms": 9,
+          "macro_f1": 0.2370766488413547,
+          "n": 27,
+          "recall": {
+            "inner": 0.1111111111111111,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        }
+      },
+      "mcad_by_load": {
+        "0": {
+          "accuracy": 0.4444444444444444,
+          "confusion": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 4,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.3333333333333333,
+          "n": 9,
+          "recall": {
+            "inner": 0.3333333333333333,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        },
+        "15": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 3,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.16666666666666666,
+          "n": 9,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        },
+        "30": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 3,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.16666666666666666,
+          "n": 9,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        }
+      },
+      "mcad_by_speed": {
+        "1000": {
+          "accuracy": 0.4444444444444444,
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 4,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.34848484848484845,
+          "n": 9,
+          "recall": {
+            "inner": 0.3333333333333333,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        },
+        "1200": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 3,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.16666666666666666,
+          "n": 9,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        },
+        "800": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 3,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.1818181818181818,
+          "n": 9,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.0,
+            "outer": 1.0
+          }
+        }
+      },
+      "predictions": [
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r1200_N.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:healthy_ref:1200",
+          "sha256": "9125beb8f8a64a216084481d9e4ceab4495c251bf860b9f921be16762954826f",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r600_N.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:healthy_ref:600",
+          "sha256": "0fa55ec65eb2fdf5d84aaa849c8b81655d6bcda7580ace9b48ad885672ad2baa",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r900_N.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:healthy_ref:900",
+          "sha256": "efd9dc54172b7f0923e066b6c5484d151bd1082bca9c14485eb6ab18fe3c44e9",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r1200_IR02.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR02:1200",
+          "sha256": "b3263eab9a745079fd527d37e885b7b8ecadae7afa919aabb1c7c5b1cfc92e26",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r600_IR02.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR02:600",
+          "sha256": "2d42e54e4898ec64dd3a3952bca662997f84c13392f5e48ec36176dadd0e55b0",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r900_IR02.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:IR02:900",
+          "sha256": "afda5f13a625bcde06c4f6546bf017c0df2b6f096328f9fe680affc4ad66c07c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r1200_IR01.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR01:1200",
+          "sha256": "f407812664f25fdca3c372178af44d56d3cf54fe08ae2628cdb929608aa9f68c",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r600_IR01.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:IR01:600",
+          "sha256": "b4d003b19911eb19db270938501336a2cd389f0d7e0dae2bb79863e6c528da60",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r900_IR01.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:IR01:900",
+          "sha256": "4410349ea83d43e9b3025ce4148f8d44707ec18d842471b72fbecf234d437cbf",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r1200_IR03.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR03:1200",
+          "sha256": "5bc05a196c1cb725ffdea1023c7d3936729f4f28494d99f8115309883032e5ab",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r600_IR03.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR03:600",
+          "sha256": "4f9850253892d39fd0f3a5468ca1e8c766432fed527187e026c6e447bada8765",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r900_IR03.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:IR03:900",
+          "sha256": "34163f860b3290e6315e2959f186d847556c2286a8389f1f4f614f9005ba3e3f",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r1200_OR02.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:OR02:1200",
+          "sha256": "1eef521f979ef0d797a8e7453d17a4e7530b434654b3cf383e7c238eaddc8f87",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r600_OR02.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:OR02:600",
+          "sha256": "51ae6359883d65e987fc738caf3e074fcb1e3ebbb937f4728eabea4dacbc91cc",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r900_OR02.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:OR02:900",
+          "sha256": "59bdc2690ab8207f8701784e98fa5fded178834c35746abc4479c1f65c9bbcfa",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r1200_OR01.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:OR01:1200",
+          "sha256": "105b396ba2d36d3ebff1f8e45745bd4bcb37047d7d40baf6af0303ce29eddf6e",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r600_OR01.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:OR01:600",
+          "sha256": "396aff36220cf4c8e01ce4f3e5cd0520592ce08be7d75ca823c7ffa6bb064200",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r900_OR01.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:OR01:900",
+          "sha256": "b542a288f94439c7dfe9b3b1cea321b1b799aa3017c1b5541af95efc75f139e5",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r1200_OR03.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:OR03:1200",
+          "sha256": "4a0c1e9b7d62530f7fe0fe490293a2372c60d540d90418d9d7d292c68ba691f1",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r600_OR03.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:OR03:600",
+          "sha256": "9ee4c2740fb82e250de4ed7ab7e32021696350a5f892426f668b7092d77a7467",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r900_OR03.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:OR03:900",
+          "sha256": "90aa83a22ee8b08bc80d036de423cbdfb08ff8fbaace7b8b1679e312f347a195",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r1200_N.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:healthy_ref:1200",
+          "sha256": "bc4e4f2ad4b987f755c3bd65148b1a29b4a27347904aaea64396ba719285c59b",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r600_N.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:healthy_ref:600",
+          "sha256": "b294869ba6f749c15d2f9036ac31ebf32b0893e329584402aec8f5a601a4ec24",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r900_N.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:healthy_ref:900",
+          "sha256": "8da26a547256b560b57c2d776c55fa01869643301f3a668cfabf67b4fd7f6f81",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r1200_IR02.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR02:1200",
+          "sha256": "3b9ab531dc235d6ebb3c2849ad26ab5198492d2ac77b1b8a7d4dd52b25429e9c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r600_IR02.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR02:600",
+          "sha256": "0937c24bac1facbedc38a437da2ed8dfb99b58860d952f67755adf104afd0c4c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r900_IR02.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:IR02:900",
+          "sha256": "f94d90c3a2cf7436870e0ced2ab57edafd598a52fa3639b94a5727cf3e9eaac4",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r1200_IR01.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR01:1200",
+          "sha256": "2ce74df8a91d8987b8ab26760193661680f665417873f3caf164fe619ecca750",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r600_IR01.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR01:600",
+          "sha256": "a7f61c5ef91be1e40ee5b1080ea1ae691b413c8e02447c811c13adb9fbcf613d",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r900_IR01.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:IR01:900",
+          "sha256": "f602801241ab7645080e0f42134e66b18a78a488db487e7813f626e5aae68c1e",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r1200_IR03.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR03:1200",
+          "sha256": "97cc6aed6a29592a4672109139c8f02ec17d50450e999c4071370e54c905057f",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r600_IR03.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR03:600",
+          "sha256": "af765849abb0defda61d7b902a7373a22757e5116a94cb4a3f00a458ecce7927",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r900_IR03.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:IR03:900",
+          "sha256": "1e18eab5505ea951dc1e08cb890ad14638bb4f6dd57def11ea90c54617b40382",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r1200_OR02.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:OR02:1200",
+          "sha256": "891ef559dbb303940b22115d290c94c512117131eaee3f1cbe32428cd95d875d",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r600_OR02.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:OR02:600",
+          "sha256": "7eaeec25c4b7d53fb31f468c5d1d0187b8653a4bf7c70e2de9a499522bbe328a",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r900_OR02.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:OR02:900",
+          "sha256": "a8334f7ed790e6baa62f6cafd7bc996968dded8c65c7028137f0eaed1d2094d5",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r1200_OR01.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:OR01:1200",
+          "sha256": "a1de6a01ab4ac8bc6e57c64ee0039175fa44796b884158f18245adad082448ed",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r600_OR01.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:OR01:600",
+          "sha256": "cc061e9884cda0ed07caf4d3c7c638ff1ed40ffaf2aa70b800feb91f25af5bbf",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r900_OR01.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:OR01:900",
+          "sha256": "4577364894a5fb92d3ef1f3652c67c40a84998fac435a5d8e594766550ca3a4a",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r1200_OR03.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:OR03:1200",
+          "sha256": "6b5b442dc072d0ff598cf8d9528cb313c86d424646a97ac4a7bd8825a0ca9b74",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r600_OR03.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:OR03:600",
+          "sha256": "e4a8629df6901be85b07254402bc27de157dc60c6341588af99947fe8517e446",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r900_OR03.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:OR03:900",
+          "sha256": "738531a55b0e7ede6d86e990544922db2fcd731c0ae343b76c4e0241c44c107b",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-0-32Khz",
+          "sha256": "99b97d656910ce0ee31f01d296359e23431aaf03a2f2bb1df1a78870ace4b848",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-15%-32Khz",
+          "sha256": "8056fbe6c12f9c9b85976b2045cb109b18dc969f67fc99a8375fb7f07f654368",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-30%-32Khz",
+          "sha256": "7680d324ad7e529db5e952b970c63cbcf5a19b7c8b7e0e438e8e05a113667c57",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-0-32Khz",
+          "sha256": "082871e3f6b8449cd4b1ba9a2542b70c0021a1fb261c4ae1c380585b270418a1",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-15%-32Khz",
+          "sha256": "2b995ae3a97dc978a32a1acbc4e4ea7ba7e4ac0c72ab6def08ba57d06d15e59e",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-30%-32Khz",
+          "sha256": "7869a4a55a2b4e2327fd71d2db455bc78a2589886dc5465837767b185f603e10",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-0-32Khz",
+          "sha256": "c2efd2c864dd12330ba1ac2a91b54f15363743a9f29c5f84a580a0f9d7f50ddc",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-15%-32Khz",
+          "sha256": "2c3ba56b27a3c907fc72d6d8843cb09f9ff6ec416aa8f26b404f9fe553f63aad",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-30%-32Khz",
+          "sha256": "7c71ac8640f89e1dda59f11b8915e6a9fdb6454a67bb857733291b279cb3d4a5",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-0-32Khz",
+          "sha256": "03ebfb7d46ca89351307e5f8ea2e380b0e51bb6f13602cd4f3343ddea3efd255",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-15%-32Khz",
+          "sha256": "faaac716dd59c920cc21f055b88e55604c820e11923508e907e357c4adcb8a66",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-30%-32Khz",
+          "sha256": "2ed2338caea56363cd025bc33f8259d3b46c0267a0aca0e4f0c864507e9e1381",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-0-32Khz",
+          "sha256": "1ef3410116257f985bdd4560da73554b4b9690da6f461cb5f126da277b76c745",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-15%-32Khz",
+          "sha256": "1da69d79902bea8980df4b5dbf243347b678c7a495b8e36dfd210fe7353291c5",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-30%-32Khz",
+          "sha256": "2b8e4f000a6ef13fb2ab9eeee5dd32c2d014e689bb616d6981388a01845b80a1",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-0-32Khz",
+          "sha256": "3fca88e50774e69a31cbbc8654dfa8669b70ab506b7dad7912dadca031c83a20",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-15%-32Khz",
+          "sha256": "7954828ade21829e5d6c1fca1d4c3c379f5cc5093cbd01d2a0d8788209802e65",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-30%-32Khz",
+          "sha256": "4ee4ddd3caabfab7bbc36843ad17ce020d2d71933ea3d330a2b977b2dff3352f",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-0-32Khz",
+          "sha256": "6035c174eb291d818a944dc02f551b18e7857b5a060fb9837f69d2e62ab93253",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-15%-32Khz",
+          "sha256": "1acb1e0087c45064b633cef71196861de04edcb6dee50a711f90403def1f13bb",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-30%-32Khz",
+          "sha256": "62626ab9ee18c39f5d43085db61c3bcb1c375811e72175e0f3f680e3925b7820",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-0-32Khz",
+          "sha256": "a3965b9b48de88839b23259135b2791e9da81cee6b57dffc3f57a094f80bf543",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-15%-32Khz",
+          "sha256": "44411f2fdd15b23b8914ff4004cf9b9cb582f3f74aa1413d57e8048ccfe4ac3b",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-30%-32Khz",
+          "sha256": "423838221028105f84cea5be1b1373375e160af543e635fe7cea1d91300c9e3f",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:nm800r-0-32Khz",
+          "sha256": "f88d716f4bc4c5c1a32e402eae4b250a2fd3d54e114745cf0f222288278b9a78",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:nm800r-15%-32Khz",
+          "sha256": "0b4ec8084b4b39fba04d6dc672173a2a771ea43a6818bd391941a31839cbf866",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:nm800r-30%-32Khz",
+          "sha256": "824b74e77bd3e7385f9937eafeb7a8124719aa32a0be81d7463af310eb4570ea",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        }
+      ]
+    },
+    "order": {
+      "groups": {
+        "AHU_DM": {
+          "accuracy": 0.047619047619047616,
+          "confusion": [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              5,
+              0,
+              4
+            ],
+            [
+              9,
+              0,
+              0
+            ]
+          ],
+          "correct": 1,
+          "healthy_count": 3,
+          "healthy_false_alarms": 2,
+          "macro_f1": 0.037037037037037035,
+          "n": 21,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.3333333333333333,
+            "outer": 0.0
+          }
+        },
+        "AHU_PM": {
+          "accuracy": 0.047619047619047616,
+          "confusion": [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              8,
+              0,
+              1
+            ],
+            [
+              9,
+              0,
+              0
+            ]
+          ],
+          "correct": 1,
+          "healthy_count": 3,
+          "healthy_false_alarms": 2,
+          "macro_f1": 0.031746031746031744,
+          "n": 21,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.3333333333333333,
+            "outer": 0.0
+          }
+        },
+        "MCAD": {
+          "accuracy": 0.5185185185185185,
+          "confusion": [
+            [
+              5,
+              2,
+              2
+            ],
+            [
+              8,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              8
+            ]
+          ],
+          "correct": 14,
+          "healthy_count": 9,
+          "healthy_false_alarms": 4,
+          "macro_f1": 0.48349895718316765,
+          "n": 27,
+          "recall": {
+            "inner": 0.1111111111111111,
+            "normal": 0.5555555555555556,
+            "outer": 0.8888888888888888
+          }
+        }
+      },
+      "mcad_by_load": {
+        "0": {
+          "accuracy": 0.4444444444444444,
+          "confusion": [
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 4,
+          "healthy_count": 3,
+          "healthy_false_alarms": 2,
+          "macro_f1": 0.3452380952380952,
+          "n": 9,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.3333333333333333,
+            "outer": 1.0
+          }
+        },
+        "15": {
+          "accuracy": 0.4444444444444444,
+          "confusion": [
+            [
+              1,
+              2,
+              0
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "correct": 4,
+          "healthy_count": 3,
+          "healthy_false_alarms": 2,
+          "macro_f1": 0.47301587301587306,
+          "n": 9,
+          "recall": {
+            "inner": 0.3333333333333333,
+            "normal": 0.3333333333333333,
+            "outer": 0.6666666666666666
+          }
+        },
+        "30": {
+          "accuracy": 0.6666666666666666,
+          "confusion": [
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 6,
+          "healthy_count": 3,
+          "healthy_false_alarms": 0,
+          "macro_f1": 0.5555555555555555,
+          "n": 9,
+          "recall": {
+            "inner": 0.0,
+            "normal": 1.0,
+            "outer": 1.0
+          }
+        }
+      },
+      "mcad_by_speed": {
+        "1000": {
+          "accuracy": 0.5555555555555556,
+          "confusion": [
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 5,
+          "healthy_count": 3,
+          "healthy_false_alarms": 1,
+          "macro_f1": 0.5,
+          "n": 9,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.6666666666666666,
+            "outer": 1.0
+          }
+        },
+        "1200": {
+          "accuracy": 0.5555555555555556,
+          "confusion": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ],
+          "correct": 5,
+          "healthy_count": 3,
+          "healthy_false_alarms": 2,
+          "macro_f1": 0.5301587301587302,
+          "n": 9,
+          "recall": {
+            "inner": 0.3333333333333333,
+            "normal": 0.3333333333333333,
+            "outer": 1.0
+          }
+        },
+        "800": {
+          "accuracy": 0.4444444444444444,
+          "confusion": [
+            [
+              2,
+              0,
+              1
+            ],
+            [
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "correct": 4,
+          "healthy_count": 3,
+          "healthy_false_alarms": 1,
+          "macro_f1": 0.38888888888888884,
+          "n": 9,
+          "recall": {
+            "inner": 0.0,
+            "normal": 0.6666666666666666,
+            "outer": 0.6666666666666666
+          }
+        }
+      },
+      "predictions": [
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r1200_N.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:healthy_ref:1200",
+          "sha256": "9125beb8f8a64a216084481d9e4ceab4495c251bf860b9f921be16762954826f",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r600_N.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:healthy_ref:600",
+          "sha256": "0fa55ec65eb2fdf5d84aaa849c8b81655d6bcda7580ace9b48ad885672ad2baa",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r900_N.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:healthy_ref:900",
+          "sha256": "efd9dc54172b7f0923e066b6c5484d151bd1082bca9c14485eb6ab18fe3c44e9",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r1200_IR02.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:IR02:1200",
+          "sha256": "b3263eab9a745079fd527d37e885b7b8ecadae7afa919aabb1c7c5b1cfc92e26",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r600_IR02.mat",
+          "prediction": "outer",
+          "rpm": "600",
+          "session": "AHU:IR02:600",
+          "sha256": "2d42e54e4898ec64dd3a3952bca662997f84c13392f5e48ec36176dadd0e55b0",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r900_IR02.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:IR02:900",
+          "sha256": "afda5f13a625bcde06c4f6546bf017c0df2b6f096328f9fe680affc4ad66c07c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r1200_IR01.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR01:1200",
+          "sha256": "f407812664f25fdca3c372178af44d56d3cf54fe08ae2628cdb929608aa9f68c",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r600_IR01.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:IR01:600",
+          "sha256": "b4d003b19911eb19db270938501336a2cd389f0d7e0dae2bb79863e6c528da60",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r900_IR01.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:IR01:900",
+          "sha256": "4410349ea83d43e9b3025ce4148f8d44707ec18d842471b72fbecf234d437cbf",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r1200_IR03.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR03:1200",
+          "sha256": "5bc05a196c1cb725ffdea1023c7d3936729f4f28494d99f8115309883032e5ab",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r600_IR03.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:IR03:600",
+          "sha256": "4f9850253892d39fd0f3a5468ca1e8c766432fed527187e026c6e447bada8765",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r900_IR03.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:IR03:900",
+          "sha256": "34163f860b3290e6315e2959f186d847556c2286a8389f1f4f614f9005ba3e3f",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r1200_OR02.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:OR02:1200",
+          "sha256": "1eef521f979ef0d797a8e7453d17a4e7530b434654b3cf383e7c238eaddc8f87",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r600_OR02.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR02:600",
+          "sha256": "51ae6359883d65e987fc738caf3e074fcb1e3ebbb937f4728eabea4dacbc91cc",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r900_OR02.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR02:900",
+          "sha256": "59bdc2690ab8207f8701784e98fa5fded178834c35746abc4479c1f65c9bbcfa",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r1200_OR01.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:OR01:1200",
+          "sha256": "105b396ba2d36d3ebff1f8e45745bd4bcb37047d7d40baf6af0303ce29eddf6e",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r600_OR01.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR01:600",
+          "sha256": "396aff36220cf4c8e01ce4f3e5cd0520592ce08be7d75ca823c7ffa6bb064200",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r900_OR01.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR01:900",
+          "sha256": "b542a288f94439c7dfe9b3b1cea321b1b799aa3017c1b5541af95efc75f139e5",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r1200_OR03.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:OR03:1200",
+          "sha256": "4a0c1e9b7d62530f7fe0fe490293a2372c60d540d90418d9d7d292c68ba691f1",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r600_OR03.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR03:600",
+          "sha256": "9ee4c2740fb82e250de4ed7ab7e32021696350a5f892426f668b7092d77a7467",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r900_OR03.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR03:900",
+          "sha256": "90aa83a22ee8b08bc80d036de423cbdfb08ff8fbaace7b8b1679e312f347a195",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r1200_N.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:healthy_ref:1200",
+          "sha256": "bc4e4f2ad4b987f755c3bd65148b1a29b4a27347904aaea64396ba719285c59b",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r600_N.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:healthy_ref:600",
+          "sha256": "b294869ba6f749c15d2f9036ac31ebf32b0893e329584402aec8f5a601a4ec24",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r900_N.mat",
+          "prediction": "outer",
+          "rpm": "900",
+          "session": "AHU:healthy_ref:900",
+          "sha256": "8da26a547256b560b57c2d776c55fa01869643301f3a668cfabf67b4fd7f6f81",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r1200_IR02.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:IR02:1200",
+          "sha256": "3b9ab531dc235d6ebb3c2849ad26ab5198492d2ac77b1b8a7d4dd52b25429e9c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r600_IR02.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:IR02:600",
+          "sha256": "0937c24bac1facbedc38a437da2ed8dfb99b58860d952f67755adf104afd0c4c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r900_IR02.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:IR02:900",
+          "sha256": "f94d90c3a2cf7436870e0ced2ab57edafd598a52fa3639b94a5727cf3e9eaac4",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r1200_IR01.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:IR01:1200",
+          "sha256": "2ce74df8a91d8987b8ab26760193661680f665417873f3caf164fe619ecca750",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r600_IR01.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:IR01:600",
+          "sha256": "a7f61c5ef91be1e40ee5b1080ea1ae691b413c8e02447c811c13adb9fbcf613d",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r900_IR01.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:IR01:900",
+          "sha256": "f602801241ab7645080e0f42134e66b18a78a488db487e7813f626e5aae68c1e",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r1200_IR03.mat",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "AHU:IR03:1200",
+          "sha256": "97cc6aed6a29592a4672109139c8f02ec17d50450e999c4071370e54c905057f",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r600_IR03.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:IR03:600",
+          "sha256": "af765849abb0defda61d7b902a7373a22757e5116a94cb4a3f00a458ecce7927",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r900_IR03.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:IR03:900",
+          "sha256": "1e18eab5505ea951dc1e08cb890ad14638bb4f6dd57def11ea90c54617b40382",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r1200_OR02.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:OR02:1200",
+          "sha256": "891ef559dbb303940b22115d290c94c512117131eaee3f1cbe32428cd95d875d",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r600_OR02.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR02:600",
+          "sha256": "7eaeec25c4b7d53fb31f468c5d1d0187b8653a4bf7c70e2de9a499522bbe328a",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r900_OR02.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR02:900",
+          "sha256": "a8334f7ed790e6baa62f6cafd7bc996968dded8c65c7028137f0eaed1d2094d5",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r1200_OR01.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:OR01:1200",
+          "sha256": "a1de6a01ab4ac8bc6e57c64ee0039175fa44796b884158f18245adad082448ed",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r600_OR01.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR01:600",
+          "sha256": "cc061e9884cda0ed07caf4d3c7c638ff1ed40ffaf2aa70b800feb91f25af5bbf",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r900_OR01.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR01:900",
+          "sha256": "4577364894a5fb92d3ef1f3652c67c40a84998fac435a5d8e594766550ca3a4a",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r1200_OR03.mat",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "AHU:OR03:1200",
+          "sha256": "6b5b442dc072d0ff598cf8d9528cb313c86d424646a97ac4a7bd8825a0ca9b74",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r600_OR03.mat",
+          "prediction": "normal",
+          "rpm": "600",
+          "session": "AHU:OR03:600",
+          "sha256": "e4a8629df6901be85b07254402bc27de157dc60c6341588af99947fe8517e446",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r900_OR03.mat",
+          "prediction": "normal",
+          "rpm": "900",
+          "session": "AHU:OR03:900",
+          "sha256": "738531a55b0e7ede6d86e990544922db2fcd731c0ae343b76c4e0241c44c107b",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-0-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-0-32Khz",
+          "sha256": "99b97d656910ce0ee31f01d296359e23431aaf03a2f2bb1df1a78870ace4b848",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-15%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-15%-32Khz",
+          "sha256": "8056fbe6c12f9c9b85976b2045cb109b18dc969f67fc99a8375fb7f07f654368",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-30%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-30%-32Khz",
+          "sha256": "7680d324ad7e529db5e952b970c63cbcf5a19b7c8b7e0e438e8e05a113667c57",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-0-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-0-32Khz",
+          "sha256": "082871e3f6b8449cd4b1ba9a2542b70c0021a1fb261c4ae1c380585b270418a1",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-15%-32Khz",
+          "sha256": "2b995ae3a97dc978a32a1acbc4e4ea7ba7e4ac0c72ab6def08ba57d06d15e59e",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-30%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-30%-32Khz",
+          "sha256": "7869a4a55a2b4e2327fd71d2db455bc78a2589886dc5465837767b185f603e10",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-0-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-0-32Khz",
+          "sha256": "c2efd2c864dd12330ba1ac2a91b54f15363743a9f29c5f84a580a0f9d7f50ddc",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-15%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-15%-32Khz",
+          "sha256": "2c3ba56b27a3c907fc72d6d8843cb09f9ff6ec416aa8f26b404f9fe553f63aad",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-30%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-30%-32Khz",
+          "sha256": "7c71ac8640f89e1dda59f11b8915e6a9fdb6454a67bb857733291b279cb3d4a5",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-0-32Khz",
+          "sha256": "03ebfb7d46ca89351307e5f8ea2e380b0e51bb6f13602cd4f3343ddea3efd255",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-15%-32Khz",
+          "sha256": "faaac716dd59c920cc21f055b88e55604c820e11923508e907e357c4adcb8a66",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-30%-32Khz",
+          "sha256": "2ed2338caea56363cd025bc33f8259d3b46c0267a0aca0e4f0c864507e9e1381",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-0-32Khz",
+          "sha256": "1ef3410116257f985bdd4560da73554b4b9690da6f461cb5f126da277b76c745",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-15%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-15%-32Khz",
+          "sha256": "1da69d79902bea8980df4b5dbf243347b678c7a495b8e36dfd210fe7353291c5",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-30%-32Khz",
+          "sha256": "2b8e4f000a6ef13fb2ab9eeee5dd32c2d014e689bb616d6981388a01845b80a1",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-0-32Khz",
+          "sha256": "3fca88e50774e69a31cbbc8654dfa8669b70ab506b7dad7912dadca031c83a20",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-15%-32Khz",
+          "sha256": "7954828ade21829e5d6c1fca1d4c3c379f5cc5093cbd01d2a0d8788209802e65",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-30%-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-30%-32Khz",
+          "sha256": "4ee4ddd3caabfab7bbc36843ad17ce020d2d71933ea3d330a2b977b2dff3352f",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-0-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-0-32Khz",
+          "sha256": "6035c174eb291d818a944dc02f551b18e7857b5a060fb9837f69d2e62ab93253",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-15%-32Khz",
+          "sha256": "1acb1e0087c45064b633cef71196861de04edcb6dee50a711f90403def1f13bb",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-30%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-30%-32Khz",
+          "sha256": "62626ab9ee18c39f5d43085db61c3bcb1c375811e72175e0f3f680e3925b7820",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-0-32Khz",
+          "sha256": "a3965b9b48de88839b23259135b2791e9da81cee6b57dffc3f57a094f80bf543",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-15%-32Khz",
+          "sha256": "44411f2fdd15b23b8914ff4004cf9b9cb582f3f74aa1413d57e8048ccfe4ac3b",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-30%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-30%-32Khz",
+          "sha256": "423838221028105f84cea5be1b1373375e160af543e635fe7cea1d91300c9e3f",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-0-32Khz.1.bkc",
+          "prediction": "outer",
+          "rpm": "800",
+          "session": "MCAD:nm800r-0-32Khz",
+          "sha256": "f88d716f4bc4c5c1a32e402eae4b250a2fd3d54e114745cf0f222288278b9a78",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-15%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "800",
+          "session": "MCAD:nm800r-15%-32Khz",
+          "sha256": "0b4ec8084b4b39fba04d6dc672173a2a771ea43a6818bd391941a31839cbf866",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-30%-32Khz.1.bkc",
+          "prediction": "normal",
+          "rpm": "800",
+          "session": "MCAD:nm800r-30%-32Khz",
+          "sha256": "824b74e77bd3e7385f9937eafeb7a8124719aa32a0be81d7463af310eb4570ea",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        }
+      ]
+    },
+    "speed": {
+      "groups": {
+        "AHU_DM": {
+          "accuracy": 0.42857142857142855,
+          "confusion": [
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              9,
+              0
+            ],
+            [
+              0,
+              9,
+              0
+            ]
+          ],
+          "correct": 9,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.19999999999999998,
+          "n": 21,
+          "recall": {
+            "inner": 1.0,
+            "normal": 0.0,
+            "outer": 0.0
+          }
+        },
+        "AHU_PM": {
+          "accuracy": 0.42857142857142855,
+          "confusion": [
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              9,
+              0
+            ],
+            [
+              0,
+              9,
+              0
+            ]
+          ],
+          "correct": 9,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.19999999999999998,
+          "n": 21,
+          "recall": {
+            "inner": 1.0,
+            "normal": 0.0,
+            "outer": 0.0
+          }
+        },
+        "MCAD": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              0,
+              9,
+              0
+            ],
+            [
+              0,
+              9,
+              0
+            ],
+            [
+              0,
+              9,
+              0
+            ]
+          ],
+          "correct": 9,
+          "healthy_count": 9,
+          "healthy_false_alarms": 9,
+          "macro_f1": 0.16666666666666666,
+          "n": 27,
+          "recall": {
+            "inner": 1.0,
+            "normal": 0.0,
+            "outer": 0.0
+          }
+        }
+      },
+      "mcad_by_load": {
+        "0": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "correct": 3,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.16666666666666666,
+          "n": 9,
+          "recall": {
+            "inner": 1.0,
+            "normal": 0.0,
+            "outer": 0.0
+          }
+        },
+        "15": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "correct": 3,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.16666666666666666,
+          "n": 9,
+          "recall": {
+            "inner": 1.0,
+            "normal": 0.0,
+            "outer": 0.0
+          }
+        },
+        "30": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "correct": 3,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.16666666666666666,
+          "n": 9,
+          "recall": {
+            "inner": 1.0,
+            "normal": 0.0,
+            "outer": 0.0
+          }
+        }
+      },
+      "mcad_by_speed": {
+        "1000": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "correct": 3,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.16666666666666666,
+          "n": 9,
+          "recall": {
+            "inner": 1.0,
+            "normal": 0.0,
+            "outer": 0.0
+          }
+        },
+        "1200": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "correct": 3,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.16666666666666666,
+          "n": 9,
+          "recall": {
+            "inner": 1.0,
+            "normal": 0.0,
+            "outer": 0.0
+          }
+        },
+        "800": {
+          "accuracy": 0.3333333333333333,
+          "confusion": [
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              3,
+              0
+            ]
+          ],
+          "correct": 3,
+          "healthy_count": 3,
+          "healthy_false_alarms": 3,
+          "macro_f1": 0.16666666666666666,
+          "n": 9,
+          "recall": {
+            "inner": 1.0,
+            "normal": 0.0,
+            "outer": 0.0
+          }
+        }
+      },
+      "predictions": [
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r1200_N.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:healthy_ref:1200",
+          "sha256": "9125beb8f8a64a216084481d9e4ceab4495c251bf860b9f921be16762954826f",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r600_N.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:healthy_ref:600",
+          "sha256": "0fa55ec65eb2fdf5d84aaa849c8b81655d6bcda7580ace9b48ad885672ad2baa",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/Healthy/DM_L05_r900_N.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:healthy_ref:900",
+          "sha256": "efd9dc54172b7f0923e066b6c5484d151bd1082bca9c14485eb6ab18fe3c44e9",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r1200_IR02.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:IR02:1200",
+          "sha256": "b3263eab9a745079fd527d37e885b7b8ecadae7afa919aabb1c7c5b1cfc92e26",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r600_IR02.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:IR02:600",
+          "sha256": "2d42e54e4898ec64dd3a3952bca662997f84c13392f5e48ec36176dadd0e55b0",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/crack/DM_L05_r900_IR02.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:IR02:900",
+          "sha256": "afda5f13a625bcde06c4f6546bf017c0df2b6f096328f9fe680affc4ad66c07c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r1200_IR01.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:IR01:1200",
+          "sha256": "f407812664f25fdca3c372178af44d56d3cf54fe08ae2628cdb929608aa9f68c",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r600_IR01.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:IR01:600",
+          "sha256": "b4d003b19911eb19db270938501336a2cd389f0d7e0dae2bb79863e6c528da60",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/pitting/DM_L05_r900_IR01.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:IR01:900",
+          "sha256": "4410349ea83d43e9b3025ce4148f8d44707ec18d842471b72fbecf234d437cbf",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r1200_IR03.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:IR03:1200",
+          "sha256": "5bc05a196c1cb725ffdea1023c7d3936729f4f28494d99f8115309883032e5ab",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r600_IR03.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:IR03:600",
+          "sha256": "4f9850253892d39fd0f3a5468ca1e8c766432fed527187e026c6e447bada8765",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/inner ring/wear/DM_L05_r900_IR03.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:IR03:900",
+          "sha256": "34163f860b3290e6315e2959f186d847556c2286a8389f1f4f614f9005ba3e3f",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r1200_OR02.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:OR02:1200",
+          "sha256": "1eef521f979ef0d797a8e7453d17a4e7530b434654b3cf383e7c238eaddc8f87",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r600_OR02.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:OR02:600",
+          "sha256": "51ae6359883d65e987fc738caf3e074fcb1e3ebbb937f4728eabea4dacbc91cc",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/crack/DM_L05_r900_OR02.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:OR02:900",
+          "sha256": "59bdc2690ab8207f8701784e98fa5fded178834c35746abc4479c1f65c9bbcfa",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r1200_OR01.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:OR01:1200",
+          "sha256": "105b396ba2d36d3ebff1f8e45745bd4bcb37047d7d40baf6af0303ce29eddf6e",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r600_OR01.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:OR01:600",
+          "sha256": "396aff36220cf4c8e01ce4f3e5cd0520592ce08be7d75ca823c7ffa6bb064200",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/pitting/DM_L05_r900_OR01.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:OR01:900",
+          "sha256": "b542a288f94439c7dfe9b3b1cea321b1b799aa3017c1b5541af95efc75f139e5",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r1200_OR03.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:OR03:1200",
+          "sha256": "4a0c1e9b7d62530f7fe0fe490293a2372c60d540d90418d9d7d292c68ba691f1",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r600_OR03.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:OR03:600",
+          "sha256": "9ee4c2740fb82e250de4ed7ab7e32021696350a5f892426f668b7092d77a7467",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "DM",
+          "partition": "validation",
+          "path": "Raw data/DM/outer ring/wear/DM_L05_r900_OR03.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:OR03:900",
+          "sha256": "90aa83a22ee8b08bc80d036de423cbdfb08ff8fbaace7b8b1679e312f347a195",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r1200_N.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:healthy_ref:1200",
+          "sha256": "bc4e4f2ad4b987f755c3bd65148b1a29b4a27347904aaea64396ba719285c59b",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r600_N.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:healthy_ref:600",
+          "sha256": "b294869ba6f749c15d2f9036ac31ebf32b0893e329584402aec8f5a601a4ec24",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/Healthy/PM_L05_r900_N.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:healthy_ref:900",
+          "sha256": "8da26a547256b560b57c2d776c55fa01869643301f3a668cfabf67b4fd7f6f81",
+          "source": "AHU",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r1200_IR02.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:IR02:1200",
+          "sha256": "3b9ab531dc235d6ebb3c2849ad26ab5198492d2ac77b1b8a7d4dd52b25429e9c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r600_IR02.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:IR02:600",
+          "sha256": "0937c24bac1facbedc38a437da2ed8dfb99b58860d952f67755adf104afd0c4c",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/crack/PM_L05_r900_IR02.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:IR02:900",
+          "sha256": "f94d90c3a2cf7436870e0ced2ab57edafd598a52fa3639b94a5727cf3e9eaac4",
+          "source": "AHU",
+          "specimen": "AHU:IR02",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r1200_IR01.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:IR01:1200",
+          "sha256": "2ce74df8a91d8987b8ab26760193661680f665417873f3caf164fe619ecca750",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r600_IR01.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:IR01:600",
+          "sha256": "a7f61c5ef91be1e40ee5b1080ea1ae691b413c8e02447c811c13adb9fbcf613d",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/pitting/PM_L05_r900_IR01.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:IR01:900",
+          "sha256": "f602801241ab7645080e0f42134e66b18a78a488db487e7813f626e5aae68c1e",
+          "source": "AHU",
+          "specimen": "AHU:IR01",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r1200_IR03.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:IR03:1200",
+          "sha256": "97cc6aed6a29592a4672109139c8f02ec17d50450e999c4071370e54c905057f",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r600_IR03.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:IR03:600",
+          "sha256": "af765849abb0defda61d7b902a7373a22757e5116a94cb4a3f00a458ecce7927",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/inner ring/wear/PM_L05_r900_IR03.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:IR03:900",
+          "sha256": "1e18eab5505ea951dc1e08cb890ad14638bb4f6dd57def11ea90c54617b40382",
+          "source": "AHU",
+          "specimen": "AHU:IR03",
+          "target3": "inner"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r1200_OR02.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:OR02:1200",
+          "sha256": "891ef559dbb303940b22115d290c94c512117131eaee3f1cbe32428cd95d875d",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r600_OR02.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:OR02:600",
+          "sha256": "7eaeec25c4b7d53fb31f468c5d1d0187b8653a4bf7c70e2de9a499522bbe328a",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/crack/PM_L05_r900_OR02.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:OR02:900",
+          "sha256": "a8334f7ed790e6baa62f6cafd7bc996968dded8c65c7028137f0eaed1d2094d5",
+          "source": "AHU",
+          "specimen": "AHU:OR02",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r1200_OR01.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:OR01:1200",
+          "sha256": "a1de6a01ab4ac8bc6e57c64ee0039175fa44796b884158f18245adad082448ed",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r600_OR01.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:OR01:600",
+          "sha256": "cc061e9884cda0ed07caf4d3c7c638ff1ed40ffaf2aa70b800feb91f25af5bbf",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/pitting/PM_L05_r900_OR01.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:OR01:900",
+          "sha256": "4577364894a5fb92d3ef1f3652c67c40a84998fac435a5d8e594766550ca3a4a",
+          "source": "AHU",
+          "specimen": "AHU:OR01",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r1200_OR03.mat",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "AHU:OR03:1200",
+          "sha256": "6b5b442dc072d0ff598cf8d9528cb313c86d424646a97ac4a7bd8825a0ca9b74",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r600_OR03.mat",
+          "prediction": "inner",
+          "rpm": "600",
+          "session": "AHU:OR03:600",
+          "sha256": "e4a8629df6901be85b07254402bc27de157dc60c6341588af99947fe8517e446",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "5",
+          "microphone": "PM",
+          "partition": "validation",
+          "path": "Raw data/PM/outer ring/wear/PM_L05_r900_OR03.mat",
+          "prediction": "inner",
+          "rpm": "900",
+          "session": "AHU:OR03:900",
+          "sha256": "738531a55b0e7ede6d86e990544922db2fcd731c0ae343b76c4e0241c44c107b",
+          "source": "AHU",
+          "specimen": "AHU:OR03",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-0-32Khz",
+          "sha256": "99b97d656910ce0ee31f01d296359e23431aaf03a2f2bb1df1a78870ace4b848",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-15%-32Khz",
+          "sha256": "8056fbe6c12f9c9b85976b2045cb109b18dc969f67fc99a8375fb7f07f654368",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1000r-30%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1000",
+          "session": "MCAD:Ids1000r-30%-32Khz",
+          "sha256": "7680d324ad7e529db5e952b970c63cbcf5a19b7c8b7e0e438e8e05a113667c57",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-0-32Khz",
+          "sha256": "082871e3f6b8449cd4b1ba9a2542b70c0021a1fb261c4ae1c380585b270418a1",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-15%-32Khz",
+          "sha256": "2b995ae3a97dc978a32a1acbc4e4ea7ba7e4ac0c72ab6def08ba57d06d15e59e",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids1200r-30%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:Ids1200r-30%-32Khz",
+          "sha256": "7869a4a55a2b4e2327fd71d2db455bc78a2589886dc5465837767b185f603e10",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-0-32Khz",
+          "sha256": "c2efd2c864dd12330ba1ac2a91b54f15363743a9f29c5f84a580a0f9d7f50ddc",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-15%-32Khz",
+          "sha256": "2c3ba56b27a3c907fc72d6d8843cb09f9ff6ec416aa8f26b404f9fe553f63aad",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ids800r-30%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:Ids800r-30%-32Khz",
+          "sha256": "7c71ac8640f89e1dda59f11b8915e6a9fdb6454a67bb857733291b279cb3d4a5",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "inner"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-0-32Khz",
+          "sha256": "03ebfb7d46ca89351307e5f8ea2e380b0e51bb6f13602cd4f3343ddea3efd255",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-15%-32Khz",
+          "sha256": "faaac716dd59c920cc21f055b88e55604c820e11923508e907e357c4adcb8a66",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1000r-30%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1000",
+          "session": "MCAD:Ods1000r-30%-32Khz",
+          "sha256": "2ed2338caea56363cd025bc33f8259d3b46c0267a0aca0e4f0c864507e9e1381",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-0-32Khz",
+          "sha256": "1ef3410116257f985bdd4560da73554b4b9690da6f461cb5f126da277b76c745",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-15%-32Khz",
+          "sha256": "1da69d79902bea8980df4b5dbf243347b678c7a495b8e36dfd210fe7353291c5",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods1200r-30%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:Ods1200r-30%-32Khz",
+          "sha256": "2b8e4f000a6ef13fb2ab9eeee5dd32c2d014e689bb616d6981388a01845b80a1",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-0-32Khz",
+          "sha256": "3fca88e50774e69a31cbbc8654dfa8669b70ab506b7dad7912dadca031c83a20",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-15%-32Khz",
+          "sha256": "7954828ade21829e5d6c1fca1d4c3c379f5cc5093cbd01d2a0d8788209802e65",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "Ods800r-30%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:Ods800r-30%-32Khz",
+          "sha256": "4ee4ddd3caabfab7bbc36843ad17ce020d2d71933ea3d330a2b977b2dff3352f",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "outer"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-0-32Khz",
+          "sha256": "6035c174eb291d818a944dc02f551b18e7857b5a060fb9837f69d2e62ab93253",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-15%-32Khz",
+          "sha256": "1acb1e0087c45064b633cef71196861de04edcb6dee50a711f90403def1f13bb",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1000r-30%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1000",
+          "session": "MCAD:nm1000r-30%-32Khz",
+          "sha256": "62626ab9ee18c39f5d43085db61c3bcb1c375811e72175e0f3f680e3925b7820",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-0-32Khz",
+          "sha256": "a3965b9b48de88839b23259135b2791e9da81cee6b57dffc3f57a094f80bf543",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-15%-32Khz",
+          "sha256": "44411f2fdd15b23b8914ff4004cf9b9cb582f3f74aa1413d57e8048ccfe4ac3b",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm1200r-30%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "1200",
+          "session": "MCAD:nm1200r-30%-32Khz",
+          "sha256": "423838221028105f84cea5be1b1373375e160af543e635fe7cea1d91300c9e3f",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "0",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-0-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:nm800r-0-32Khz",
+          "sha256": "f88d716f4bc4c5c1a32e402eae4b250a2fd3d54e114745cf0f222288278b9a78",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "15",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-15%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:nm800r-15%-32Khz",
+          "sha256": "0b4ec8084b4b39fba04d6dc672173a2a771ea43a6818bd391941a31839cbf866",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        },
+        {
+          "load": "30",
+          "microphone": "1V+2Pa+3Pa",
+          "partition": "transfer",
+          "path": "nm800r-30%-32Khz.1.bkc",
+          "prediction": "inner",
+          "rpm": "800",
+          "session": "MCAD:nm800r-30%-32Khz",
+          "sha256": "824b74e77bd3e7385f9937eafeb7a8124719aa32a0be81d7463af310eb4570ea",
+          "source": "MCAD",
+          "specimen": "",
+          "target3": "normal"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+test_features_frozen_equivalence (test_experiment.ExperimentTests.test_features_frozen_equivalence) ... ok
+test_formula (test_experiment.ExperimentTests.test_formula) ... ok
+test_invalid_recording (test_experiment.ExperimentTests.test_invalid_recording) ... ok
+test_metrics (test_experiment.ExperimentTests.test_metrics) ... ok
+test_real_mcad_against_vii_y_channel_hash (test_experiment.ExperimentTests.test_real_mcad_against_vii_y_channel_hash) ... ok
+test_rpm_does_not_enter_acoustic_models (test_experiment.ExperimentTests.test_rpm_does_not_enter_acoustic_models) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.580s
+
+OK
