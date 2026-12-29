@@ -1,0 +1,17 @@
+test_bldc_pairs_and_original_thresholds (test_research.ResearchTests.test_bldc_pairs_and_original_thresholds) ... ok
+test_calibration_saturation (test_research.ResearchTests.test_calibration_saturation) ... ok
+test_extension_fixed_thresholds_and_counts (test_research.ResearchTests.test_extension_fixed_thresholds_and_counts) ... ok
+test_journal_predictions_and_rpm (test_research.ResearchTests.test_journal_predictions_and_rpm) ... ok
+test_journal_window_checks (test_research.ResearchTests.test_journal_window_checks) ... ok
+test_lock_tampering (test_research.ResearchTests.test_lock_tampering) ... ok
+test_metrics (test_research.ResearchTests.test_metrics) ... ok
+test_no_target_fit_or_calibration_influence (test_research.ResearchTests.test_no_target_fit_or_calibration_influence) ... ok
+test_saved_predictions_and_thresholds (test_research.ResearchTests.test_saved_predictions_and_thresholds) ... ok
+test_simulation_deterministic (test_research.ResearchTests.test_simulation_deterministic) ... ok
+test_simulation_results (test_research.ResearchTests.test_simulation_results) ... ok
+test_target_grid (test_research.ResearchTests.test_target_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.201s
+
+OK

@@ -23,6 +23,7 @@
 | VII-X | Matched three-class transfer, microphone switch, installed bearing position test and one MCAD decode | [Report](phases/vii-x/REPORT.md) · [Reproduce](phases/vii-x/README.md) | AHU direct envelope 22/27 same rig and 4/27 externally trained. Both position models tied the RPM control at 16/32. One verified MCAD normal file decoded. |
 | VII-Y | Unified acoustic registry and source-separated three-class study design | [Findings](phases/vii-y/REPORT.md) · [Registry](phases/vii-y/snapshot/registry.csv) · [Checks](phases/vii-y/README.md) | 669 decoded files out of 849 indexed. Verified all 45 first segments of MCAD across five states. Selected 127 files for development and exploratory transfer. No new accuracy estimate or confirmed blind bearing rig. |
 | VII-Z | Frozen three-class acoustic and supplied-speed transfer comparison | [Report](phases/vii-z/REPORT.md) · [Results](phases/vii-z/results.json) | MCAD order features 14/27 but only 1/9 inner faults, and AHU 1/21 per microphone. No validated improvement or ELAAF superiority. |
+| VIII Online | Frozen specialist anomaly benchmarks on IM-VACD, BLDC and a journal-bearing rig, plus synthetic speed-shift stress tests | [Report](phases/viii-online/REPORT.md) · [Status](phases/viii-online/STATUS.md) · [Reproduce](phases/viii-online/README.md) | Frozen ELAAF alarmed on 0/112 IM-VACD faults. Pump extended-rank gave 10/14 propeller alarms and 0/22 normal alarms on a small BLDC sample, but 0/7 bearing alarms. Journal RPM search fails at the lower speed. No deployment approval. |
 
 ## Reproduction
 

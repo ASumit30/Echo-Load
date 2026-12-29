@@ -1,0 +1,7 @@
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+pandas==2.2.3
+requests==2.34.2
+remotezip==0.12.6
+npTDMS==1.14.0
