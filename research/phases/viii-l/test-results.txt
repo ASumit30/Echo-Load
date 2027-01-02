@@ -1,0 +1,13 @@
+test_calibration_excludes_test_specimen_and_all_faults (test_experiment.ProtocolTests.test_calibration_excludes_test_specimen_and_all_faults) ... ok
+test_cross_fold_simulation_is_deterministic_and_not_independent (test_experiment.ProtocolTests.test_cross_fold_simulation_is_deterministic_and_not_independent) ... ok
+test_strict_cutoff_and_saturation (test_experiment.ProtocolTests.test_strict_cutoff_and_saturation) ... ok
+test_twenty_bearings_three_unique_stages (test_experiment.ProtocolTests.test_twenty_bearings_three_unique_stages) ... ok
+test_within_bearing_ranking_counts_ties (test_experiment.ProtocolTests.test_within_bearing_ranking_counts_ties) ... ok
+test_all_predictions_recompute_from_fold_thresholds (test_experiment.ResultsTests.test_all_predictions_recompute_from_fold_thresholds) ... ok
+test_data_identity_and_input_clipping (test_experiment.ResultsTests.test_data_identity_and_input_clipping) ... ok
+test_source_thresholds_do_not_change_in_posthoc_check (test_experiment.ResultsTests.test_source_thresholds_do_not_change_in_posthoc_check) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.166s
+
+OK
