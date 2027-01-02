@@ -1,0 +1,13 @@
+test_corrupted_first_file_is_rejected (test_experiment.ProtocolTests.test_corrupted_first_file_is_rejected) ... ok
+test_scalar_simulation_is_deterministic (test_experiment.ProtocolTests.test_scalar_simulation_is_deterministic) ... ok
+test_selection_locks_roles_and_recording_conditions (test_experiment.ProtocolTests.test_selection_locks_roles_and_recording_conditions) ... ok
+test_target_anomalies_do_not_change_local_thresholds (test_experiment.ProtocolTests.test_target_anomalies_do_not_change_local_thresholds) ... ok
+test_target_cutoff_finite_at_twenty_but_not_ten_percent (test_experiment.ProtocolTests.test_target_cutoff_finite_at_twenty_but_not_ten_percent) ... ok
+test_each_local_prediction_and_threshold (test_experiment.ResultsTests.test_each_local_prediction_and_threshold) ... ok
+test_each_source_prediction_and_threshold (test_experiment.ResultsTests.test_each_source_prediction_and_threshold) ... ok
+test_every_original_is_accounted_for (test_experiment.ResultsTests.test_every_original_is_accounted_for) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.254s
+
+OK

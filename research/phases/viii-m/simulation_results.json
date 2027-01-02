@@ -1,0 +1,1 @@
+{"ar1_rho":0.9,"calibration_count":4,"cases":{"ar1_normal":{"alarms":13064,"rate":0.26128},"iid_normal":{"alarms":9983,"rate":0.19966},"shifted_normal":{"alarms":20543,"rate":0.41086}},"normal_shift":0.75,"note":"Synthetic scalar scores; not MFAD recordings or a machine accuracy estimate","rule":"calibration maximum, strict greater-than","seed":910242,"trials":50000}
