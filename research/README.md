@@ -1,6 +1,6 @@
 # Echo-Load Research Lab — experimental evidence index
 
-**Updated 22 December 2026.** This is the **research/phase-vii branch**, not the production application. The aim is acoustic detection of **which physical machine component is defective and the specific fault mechanism**, not only anomaly scoring. This work is exploratory and is **not validated for industrial deployment**.
+**Updated 2 January 2027.** This is the **research/phase-vii branch**, not the production application. The aim is acoustic detection of **which physical machine component is defective and the specific fault mechanism**, not only anomaly scoring. This work is exploratory and is **not validated for industrial deployment**.
 
 ## Research history
 
@@ -24,6 +24,7 @@
 | VII-Y | Unified acoustic registry and source-separated three-class study design | [Findings](phases/vii-y/REPORT.md) · [Registry](phases/vii-y/snapshot/registry.csv) · [Checks](phases/vii-y/README.md) | 669 decoded files out of 849 indexed. Verified all 45 first segments of MCAD across five states. Selected 127 files for development and exploratory transfer. No new accuracy estimate or confirmed blind bearing rig. |
 | VII-Z | Frozen three-class acoustic and supplied-speed transfer comparison | [Report](phases/vii-z/REPORT.md) · [Results](phases/vii-z/results.json) | MCAD order features 14/27 but only 1/9 inner faults, and AHU 1/21 per microphone. No validated improvement or ELAAF superiority. |
 | VIII Online | Frozen specialist anomaly benchmarks on IM-VACD, BLDC and a journal-bearing rig, plus synthetic speed-shift stress tests | [Report](phases/viii-online/REPORT.md) · [Status](phases/viii-online/STATUS.md) · [Reproduce](phases/viii-online/README.md) | Frozen ELAAF alarmed on 0/112 IM-VACD faults. Pump extended-rank gave 10/14 propeller alarms and 0/22 normal alarms on a small BLDC sample, but 0/7 bearing alarms. Journal RPM search fails at the lower speed. No deployment approval. |
+| VIII-J/K | Prespecified target-normal calibration, local normal-only fitting, and synthetic dependence simulation on a KAIST bearing rig | [Report](phases/viii-jk/REPORT.md) · [Protocol](phases/viii-jk/PREREGISTRATION.md) · [Reproduce](phases/viii-jk/README.md) | Frozen source fusion detects 0/20 fault windows; target-calibrated pump FFT detects 20/20 with 0/5 normal alarms on one rig. Five normal windows cannot establish a reliable false-alarm rate or cross-machine generalization. |
 
 ## Reproduction
 

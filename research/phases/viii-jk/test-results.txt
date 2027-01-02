@@ -1,0 +1,11 @@
+test_finite_cutoff_requires_enough_calibration (test_experiment.ProtocolTests.test_finite_cutoff_requires_enough_calibration) ... ok
+test_no_overlapping_target_roles (test_experiment.ProtocolTests.test_no_overlapping_target_roles) ... ok
+test_saturation_and_extended_rank_tail (test_experiment.ProtocolTests.test_saturation_and_extended_rank_tail) ... ok
+test_simulation_reproducible_and_distinguishes_models (test_experiment.ProtocolTests.test_simulation_reproducible_and_distinguishes_models) ... ok
+test_local_results (test_experiment.ResultsTests.test_local_results) ... ok
+test_source_results_and_recalibration (test_experiment.ResultsTests.test_source_results_and_recalibration) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.064s
+
+OK
